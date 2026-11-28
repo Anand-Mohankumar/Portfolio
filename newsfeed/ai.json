@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-28T11:46:33.235331+00:00",
+  "updatedAt": "2026-11-28T20:03:56.084687+00:00",
   "articles": [
+    {
+      "id": "at_51320626008",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated...",
+      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/sBmBul-09aw0GkMabyt1t82Poegqa-nl9UAoKAePdQKM,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wMy9zYW1zdW5nLWdhbGF4eS1zMjYtcGx1cy03LmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
+    },
+    {
+      "id": "at_51320453905",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sT9LVkhUsagvH2me2q6v9pYFbpYT34X4CMn1w1_DrtAY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9HZXR0eUltYWdlcy0yMjk3MjA5MzM4LmpwZz93PTEwMjQ"
+    },
+    {
+      "id": "at_51318929455",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "Kate Park via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sy4ssRrsA5p75dW8hzQcQHohboAFgnEYVsJkUX7UA_wQ,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9kYXZpZC1oYS1TYWthbmEtQUktLmpwZz9yZXNpemU9MTYwMCwxNjAw"
+    },
     {
       "id": "at_51313517618",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon (3 minute read)",
@@ -1576,30 +1600,6 @@
       "summary": "Cloudflare made the weights public for Clairic and Clairic-flash, its models for extracting specific fields from text, images, and PDFs.",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/sFXHYgnYBC5Be2DcxLbW2ekcFpvek3MNsMqlaCTLZ_Lw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nLmNsb3VkZmxhcmUuY29tL19lbWRhc2gvYXBpL21lZGlhL2ZpbGUvMDFNN1I4RlQ0MFNES0tGOTRRWUI5N0dKSlQuMDFNN1I4RlRSVEcxRlNTM0E2NzVRU0VXWTIucG5n"
-    },
-    {
-      "id": "at_51245290508",
-      "title": "Computer Scientists Facilitating Independent Review of a High-profile OpenAI and Anthropic Result (2 minute read)",
-      "url": "https://today.ucsd.edu/story/computer-scientists-facilitating-an-independent-review-of-a-high-profile-open-ai-and-anthropic-resul?utm_source=tldrai",
-      "summary": "UC San Diego and MIT computer scientists are facilitating an independent review of OpenAI and Anthropic's announcement claiming their models refuted the Exponential Time Hypothesis (ETH).",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sJHWyTeP0533caUDly314koN9JOJwjMMandWcqTXX07w,q80,480x400,pf,b64/aHR0cHM6Ly90b2RheS51Y3NkLmVkdS90ZWFzZXJfdXBsb2Fkcy9fc29jaWFsL0VUSC1oZXJvLXRvZGF5X1VTQ0QuanBn"
-    },
-    {
-      "id": "at_51245290509",
-      "title": "New Data Centers May Be Delayed. Can Existing Facilities Help? (Sponsor)",
-      "url": "https://sambanova.ai/blog/the-air-cooled-token-factory-intel-gpu-d-series-sambarack-sn50?utm_source=tldr&amp;utm_medium=newsletter&amp;utm_campaign=nov20-2026&amp;utm_content=header_data_centers_delayed&amp;utm_term=2026-11-20_tldr_ai",
-      "summary": "Many AI systems need liquid cooling, making existing air-cooled facilities costly to retrofit. Axios reports up to half of projects scheduled for 2026 could be delayed.SambaNova and Intel are demonstrating an air-cooled inference approach:Intel's 350 W D-Series GPUs handle prefill.SambaNova's SN50 RDUs handle decode, 16 per rack at a typical 20 kW.KV...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/st8Vytcr9xo1x4CZw_oLQF5oPfT54RWw4Njy6qFUd3js,q80,480x400,pf,b64/aHR0cHM6Ly9zYW1iYW5vdmEuYWkvaHViZnMvc2FtYmFub3ZhLWludGVsLndlYnA"
-    },
-    {
-      "id": "at_51245290510",
-      "title": "Introducing Tool Retrieval in the Gemini API (1 minute read)",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/?utm_source=tldrai",
-      "summary": "Google's Gemini API introduces Tool Retrieval, enabling dynamic function execution like issuing refunds based on input. Developers can register functions, which the API locates and executes automatically, optimizing workflow automation. This feature enhances tool integration and broadens automation capabilities within applications.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/su3QujQ7a4Af9IRx4X8UpqThKtDUwEhqynpeXS_mzpdU,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL1Rvb2xfcmV0cmlldmFsX2hlcm8ud2lkdGgtMTMwMC5wbmc"
     }
   ]
 }

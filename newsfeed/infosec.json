@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-28T11:46:33.485509+00:00",
+  "updatedAt": "2026-11-28T20:03:56.807920+00:00",
   "articles": [
+    {
+      "id": "at_51320617684",
+      "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following HPE, Danfoss, Mitel MiCollab, and Vates Xen Orchestra flaws to its Known Exploited Vulnerabilities (KEV) catalog....",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51320197476",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sfIHUK36SAnfktAk1VRyB3dLdF8_JPn2fMjVnX_eI8fQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMjgvMF9jb2xsZWdlLWJvYXJkLWF0dGFjay5qcGc"
+    },
+    {
+      "id": "at_51319404018",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/ssS8RArY9HXdjLfWcJGf0BMcGt7GTI3mpbV2dqwi5I3g,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMjcvbWFsd2FyZS5qcGc"
+    },
     {
       "id": "at_51317663228",
       "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
@@ -1576,30 +1600,6 @@
       "summary": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
       "source": "Sergiu Gatlan via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/s3Cgfki620RZxmMH6La4vINRTSFAesFfUubd-LVbCuaA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMjUvT2ZmaWNlLWhlYWRwaWMuanBn"
-    },
-    {
-      "id": "at_51287516223",
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s1pmf54dyAIwoqKxqSS7-LpB453UHxA3cb7P4uVb0Al0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnRGFLYUVJUTlYSWh5cGhlbmh5cGhlbjd3ak8xZHRHRV9oNk13TEVFZDRvcjFVNlVkMzlDZTdCYlpmVTgxN2tSLW1McjRiVDVuX2RNekF1alQzVnpLQUN2dG8xd3NpSFZmTGpPTHlHRm5ZUHNmNFBIX0RIdW9nME5XeWxwRjFSWG9GSVloYjg0c2I4VDdSSEN4NHFuQkNDSm5OREtUa2pvTVEtS1BEYUtnSGFMVzdmSUk3Y09oUHpjOVhLQzBPR0dPampFLXlnZi9zMTYwMC9vcGVuYWkuanBn"
-    },
-    {
-      "id": "at_51287329657",
-      "title": "GT13: AI-Assisted Hackers Target 22 Organizations Through Check Point Servers",
-      "url": "https://securityaffairs.com/203946/hacking/gt13-ai-assisted-hackers-target-22-organizations-through-check-point-servers.html",
-      "summary": "GreyNoise tracks GT13, an unattributed, probably AI-assisted campaign that hit 22 organizations via Check Point management servers. It may still be running. GreyNoise detailed an intrusion campaign against Check Point Security Management Servers. The company confirmed attacks between October 17 and November 2, 2026, and counts at least 22 victim...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sqAYLnFzxK0g67ZrVa3YFdgfJwOp4bS7hqHwJ-hvoisA,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzExL0NoZWNrLVBvaW50LUFJLWFnZW50cy1hdHRhY2tzLXNjYWxlZC5wbmc"
-    },
-    {
-      "id": "at_51287251755",
-      "title": "Plagiarism Checker Turnitin Investigating Cyberattack",
-      "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/",
-      "summary": "The edtech company says the systems are fully operational and safe to use while it investigates the incident. The post Plagiarism Checker Turnitin Investigating Cyberattack appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sJdbE0FY7QQxbC2s9ZGcNCvtUJr6D7ZYEU21qDlG0Sf0,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNi9IYWNrZXItTG9nLWZpbGVzLmpwZw"
     }
   ]
 }
