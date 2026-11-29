@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T01:16:48.707491+00:00",
+  "updatedAt": "2026-11-29T08:51:49.047420+00:00",
   "articles": [
+    {
+      "id": "at_51324061348",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
+      "source": "Associated Press via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sb3zGSiH4eyeLXaur30vtDTE5daQIJazXM9VJ7Wg6PFg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMy9QZW50YWdvbi5qcGVn"
+    },
+    {
+      "id": "at_51322520776",
+      "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+      "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+      "summary": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported getting unfamiliar device alerts even though they had two-factor authentication (2FA) enabled. The company said it quickly contained the attack and...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sjLCibLxVgl-B3pkPpACEaUPh1scBRXc0_B_brI8OUtM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvcENsb3VkLURhdGEtQnJlYWNoLndlYnA"
+    },
     {
       "id": "at_51320617684",
       "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
@@ -1584,22 +1600,6 @@
       "summary": "A Windows installer named HardwareInfo.msi delivers browser-stealing malware that uses signed Windows components and a signed Firefox add-on to look less suspicious. The toolkit targets saved passwords, session cookies, and other browser data. Its code also points to a more serious goal: giving a remote operator control of a hidden browser that...",
       "source": "Tushar Subhra Dutta via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sWK_7n2wXhGM9AWYZkLiW6mgX4gkmaH1lpXLpdvABufA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqNERMbmZ0NlI0OHlmQzJFNHJCTlV3TGhkcmJDajM2UU56Ulc2aHdjNEJFbzZ4WjlHeXI4Ri1VQVRqWHNSMXRJa3UyY1JBUVJKcXUzNXB5MUZBeWlxTEQ1RFNFeGtfTEhhcTB5aUNFSXRRY1VMT0VJSzdXcHEwbE5MNTlta2ZlWGxFWWxvenk1U1VsQzhMX2JDV3B6eEFIenVKWFlaU3ZNdU84YmM1d0ZnVFdWY1RnVHh5dzUyVnUySUxQYzQvczE2MDAvSG93JTIwSGFyZHdhcmVJbmZvLm1zaSUyMGdldHMlMjBmcm9tJTIwYSUyMGRvdWJsZS1jbGljayUyMHRvJTIwYSUyMGhpamFja2VkJTIwYnJvd3NlciUyMChTb3VyY2UlMjAtJTIwUm9ndWUlMjBBdXRob3JpdHkpLndlYnA"
-    },
-    {
-      "id": "at_51287731034",
-      "title": "AI Agent Collisions as Dreams of 1990s Cybersecurity Leads To Solving Wrong Problem - James Robinson - BSW #475",
-      "url": "https://www.scworld.com/podcast-segment/15180-ai-agent-collisions-as-dreams-of-1990s-cybersecurity-leads-to-solving-wrong-problem-james-robinson-bsw-475",
-      "summary": "",
-      "source": "Matt Alderman via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s2iTPJEMX6heujJl9DnUtA2UrsT9RMeUMW3BVuHxyiLk,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvQlNXXzQ3NV9UaHVtYm5haWxfQlNXXzE5MjB4MTA4MF9jYzY3YmIyOS01YWY4LTRjMWQtYmIxMi02YjEyNzE3MjQzODIuanBn"
-    },
-    {
-      "id": "at_51287666435",
-      "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-      "summary": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s3Cgfki620RZxmMH6La4vINRTSFAesFfUubd-LVbCuaA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMjUvT2ZmaWNlLWhlYWRwaWMuanBn"
     }
   ]
 }
