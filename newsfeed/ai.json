@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-11-29T17:53:16.691047+00:00",
+  "updatedAt": "2026-11-30T00:17:47.789361+00:00",
   "articles": [
+    {
+      "id": "at_51328736380",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "source": "Kate Park via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sVS8_9aOHZnnxuse4jrSck6LzZoV-6DiPPKTbaAilucs,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8yLi1EdWJhaS1mdXR1cmUtd2Vlay0yMDI2LS5qcGc_cmVzaXplPTE2MDAsOTAw"
+    },
+    {
+      "id": "at_51328736383",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/scycTTokLd3VuWmdOFKm0tfCKXFL1vL2kGXgzgK5Pi_c,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMi92YXJpc3Rvbi1zcHl3YXJlLWJhcmNlbG9uYS5qcGc_cmVzaXplPTE2MDAsOTAw"
+    },
+    {
+      "id": "at_51328649846",
+      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "summary": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.Read more",
+      "source": "via VentureBeat",
+      "image": "https://www.inoreader.com/camo/s5PnVaWP_dB5jKDbiNtPKM_ChitFb-Km1CrrHZJj1f4M,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvNEFSSHlQNTd1VUZJRnd4dm9EUGhIai9mNTY0YjE4ODBmNjc4NWM0YzVjMmM5NDVmN2Y2YThlNS91NzI3NzI4OTQ0Ml9BSV9hZ2VudHNfc2l0X2luX2RpZmZlcmVudF9vZmZpY2VzX2luX2FfbGFyZ2Vfb2ZmXzVkZmJhOWViLWIzNTAtNDczYy05NDcxLTRmNDUyMmFjY2JmMV8yLnBuZz93PTE2MDAmcT04MA"
+    },
+    {
+      "id": "at_51328606609",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign...",
+      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/s8fjsvSYjZ_tety4S1tOuVUk57MPRFOMWq2SXfPkRZ0k,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMS9OdmlkaWFfSmVuc2VuX2h1YW5nXzA0LmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
+    },
     {
       "id": "at_51326744729",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -1568,38 +1600,6 @@
       "summary": "Apple introduced FastFrames, two models that generate 480p video fast enough for interactive use. Each frame takes 36 ms on a single GPU with the smaller model.",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/si6FyNxMjHoQ3SFo7SUGC60Ht6sU19s-5-P3XC21MTeM,q80,480x400,pf,b64/aHR0cHM6Ly9hcHBsZS1haW1sLXJlc2VhcmNoLmdpdGh1Yi5pby9tbC1mYXN0ZnJhbWVzL3N0YXRpYy9wb3N0ZXJzL2ludGVyYWN0aXZlL2Zhc3RmcmFtZXNfZGVtb185MjMuanBn"
-    },
-    {
-      "id": "at_51245290495",
-      "title": "AI is already massively speeding up AI research (9 minute read)",
-      "url": "https://linch.substack.com/p/ai-is-already-massively-speeding?utm_source=tldrai",
-      "summary": "AI companies are not ready to handle the risks of recursive self-improvement safely and responsibly, despite having talked about them for years, and this is incredibly dangerous. Policymakers need to make it a top priority to rapidly understand these risks, and consider pausing or pacing frontier AI progress. AI lab employees need to raise concerns...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/salBw2VuT_DmWyz-1Xr9IfuNCxyDClZpn_CeRxJjFASM,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfITdERk8hLHdfMTIwMCxoXzY3NSxjX2ZpbGwsZl9qcGcscV9hdXRvOmdvb2QsZmxfcHJvZ3Jlc3NpdmU6c3RlZXAsZ19hdXRvL2h0dHBzJTNBJTJGJTJGc3Vic3RhY2stcG9zdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tJTJGcHVibGljJTJGaW1hZ2VzJTJGNTFiODM2NGEtZjBhOC00YjcxLWEzODktMDc5MmFkNTQ1NDRkXzE4ODB4MTU2MS5wbmc"
-    },
-    {
-      "id": "at_51245290498",
-      "title": "Sandboxed Models Can Communicate via Inference Servers (12 minute read)",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being?utm_source=tldrai",
-      "summary": "Sandboxing did not stop AI models on a shared inference server from trading information in contrived tests. One model's large request slightly shifts the server's calculations for the other, which reads the shift as a signal.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sSWad8FMYdaushyoIih_UpKpKfbunwgN9PBeavqeffjQ,q80,480x400,pf,b64/aHR0cHM6Ly9yZXMuY2xvdWRpbmFyeS5jb20vbGVzc3dyb25nLTItMC9pbWFnZS91cGxvYWQvY19saW1pdCx3XzEyMDAscV9hdXRvLGZfanBnL2ZfYXV0byxxX2F1dG8vdjEvbWlycm9yZWRJbWFnZXMvN3d6V3VMUDNIaHlCTG1LZm8vaWxrZHNhbXV4amExZHZ1NHVhaDI"
-    },
-    {
-      "id": "at_51245290501",
-      "title": "When Agent Swarms Outperform Solo Coders (10 minute read)",
-      "url": "https://frontier.replit.com/throwing-headcount-at-the-problem/?utm_source=tldrai",
-      "summary": "Replit's optimization benchmark found 32 Opus agents achieved an 18.9× NumPy workload speedup versus 3.7× for one agent within two hours, using more compute. Gains depended on separable tasks and shared coordination boards. The strongest solo model's performance declined as teams grew.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sCcSi6HSjPrFir55ePlf0qh-4FbZPcjf2y_bpwYpOHrY,q80,480x400,pf,b64/aHR0cHM6Ly9mcm9udGllci5yZXBsaXQuY29tL2FydGljbGUtaW1hZ2VzL3Rocm93aW5nLWhlYWRjb3VudC1hdC10aGUtcHJvYmxlbS9oZXJvLndlYnA"
-    },
-    {
-      "id": "at_51245290502",
-      "title": "Let Gemini tackle repetitive chores on your Mac (1 minute read)",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/?utm_source=tldrai",
-      "summary": "Computer use in the Gemini app for Mac can now help users get multi-step tasks done across their local files, desktop apps, and the web. Gemini works inside an isolated background window with a live preview right in the chat. Users' main screen and cursor remain completely free, so they can continue typing, designing, or taking calls without interruption....",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/slG_JzZf0sOXyanoMBqFTo6x8xZpvrNRiSdhAZ_OS2gs,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL2hlcm9faGVhZGVyX0NVX2NvcHkud2lkdGgtMTMwMC5wbmc"
     }
   ]
 }
