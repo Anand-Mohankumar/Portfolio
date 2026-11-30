@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T00:17:47.789361+00:00",
+  "updatedAt": "2026-11-30T09:52:41.971150+00:00",
   "articles": [
+    {
+      "id": "at_51329531524",
+      "title": "AI teams need to prove their privacy protections still work as models and permissions change",
+      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+      "summary": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.Read more",
+      "source": "via VentureBeat",
+      "image": "https://www.inoreader.com/camo/sP69lqtT5hn6-Bh_HfS_5XK5INbfWeJFqNgwlun-sftY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvN2VwdTdzdlBZVzQzbXUwdlNCRmJZQi8zZWM5NmQyYjNmMjQ5OTAwMzgyODM4YWMwMTg1MTVjZC91NzI3NzI4OTQ0Ml9BSV90ZWFtc19uZWVkX3RvX3Byb3ZlX3RoZWlyX3ByaXZhY3lfcHJvdGVjdGlvbnNfXzM2YWUxNzUxLTg5OTItNDQ5YS1hYzIxLWFiZmFiN2YxODllY18xLnBuZz93PTE2MDAmcT04MA"
+    },
     {
       "id": "at_51328736380",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -1592,14 +1600,6 @@
       "summary": "Google introduces the Mirror Dimension, a controlled environment for testing AI browser-use agents without accessing the live web. This tool helps evaluate security and effectiveness, reducing risks associated with letting agents interact with real-world websites.",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/s6GD-3uGjXy_2_usj6gnCYI-WGQUxFtc0ldDJrnIYYis,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL01pcnJvcl9EaW1lbnNpb25fQmxvZ0hlYWRlci0wMl8xQ0pOT2xzLndpZHRoLTEzMDAucG5n"
-    },
-    {
-      "id": "at_51245290494",
-      "title": "FastFrames: Video Generation at Interactive Latency (9 minute read)",
-      "url": "https://apple-aiml-research.github.io/ml-fastframes/?utm_source=tldrai",
-      "summary": "Apple introduced FastFrames, two models that generate 480p video fast enough for interactive use. Each frame takes 36 ms on a single GPU with the smaller model.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/si6FyNxMjHoQ3SFo7SUGC60Ht6sU19s-5-P3XC21MTeM,q80,480x400,pf,b64/aHR0cHM6Ly9hcHBsZS1haW1sLXJlc2VhcmNoLmdpdGh1Yi5pby9tbC1mYXN0ZnJhbWVzL3N0YXRpYy9wb3N0ZXJzL2ludGVyYWN0aXZlL2Zhc3RmcmFtZXNfZGVtb185MjMuanBn"
     }
   ]
 }
