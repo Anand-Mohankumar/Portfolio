@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-04T17:59:28.975199+00:00",
+  "updatedAt": "2026-12-05T00:58:54.367428+00:00",
   "articles": [
+    {
+      "id": "at_51385521389",
+      "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
+      "url": "https://www.scworld.com/podcast-segment/15346-qr-porn-microsoft-releak-pluto-claude-patch-times-larks-tongues-aaran-leyland-swn-639",
+      "summary": "",
+      "source": "Doug White via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/szRHjX_Fs-gbGlb_yR0oaRXdc_bDsKtvj52is-Kbm96Q,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvU1dOXzYzOV9GUklfVGh1bWJuYWlsX1NXTl8xOTIweDEwODBfYWI3NmE5MDUtMjI5Yy00NGI3LTk2NmYtOGU1N2I0ODFhMjgxLmpwZw"
+    },
+    {
+      "id": "at_51385333453",
+      "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+      "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+      "summary": "Kaspersky uncovers HiveMind and links three backdoors to an espionage campaign targeting organizations in Russia and Belarus. HiveMind is a previously unknown plugin discovered by Kaspersky researchers while investigating EAGERBEE, a modular backdoor used by Chinese-speaking groups such as CoughingDown, Worok, and Obstinate Mogwai for cyber...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/ssEYxvXuAphwO5kVI2WoU3bgrLgLbs8zU3HrtAvbrVXE,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS03LnBuZz93PTk1NyZzc2w9MQ"
+    },
+    {
+      "id": "at_51385183068",
+      "title": "Double vision: The difference between offensive AI and AI as a target",
+      "url": "https://www.scworld.com/resource/double-vision-the-difference-between-offensive-ai-and-ai-as-a-target",
+      "summary": "Is AI part of the attack, or part of what's being attacked? It's not always easy to tell.",
+      "source": "Paul Wagenseil via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sgAofRkDD6JZ-lxzbBnDfgMjuuxXPBb8J5cfxQiPSXMk,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvdHdvLWZhY2VkLXJvYm90LXNvY2lhbHNpZ2h0LmpwZw"
+    },
+    {
+      "id": "at_51384820606",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sptMGQMoYehez8FTynmCORjwDuSmmfq-4kt2z7r5uNp0,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDQvZy5za2lsbC1oZWFkZXIuanBn"
+    },
+    {
+      "id": "at_51384578524",
+      "title": "U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. CISA adds Acronis Backup vulnerability CVE-2026-87887 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Perforce Puppet Enterprise flaw, tracked as CVE-2026-87887 (CVSS score of 7.5), to its Known Exploited Vulnerabilities (KEV) catalog. The vulnerability CVE-2026-87887...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51383658468",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sfoz8U9hRIg_sQn0vaGCfw4MxB8Q0Tpi5nyVxS25XwNE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMDkvMjQvVGVhbUNpdHkuanBn"
+    },
+    {
+      "id": "at_51383177929",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s6FkDG-BDtWbkWhqJL_ts-7RebJB9sbENLiLbXeanu5c,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjEvMDkvMjMvQ2hyb21lLmpwZw"
+    },
     {
       "id": "at_51382549280",
       "title": "AI-driven cyberattacks overwhelm security teams as threats surge",
@@ -1544,62 +1600,6 @@
       "summary": "",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/s2pptm9fLYuBdy1uh2D6kiLso1J9QEJhu8KxovdMIn-c,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja181ODc1NjI3Mi1zY2FsZWQuanBlZw"
-    },
-    {
-      "id": "at_51358284949",
-      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-      "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-      "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek.",
-      "source": "Kevin Townsend via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sVopMA134HzwzKORnXaa2DyAtO3grZzfC5cmAg0GlU9Q,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8wMS9Cb2FyZHJvb20tQ0lTTy5qcGc"
-    },
-    {
-      "id": "at_51358143964",
-      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-      "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-      "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51357973588",
-      "title": "WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale",
-      "url": "https://cybersecuritynews.com/wardenstealer-malware/",
-      "summary": "WardenStealer, a Windows information stealer written in Rust, is collecting login tokens, session cookies, and API keys tied to ChatGPT, Claude, and other AI tools. The stolen data can give criminals access to accounts or paid AI services without knowing the victim’s password. Underground sellers are offering discounted subscriptions and API...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/spTmQqhvvxC9QCJ0U6EhcCoklgTxpb6iKRW-rF-ljx9o,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvV2FyZGVuU3RlYWxlci1NYWx3YXJlLVRhcmdldHMtQ2hhdEdQVC1hbmQtQ2xhdWRlLVRva2Vucy1hcy1TdG9sZW4tQUktQWNjZXNzLUdvZXMtb24tU2FsZS53ZWJw"
-    },
-    {
-      "id": "at_51357973596",
-      "title": "Google Introduces New Android Protection to Stop Hackers From Exploiting Phone Calls",
-      "url": "https://cybersecuritynews.com/google-introduces-new-android-protection/",
-      "summary": "Google is adding a new safeguard to Android 17 that blocks access to Developer options during calls with unknown contacts. Announced on December 1 as part of the December 2026 Android update. The change targets phone scams in which callers pressure people to change sensitive settings. It builds on restrictions that already prevent users from...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sCPyn7uJY0Sipzrn0zb5HWTmyZO0KdRmicOvbgFnt3Tc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqY0tNaGJSRUZwakFhTnFEcFJuRVBoX01Bc0FGbUo1cTB3RWJ6MTBxTjJTX2YzeTJlUmQwMWtXTGllNmpQTE5LY1F4bHpqaS16ek1mN2o5RXBZcWw4QXNFeUxKbDFpREpYam93TEdDNXpCVU1EYWFyZnk1VlVXZjlPX2pCNDgxaFpYYUNTWlhxUzdfTFV6UVRIQ0NiWmh3UklwVEdkc3dMNHZ6R3dhcFlhQmtkcVlHdmRoMHl4dXdsc0NPaWcvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTItMDIlMjAxODM1MTElMjAlMjgxJTI5LndlYnA"
-    },
-    {
-      "id": "at_51357729503",
-      "title": "PavokwiLoader Malware Hijacks Windows Browsers to Steal Passwords and Crypto Wallet Data",
-      "url": "https://cybersecuritynews.com/pavokwiloader-malware/",
-      "summary": "PavokwiLoader, a Windows malware loader that lets attackers control browsers on a hidden desktop, can also deliver a separate infostealer that targets saved passwords, session cookies, and cryptocurrency wallet data. The two payloads put the same information at risk in different ways: one lets an operator use a victim’s browser remotely, while...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sEkyCmgconEl5Lci_Jamn2ebbEDYsBon552CyNP1lA4U,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvUGF2b2t3aUxvYWRlci1NYWx3YXJlLUhpamFja3MtV2luZG93cy1Ccm93c2Vycy10by1TdGVhbC1QYXNzd29yZHMtYW5kLUNyeXB0by1XYWxsZXQtRGF0YS53ZWJw"
-    },
-    {
-      "id": "at_51357668262",
-      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-      "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-      "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51357649908",
-      "title": "TZRat Bypasses Android Protections to Spy on Users",
-      "url": "https://securityaffairs.com/204523/malware/tzrat-bypasses-android-protections-to-spy-on-users.html",
-      "summary": "TZRat Android malware hijacks phones, steals credentials and secretly streams victims’ screens, bypassing Android security protections. ESET researchers have identified a new Android malware family called TZRat that can take control of a phone, steal credentials and secretly broadcast the victim’s screen. Researchers detected the malware on...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/st4Uz-Z4yo6_XfmK8-mh3dlwgM155K30DMrufQbKiHI0,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS01LnBuZz93PTQzNyZzc2w9MQ"
     }
   ]
 }

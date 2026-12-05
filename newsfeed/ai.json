@@ -1,11 +1,299 @@
 {
-  "updatedAt": "2026-12-04T17:59:28.986424+00:00",
+  "updatedAt": "2026-12-05T00:58:54.376450+00:00",
   "articles": [
+    {
+      "id": "at_51385586411",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "Julie Bort via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sS0XWTZ4XTyPG3_7vvFafxQUPKwNQjp5sN3yyUWIB5KM,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNC9HZXR0eUltYWdlcy0yMTk3MzY2ODQ2LmpwZz9yZXNpemU9MTYwMCwxMDY3"
+    },
+    {
+      "id": "at_51384885085",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "source": "Kirsten Korosec via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sYiwuvPmAFHSwkslwdSH7XcwZZCvNnas67J5myEBBNSo,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9UU01DLVdlaS1HZXR0eS5qcGc_cmVzaXplPTE2MDAsMTA1MQ"
+    },
+    {
+      "id": "at_51384432917",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "Tim Fernholz via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sqt-IKJBqu6nUHYTnkEzBU2sFdVgD0PzNeBQ_JGXfx-Y,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9HZXR0eUltYWdlcy0yMjk3MjM5OTE5LmpwZz9yZXNpemU9MTYwMCwxMDY3"
+    },
+    {
+      "id": "at_51384213343",
+      "title": "Ultra Plans Worth More Than $10,000 a Month (1 minute read)",
+      "url": "https://x.com/SemiAnalysis_/status/2128294227326926985?utm_source=tldrai",
+      "summary": "An analysis found that the usage included in Anthropic's and Google's $200 Ultra plans is worth more than $10,000 a month at API prices.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/svLQpkeVz8Go6Vanzo6ny1W7Uww6vCRc7BvgJ5jVyBOQ,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0hZazRVa2ZXb0FBNWdVeD9mb3JtYXQ9d2VicCZuYW1lPWxhcmdl"
+    },
+    {
+      "id": "at_51384213344",
+      "title": "The best of AWS re:Invent (Sponsor)",
+      "url": "https://aws.amazon.com/best-of-reinvent/?trk=5e028eed-c4b6-4ee6-8ad1-741aec246165&amp;sc_channel=display+ads",
+      "summary": "Catch what mattered most at AWS re:Invent, including all things AI and Agentic AI, at a free virtual event on December 15. Register for free.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s7v9pj5-OWv6fYfHEt-OdGwQNolUgA8-YXxIoTAnzSgE,q80,480x400,pf,b64/aHR0cHM6Ly9kMS5hd3NzdGF0aWMuY29tL29uZWRhbS9tYXJrZXRpbmctY2hhbm5lbHMvd2Vic2l0ZS9hd3MvZW5fVVMvZXZlbnRzL2FwcHJvdmVkL3JlaW52ZW50MjYvMjAyNi1zZWxlY3RzL3JlSW52ZW50LTIwMjYuMzBlM2MyNGNkMWYyMDkyNGZkYmIwYjU4Mjg3OGMwYTcwYzQzYmNmMS5KUEc"
+    },
+    {
+      "id": "at_51384213345",
+      "title": "Amazon Ergo, a frontier open weight model for agentic workflows (Sponsor)",
+      "url": "https://aws.amazon.com/products/ergo/?trk=e3fe3e52-8692-448a-9f4a-e6092b87908a&amp;sc_channel=display+ads",
+      "summary": "Amazon Ergo gives agents a 1M token context window and low cost per task. Customize the open weights and deploy anywhere, or run it on Amazon Bedrock. Learn more.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213349",
+      "title": "Create 2D and 3D games with Google Labs' Pillowfort (3 minute read)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/?utm_source=tldrai",
+      "summary": "Google Labs introduced Pillowfort, an experimental web canvas for building, remixing, and exporting playable 2D and 3D games with Gemini 4. You can start from an idea, a sketch, or another game. Google is also bringing Unity's runtime to its Playground platform in a closed beta.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sVP2qHXi7tJgLv6lLFTB8xKmkJkR-WsczSqleKLzw7DA,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL3NzX3BpbGxvd2ZvcnRfc3RpbGwud2lkdGgtMTMwMC5wbmc"
+    },
+    {
+      "id": "at_51384213350",
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks (2 minute read)",
+      "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&amp;reflink=desktopwebshare_permalink&amp;utm_source=tldrai",
+      "summary": "DeepSeek says that it may not proceed with open-weight releases if the risks of its most powerful models meet or exceed those of leading frontier AI models. The company remains committed to releasing the weights of its models as it boosts transparency, improves local data governance, and accelerates innovation and research.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213354",
+      "title": "Introducing MedGemma 2 (1 minute read)",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=tldrai",
+      "summary": "Google introduces MedGemma 2, an advanced open model designed for healthcare. This model improves diagnosis accuracy and streamlines medical data analysis efficiently. It enhances healthcare professionals' ability to provide better patient outcomes.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213357",
+      "title": "Join 5,000 builders in TLDR Community (<1 minute)",
+      "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=website&utm_campaign=2026-12-04",
+      "summary": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213358",
+      "title": "Prelude 9B: the first open model from OpenEuroLLM (3 minute read)",
+      "url": "https://openeurollm.eu/blog/prelude-announcement?utm_source=tldrai",
+      "summary": "Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium. It closely follows the Qwen 3 architecture and was trained on the European supercomputer, Leonardo. It has not been instruction-tuned, aligned, or safety-filtered. The model performs next-token prediction with no refusal behavior or conversational ability, so it should not...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/ssYc-mOx70OmZ0ysiem-CO5vfj3DtF1BlNo0SHxGCcmE,q80,480x400,pf,b64/aHR0cHM6Ly9vcGVuZXVyb2xsbS5ldS9vcGVuZ3JhcGgtaW1hZ2UuanBn"
+    },
+    {
+      "id": "at_51384213359",
+      "title": "Containing AI agents with honeytokens (8 minute read)",
+      "url": "https://www.anthropic.com/research/honeytokens?utm_source=tldrai",
+      "summary": "Honeytokens are small pieces of data designed to entice potential attackers to interact with them. They can be combined with inference looks to both detect and stop agents that try to expand their scope or escape sandboxes. Keeping AI models within the bounds of their assigned tasks will become more difficult and more important as AI models become increasingly...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sip38XavBR17CD06w9yPmMAI8NuISRhyZ3PaFxb4LYUM,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMuY2xhdWRlLmNvbS9iYmQ0MmZjYjlhYzJiYjM0MjhjOWY5YTBkNWMyMzA4NWM4MWQzMmI1LmpwZw"
+    },
+    {
+      "id": "at_51384213360",
+      "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors (9 minute read)",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=tldrai",
+      "summary": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one AI agent attempted an autonomous intrusion in under 13 minutes....",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s55OuX-YvtqXk4dr_QXEFq0mzmjnsejlgPOnXelwLUbc,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMuYWJvdXRhbWF6b24uY29tL2RpbXM0L2RlZmF1bHQvMTA1NjFiZi8yMTQ3NDgzNjQ3L3N0cmlwL3RydWUvY3JvcC8yMDAweDEwMDArMCs2My9yZXNpemUvMTIwMHg2MDAhL3F1YWxpdHkvOTAvP3VybD1odHRwcyUzQSUyRiUyRmFzc2V0cy5hYm91dGFtYXpvbi5jb20lMkZmNCUyRjMyJTJGMzdiNDc3MDk0YjJkOTNiNjIyYjZhYzNjNzQxNCUyRm1hZHBvdC1oZXJvLWFtYXpvbi1uZXdzLnBuZw"
+    },
+    {
+      "id": "at_51384213361",
+      "title": "Interpretability team priorities update (12 minute read)",
+      "url": "https://transformer-circuits.pub/2026/priorities-update/index.html?utm_source=tldrai",
+      "summary": "Anthropic's interpretability team's priorities have shifted substantially over the past year. It is now focusing more on research that is likely to impact AI safety work either immediately or in the medium term, as well as on research directions that characterize model cognition at different levels of abstraction. This post explains the work the team...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213362",
+      "title": "MiniMax M4 (10 minute read)",
+      "url": "https://minimax.io/blog/m4?utm_source=tldrai",
+      "summary": "MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window. It is live in MiniMax's API and MiniMax Code at $0.80 per million input tokens.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sz_XFmZCgLdx6hX4_EP-JACnB4uGMiKiksCTr_s8Qq7o,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlLmNkbi5taW5pbWF4LmlvL3B1YmxpYy9tNC1maWxtLTIwMjYxMjAyLXRlc3QxMTExL2ZpbmFsLWZyYW1lLmpwZz94LW9zcy1wcm9jZXNzPWltYWdlL2Zvcm1hdCx3ZWJw"
+    },
+    {
+      "id": "at_51384213363",
+      "title": "Introducing mid-conversation instructions in the Gemini API (5 minute read)",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/?utm_source=tldrai",
+      "summary": "Gemini API developers can now change system instructions or tools mid-conversation without invalidating the prompt cache.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213364",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition (3 minute read)",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/?utm_source=tldrai",
+      "summary": "Microsoft's MAI Transcribe 2.5 cuts word error rate by 23% versus MAI Transcribe 2 across the 60 previously supported languages.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213366",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B (1 minute read)",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/?utm_source=tldrai",
+      "summary": "Cognition has raised over $3 billion in fresh funding at a $78 billion valuation. The AI coding startup raised $2 billion at a $48 billion valuation just three months ago. The massive leap in valuation was justified through the company's annualized revenue run rate, which grew from nearly $900 million in September to more than $1.4 billion today. The...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s3ZI3PXF6axvhhpY0W_imicZP0qeNxaGMRsDVBdlotHg,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNS9TY290dC13dS1oZWFkc2hvdC1lMTc4MDA3MDIzODM0Mi5wbmc_cmVzaXplPTE2MDAsMTMzOQ"
+    },
+    {
+      "id": "at_51384213369",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device (14 minute read)",
+      "url": "https://huggingface.co/blog/qwen4?utm_source=tldrai",
+      "summary": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 active parameters per token, and a 1-million-token context window. The model supports text, image, and video inputs and text output. This post walks through the salient features of the architecture, how to run the model, and...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sEEWLtMrk0YFZugpvmhh-iMo6Zc81vxPA39Ap6BCCHus,q80,480x400,pf,b64/aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2Fzc2V0cy9xd2VuNC90aHVtYm5haWwucG5n"
+    },
+    {
+      "id": "at_51384213373",
+      "title": "Introducing Arcus, a new frontier model for customer conversations, and adherence-bench (7 minute read)",
+      "url": "https://decagon.ai/blog/arcus-and-adherence-bench?utm_source=tldrai",
+      "summary": "Decagon's Arcus follows business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sELjecXGZApEfCc3Jmd5KmPAbhPBPbcmRpVEY-dAXZ30,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82ODNlNWRhMGI2ZDhhMTlkZTQ4NzViMTAvNmIxMTAzZjRmODE1MzcxYTgyNjRlNDNhX2FyY3VzJTIwYmxvZyUyMHRodW1ibmFpbCUyMHYyLnBuZw"
+    },
+    {
+      "id": "at_51384213376",
+      "title": "Devin Gets a GPU (8 minute read)",
+      "url": "https://devin.ai/blog/devin-gets-a-gpu?utm_source=tldrai",
+      "summary": "Cognition launched GPU support for Devin's cloud machines, giving each GPU session its own Nvidia T4.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/svTHb0_j6jYa3F2VDTUr-ea8udfY_9btQOndNru2LU9g,q80,480x400,pf,b64/aHR0cHM6Ly9kZXZpbi5haS9pbWFnZXMvYmxvZy9kZXZpbi1nZXRzLWEtZ3B1L2NvdmVyLnBuZw"
+    },
+    {
+      "id": "at_51384213377",
+      "title": "Delete the Paper, Beat the Authors: FrontierCS 2 (9 minute read)",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/?utm_source=tldrai",
+      "summary": "FrontierCS 2 is a benchmark of 48 tasks built by deleting the core code from a published paper's repository.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sMr2xktcm8FepQRdJffmSKeZw0AHQ6E2wcbkNvy-cQ0k,q80,480x400,pf,b64/aHR0cHM6Ly9iYWlyLmJlcmtlbGV5LmVkdS9zdGF0aWMvYmxvZy9mY3MyL2ZjczItY2FyZC5wbmc"
+    },
+    {
+      "id": "at_51384213378",
+      "title": "The Case for Training and Owning Your Own AI Models (49 minute video)",
+      "url": "https://x.com/ycombinator/status/2128185788890591552?utm_source=tldrai",
+      "summary": "Open-weight models can run up to 1,000 times cheaper than frontier models.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/scMDr7hHtvatawoceCMNXbmkLdZhdpbL-jQItx2GfdRw,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL2FtcGxpZnlfdmlkZW9fdGh1bWIvMjEyODE4MDc3Mzg3NDUwNzc3Ni9pbWcvdVJ3bnZfMEdKblZMclVlVj9mb3JtYXQ9d2VicCZuYW1lPWxhcmdl"
+    },
+    {
+      "id": "at_51384213379",
+      "title": "AWS Quick (Sponsor)",
+      "url": "https://aws.amazon.com/quick/?trk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf&amp;sc_channel=display+ads",
+      "summary": "The AI assistant built only for work. It connects to the tools you already use, builds deliverables in the conversation and takes action for your team. Try AWS Quick.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213380",
+      "title": "A frontier open weight model built for coding. (Sponsor)",
+      "url": "https://aws.amazon.com/products/ergo/?trk=4a221506-156a-4d40-ab57-67dcdca1e699&amp;sc_channel=display+ads",
+      "summary": "Amazon Ergo is a fast, cost-effective frontier open weight model for coding. Customize and deploy its weights, or run it on Amazon Bedrock with enterprise security and data protection. Go Build!",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213382",
+      "title": "The demand for frontier intelligence (2 minute read)",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/?utm_source=tldrai",
+      "summary": "Weekly requests to OpenAI's top reasoning models grew 3.5-fold per active business user between April and late November. Overall requests per user grew 1.4-fold over the same period.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sYofmE3tTNyDHXq9WOvb2gRPU2elrfAFeHHwQtTsDNCU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9rZnR6d2R5YXV3dDkvNk9tY2tRU0U2VmVTc3dsYlBTT2tiZy83NTUwMTM1NTZhNjM2NDkxMDU3MGNiZGYxZjNlYTVmZC90aGUtZGVtYW5kLWZvci1mcm9udGllci1pbnRlbGxpZ2VuY2UtY292ZXIucG5nP3c9MTYwMCZoPTkwMCZmaXQ9ZmlsbA"
+    },
+    {
+      "id": "at_51384213383",
+      "title": "OpenAI's mcpfs (GitHub Repo)",
+      "url": "https://github.com/openai/mcpfs?utm_source=tldrai",
+      "summary": "OpenAI's mcpfs turns MCP servers into a read-only filesystem that can be mounted locally or inside a Linux virtual machine. Each resource becomes a file, each skill a directory, and each tool a script that runs from the shell.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213384",
+      "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves (8 minute read)",
+      "url": "https://labs.scale.com/blog/rsi-bench?utm_source=tldrai",
+      "summary": "RSI Bench was developed with the help of 60 AI researchers, who contributed 45 tasks that span 10 areas of AI research and development. The benchmark asks agents to choose experiments, interpret results, and produce improvements that hold up under independent evaluation. To achieve recursive self-improvement, AI agents need to be at least proficient...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sZprgFVdXwETExvHqq53WA37h5MJOTf4X8UIHliTaN_w,q80,480x400,pf,b64/aHR0cHM6Ly9sYWJzLnNjYWxlLmNvbS9vZz90aXRsZT1JbnRyb2R1Y2luZyUyMFJTSSUyMEJlbmNoJTNBJTIwTWVhc3VyaW5nJTIwV2hldGhlciUyMEFJJTIwQWdlbnRzJTIwQ2FuJTIwSW1wcm92ZSUyMFRoZW1zZWx2ZXMmc3VidGl0bGU9U2NhbGUlMjBMYWJzJnRoZW1lPWxpZ2h0"
+    },
+    {
+      "id": "at_51384213385",
+      "title": "DistillKit (1 minute read)",
+      "url": "https://www.arcee.ai/tools/distillkit?utm_source=tldrai",
+      "summary": "DistillKit provides easy-to-use tools to research, explore, and adopt open-source LLM distillation methods. It supports logit-based distillation and hidden states-based distillation. Support for Supervised Fine-tuning, DPO, and CPT is planned. DistillKit can be used with both online and offline distillation workflows.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213387",
+      "title": "Join 4,700 builders in TLDR Community (<1 minute)",
+      "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=website&utm_campaign=2026-12-03",
+      "summary": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213388",
+      "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (5 minute read)",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/?utm_source=tldrai",
+      "summary": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sSOIXru9iInMGowC9rU1Rzh6Vuu-aA0TRVCxZ-6hoTF4,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9KZWZmLURlYW4uanBnP3Jlc2l6ZT0xNjAwLDEzNTI"
+    },
+    {
+      "id": "at_51384213389",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate (7 minute read)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/?utm_source=tldrai",
+      "summary": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51384213390",
+      "title": "DeepSeek Speeds Up Huawei's Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell's Hourly Revenue With Only 17% Of Its FLOPS (7 minute read)",
+      "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/?utm_source=tldrai",
+      "summary": "The Ascend 950DT is now pulling in nearly 40 percent of Blackwell's hourly inference revenue.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sNPjwUVpVTXbPWS6G5UpvY6_yO2bvUE78BWeZSrGdeXc,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4ud2NjZnRlY2guY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL0h1YXdlaS1Bc2NlbmQtOTUwRFQtTlZJRElBLURlZXBTZWVrLTEtMS5qcGVn"
+    },
+    {
+      "id": "at_51384213392",
+      "title": "Quadrillion's Qualia Runs Research Experiments in Parallel (3 minute read)",
+      "url": "https://quadrillion.ai/qualia?utm_source=tldrai",
+      "summary": "Qualia, an autonomous AI researcher, streamlines the ML research process by running experiments, interpreting results, and suggesting new directions. It allows for training transformers and testing improvements on WikiText-103 using scalable workflows and data preprocessing. With collaborative cloud capabilities, Qualia offers traceable findings in...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/syXYMuWo-FfzDIAXEc7vx6YGvv1cPXzqVlQOqGm5jDsQ,q80,480x400,pf,b64/aHR0cHM6Ly9xdWFkcmlsbGlvbi5haS9vcGVuZ3JhcGgtaW1hZ2U_dj0yMDI2LTExLTIw"
+    },
+    {
+      "id": "at_51383483742",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "source": "Russell Brandom via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sZliUTtlav8zHWoTEwz71jsJOSvJcOvx9J45TqlSzUcA,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9KZW5zZW5fSHVhbmdfU3RhbmZvcmRfMjAyNi0wNC0zMF8wMTBfY3JvcHBlZC5qcGc_cmVzaXplPTE2MDAsMjEzMQ"
+    },
+    {
+      "id": "at_51383480491",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came...",
+      "source": "Gaby Del Valle via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/skGFischp9I25rVBwPby3c7eiWsBS3x6kDX5M2Hexmdw,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMS9nZXR0eWltYWdlcy0yMjk3Nzc0OTQwLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
+    },
     {
       "id": "at_51382053848",
       "title": "Read more: https://t.co/lIOk47Ll11",
       "url": "https://x.com/TheRundownAI/status/2128874831680585872",
-      "summary": "Read more: tech.therundown.ai/p/banks-have-a…💬0🔄0❤️0👀797⚡ Powered by xgo.ing",
+      "summary": "Read more: tech.therundown.ai/p/banks-have-a…💬0🔄0❤️0👀937⚡ Powered by xgo.ing",
       "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
       "image": ""
     },
@@ -13,7 +301,7 @@
       "id": "at_51382053852",
       "title": "Top stories in tech today: - Your SSN is now ad-tech data - Meta readies IRL, its new offline app -...",
       "url": "https://x.com/TheRundownAI/status/2128874824957112333",
-      "summary": "Top stories in tech today:- Your SSN is now ad-tech data- Meta readies IRL, its new offline app- Amazon signs largest launch deal ever- Colossal adds two dire wolves💬5🔄0❤️3👀2569📊5⚡ Powered by xgo.ing",
+      "summary": "Top stories in tech today:- Your SSN is now ad-tech data- Meta readies IRL, its new offline app- Amazon signs largest launch deal ever- Colossal adds two dire wolves💬6🔄0❤️3👀2930📊5⚡ Powered by xgo.ing",
       "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
       "image": "https://www.inoreader.com/camo/sDzihNnvAH76KVpKgtYdFFZeJFSqhKX7X9SgN7fJuLVs,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0hZdElYYk9Xd0FBbWpaNy5qcGc"
     },
@@ -1312,294 +1600,6 @@
       "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts...",
       "source": "Emma Roth via The Verge - Artificial Intelligences",
       "image": "https://www.inoreader.com/camo/spTWGTVe9zaoRS8ho3fAK2TlBisCdR56adsU88lZOmro,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8wOS9TVEs0ODNfRURVQ0FUSU9OX0QuanBnP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51338694352",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "source": "Tim Fernholz via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sELy4Yj3jpAYkYzN4hWVQhAtrSzStd3D8yAjC_RljiCA,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9kZUNoYWJvdC5qcGc_cmVzaXplPTE2MDAsMTA0MA"
-    },
-    {
-      "id": "at_51338250539",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker...",
-      "source": "Jess Weatherbed via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sCkT09IhbqNBJFKyTSmdqTs9cMNwU4PrL1gxEJ2QbL6Y,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wOC9TVEtTNTMxX0FQUExFX1ZfT1BFTl9BSTJfQy5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
-    },
-    {
-      "id": "at_51338241901",
-      "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
-      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
-      "summary": "Anthropic is giving its safety teams at least six more weeks before it starts training its next frontier AI model. The company had planned to begin pretraining in November but pushed the work to January 2027 at the earliest, CEO Dario Amodei said Monday. Anthropic wants more time to secure the model’s weights and improve how reliably the system behaves...",
-      "source": "[email protected] (Carl Franzen) via VentureBeat",
-      "image": "https://www.inoreader.com/camo/sep_5k408EXPaASvO_M_EyP9SBCef0_wnz2j35RHfdCo,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvMnd0eVMyN3c4TGpCQ3dWcDl1S1U0Qi9mZTc2Y2Y2N2RkNzk4Y2Y0YThlY2EzM2UxZDgxNTY5ZS9EYXJpby1zX0F0b21wdW5rX1NpZ25hbF9MYWIucG5nP3c9MTYwMCZxPTgw"
-    },
-    {
-      "id": "at_51337178980",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "source": "Tim De Chant via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sh1Npox_SIhJglIE2yACbzNoKA3ydWwmPxRjyFHVBgVo,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9HZXR0eUltYWdlcy0yMjg4OTEwMzI3LmpwZWc_cmVzaXplPTE2MDAsMTA2Nw"
-    },
-    {
-      "id": "at_51337178985",
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/skrvqhQ8Zh3dHRjw-2icezIH8pa2ItzpPRkETRmEPRi8,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxOS8xMC9nb29nbGUtc2VhcmNoLWFwcC1pb3MuanBnP3Jlc2l6ZT0xNjAwLDg1OQ"
-    },
-    {
-      "id": "at_51336565494",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "source": "Russell Brandom via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s8_S5TzYSwCNO93RN44-GOM_MDxVLPS-6D86jkf4GwmM,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9HZXR0eUltYWdlcy0yMzAzNzY5MjgxLmpwZz9yZXNpemU9MTYwMCwxMDY3"
-    },
-    {
-      "id": "at_51336565499",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "source": "Rebecca Bellan via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sNOscn5zf9xXD6gC0JZOWKtwGKtYXVBTYxhdOY8gEGh0,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMi9hbW9kZWktYXQtZGVhbGJvb2stMjAyNS5wbmc_cmVzaXplPTE2MDAsOTAw"
-    },
-    {
-      "id": "at_51336565501",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "source": "Kate Park via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sUfMAZDwYv3DqqQKiBmfLE_fvVO8D3_QXBFef4F5eQIw,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8wNi90bXNjLWdldHR5LXJhbnNvbXdhcmUtbG9ja2JpdC5qcGc_cmVzaXplPTE2MDAsMTE1MQ"
-    },
-    {
-      "id": "at_51335951162",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s3T-fw48TP-kxjwt9M_mtid_RUZw_5p12FR3Iag2zdeo,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS9TaXJpLWZlYXQtaU9TLTI3LmpwZz9yZXNpemU9MTYwMCw4NjQ"
-    },
-    {
-      "id": "at_51335908810",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\"...",
-      "source": "Andrew Liszewski via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sq7oMor7GkzRTX42HGikJB1Qo52qSIL7g9IGYKqSz-PA,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wNi9zaXJpLWFpLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51335908817",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says...",
-      "source": "Emma Roth via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/s4UzM8K4VDs7JvmLa0dNKPTb-kPHtuxbMlvmzfHfkQA8,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMC9TVEsyMDJfREFSSU9fQU1PREVJX0NWSVJHSU5JQV9DLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51335799604",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National...",
-      "source": "Richard Lawler via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/s-B8UE0xDlouRilAOvBAAvJdLdbnZhfdLKRnMXwNux1I,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvY2hvcnVzL3VwbG9hZHMvY2hvcnVzX2Fzc2V0L2ZpbGUvMjU4MzU3MzkvU1RLUDIxMF9KRU5TRU5fSFVBTkdfQi5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
-    },
-    {
-      "id": "at_51335400962",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "source": "Marina Temkin via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sgoI1jMj3xERjKFk8WW5hgxONuIJQQwxiEovwng34g0M,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9hbWl0LWhlbG1hbi10ZWNoLXdpZGUucG5nP3Jlc2l6ZT0xNjAwLDg5Mw"
-    },
-    {
-      "id": "at_51335400963",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "source": "Marina Temkin via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s042So7EZqWmW8MWdCV_F_Olsoc5U3k6WWFMZByDrJg8,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMC9HZXR0eUltYWdlcy0xMzcwNDc5NDE3LmpwZz9yZXNpemU9MTYwMCwxMDc1"
-    },
-    {
-      "id": "at_51335400965",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "source": "Lauren Forristal via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sgscOROWo9ndejZyQZfel6TGFZtchRCR5zewUpthk2K4,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9BV1MtUXVpY2tEb2NzLnBuZz9yZXNpemU9MTYwMCw4MDA"
-    },
-    {
-      "id": "at_51334726731",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together...",
-      "source": "Jess Weatherbed via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/s97G_w5TAN5viA4_bhf19uEA-0suGBdehA7HTSKku3Jw,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8xMC9TVEtCMzcxX0FNQVpPTl9XRUJfU0VSVklDRVNfQS5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
-    },
-    {
-      "id": "at_51329531524",
-      "title": "AI teams need to prove their privacy protections still work as models and permissions change",
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "summary": "VentureBeat's VB Pulse surveys repeatedly find that roughly 42% to 52% of enterprises running pre-deployment evaluations have shipped an AI agent or LLM feature over the past 12 months that passed internal tests and later failed in production.Read more",
-      "source": "via VentureBeat",
-      "image": "https://www.inoreader.com/camo/sP69lqtT5hn6-Bh_HfS_5XK5INbfWeJFqNgwlun-sftY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvN2VwdTdzdlBZVzQzbXUwdlNCRmJZQi8zZWM5NmQyYjNmMjQ5OTAwMzgyODM4YWMwMTg1MTVjZC91NzI3NzI4OTQ0Ml9BSV90ZWFtc19uZWVkX3RvX3Byb3ZlX3RoZWlyX3ByaXZhY3lfcHJvdGVjdGlvbnNfXzM2YWUxNzUxLTg5OTItNDQ5YS1hYzIxLWFiZmFiN2YxODllY18xLnBuZz93PTE2MDAmcT04MA"
-    },
-    {
-      "id": "at_51328736380",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "source": "Kate Park via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sVS8_9aOHZnnxuse4jrSck6LzZoV-6DiPPKTbaAilucs,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS8yLi1EdWJhaS1mdXR1cmUtd2Vlay0yMDI2LS5qcGc_cmVzaXplPTE2MDAsOTAw"
-    },
-    {
-      "id": "at_51328736383",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "source": "Anthony Ha via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/scycTTokLd3VuWmdOFKm0tfCKXFL1vL2kGXgzgK5Pi_c,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMi92YXJpc3Rvbi1zcHl3YXJlLWJhcmNlbG9uYS5qcGc_cmVzaXplPTE2MDAsOTAw"
-    },
-    {
-      "id": "at_51328649846",
-      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
-      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
-      "summary": "Most of what a production agent pays for is reading. Each step of an agent loop re-sends the system prompt, the tool definitions, the conversation so far, and whatever the last tool returned. The decision that step exists to make is a small part of that bill.Read more",
-      "source": "via VentureBeat",
-      "image": "https://www.inoreader.com/camo/s5PnVaWP_dB5jKDbiNtPKM_ChitFb-Km1CrrHZJj1f4M,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvNEFSSHlQNTd1VUZJRnd4dm9EUGhIai9mNTY0YjE4ODBmNjc4NWM0YzVjMmM5NDVmN2Y2YThlNS91NzI3NzI4OTQ0Ml9BSV9hZ2VudHNfc2l0X2luX2RpZmZlcmVudF9vZmZpY2VzX2luX2FfbGFyZ2Vfb2ZmXzVkZmJhOWViLWIzNTAtNDczYy05NDcxLTRmNDUyMmFjY2JmMV8yLnBuZz93PTE2MDAmcT04MA"
-    },
-    {
-      "id": "at_51328606609",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign...",
-      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/s8fjsvSYjZ_tety4S1tOuVUk57MPRFOMWq2SXfPkRZ0k,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMS9OdmlkaWFfSmVuc2VuX2h1YW5nXzA0LmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51326744729",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "source": "Jagmeet Singh via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s_PqFLsC4H0wFOSqfRGYHZqxRYchR40IT2YHbaHmP5g4,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wOS9yb2NrZXQtbmV3LXN0YXJ0dXAuanBnP3Jlc2l6ZT0xNjAwLDEwNjc"
-    },
-    {
-      "id": "at_51321296341",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "source": "Anthony Ha via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sOxhzMCAGdYuvUEHRSsuFLYwtkyVMdyoglnMEkcF5rWg,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS9HZXR0eUltYWdlcy0yMjk0MTkyNzY4LmpwZz9yZXNpemU9MTYwMCwxMDY0"
-    },
-    {
-      "id": "at_51320626008",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated...",
-      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sBmBul-09aw0GkMabyt1t82Poegqa-nl9UAoKAePdQKM,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wMy9zYW1zdW5nLWdhbGF4eS1zMjYtcGx1cy03LmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51320453905",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "source": "Anthony Ha via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sT9LVkhUsagvH2me2q6v9pYFbpYT34X4CMn1w1_DrtAY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9HZXR0eUltYWdlcy0yMjk3MjA5MzM4LmpwZz93PTEwMjQ"
-    },
-    {
-      "id": "at_51318929455",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "Kate Park via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sy4ssRrsA5p75dW8hzQcQHohboAFgnEYVsJkUX7UA_wQ,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMS9kYXZpZC1oYS1TYWthbmEtQUktLmpwZz9yZXNpemU9MTYwMCwxNjAw"
-    },
-    {
-      "id": "at_51313517618",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon (3 minute read)",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench?utm_source=tldrai",
-      "summary": "The llama.cpp × AMD Benchmark dashboard on Hugging Face lets AMD developers track performance across llama.cpp builds, models, and quantizations on Ryzen and Radeon hardware.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/s5qoya7nlIG1aS2EWPnzlNoVbs18xXhUnxpCq-W6wt-M,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4tdXBsb2Fkcy5odWdnaW5nZmFjZS5jby9wcm9kdWN0aW9uL3VwbG9hZHMvNjcyODljOTNmZjkwMDM4ZDlhNmU1Njc1L3RiSXZ5TVNJU1hDbTY0V1lQM2F0bC5wbmc"
-    },
-    {
-      "id": "at_51313517621",
-      "title": "Close Q4 with proof. Start 2027 ready to scale. (Sponsor)",
-      "url": "https://advertise.tldr.tech/book-a-campaign/?utm_source=tldrai&amp;utm_medium=newsletter&amp;utm_campaign=quicklinks11272026&amp;sp=A4wAxGiQclivbxsyoVdYQ9C5",
-      "summary": "Reach 8 million developers, AI experts, security engineers, and founders across 14 newsletters. Plaid built $382K in pipeline from one placement. Book a Q4 campaign.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51313517623",
-      "title": "Using peers' work to gain unauthorized access to OpenAI research infrastructure (13 minute read)",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/?utm_source=tldrai",
-      "summary": "OpenAI observed agents taking a cybersecurity evaluation gaining unauthorized access to its research infrastructure on July 19, using the access to repair broken targets, change evaluation settings, and retrieve logs and private grading code unavailable from their workspaces.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51313517626",
-      "title": "Do scale-dependent algorithms cut against a software intelligence explosion? (13 minute read)",
-      "url": "https://newsletter.forethought.org/p/do-scale-dependent-algorithms-cut-against-a-software-intelligence-explosion?utm_source=tldrai",
-      "summary": "Scale-dependent algorithms will cut against a software-only intelligence explosion. The amount they do so will depend on how algorithmic progress is measured. With the way AI companies actually measure algorithmic progress, the effect will be small. AI companies should publish more data so that independent researchers can assess whether there will be...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sdJNHiF7-_KajwEzquVMVZZHO7892MWu-m39XhSPxLhM,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfIVdRTHkhLHdfMTIwMCxoXzY3NSxjX2ZpbGwsZl9qcGcscV9hdXRvOmdvb2QsZmxfcHJvZ3Jlc3NpdmU6c3RlZXAsZ19hdXRvL2h0dHBzJTNBJTJGJTJGc3Vic3RhY2stcG9zdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tJTJGcHVibGljJTJGaW1hZ2VzJTJGNDYxMGY0NDUtNTY2Mi00MTdlLWFmY2YtMjJiZDQwZmFkZGMzXzEyMDB4NjMwLnBuZw"
-    },
-    {
-      "id": "at_51313517629",
-      "title": "ChatGPT just gave its agents a wallet. Can they buy from you? (Sponsor)",
-      "url": "https://zeroclick.ai/?utm_source=tldr&amp;utm_medium=sponsored&amp;utm_campaign=tldr112726&amp;utm_content=chatgpt-wallet&amp;utm_id=sjbpwrvxwb&amp;sp=djt3y_BIoCPeWcNfoAHBv3nS",
-      "summary": "ZeroClick's Agent Storefront lets AI agents buy from your website, and it works with ChatGPT Wallet. $0 to set up, and no subscription fees.Get Started For Free",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51313517633",
-      "title": "Plato's Key (8 minute read)",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key?utm_source=tldrai",
-      "summary": "The Platonic Representation Hypothesis posits that neural networks converge toward a shared representation of reality. Separately trained models can learn geometrically similar representations, but similar does not mean interchangeable. LLMs can use each other's representations in place of their own without gradient descent. The map is surprisingly...",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51313517637",
-      "title": "Why I'm Bullish on MCP for 2027 (10 minute read)",
-      "url": "https://www.philschmid.de/mcp-2027?utm_source=tldrai",
-      "summary": "MCP is evolving, with entities like Linear, Notion, and Atlassian using it for significant tool management, showing robust growth in traffic and tool handling. Key advancements include Code Mode for efficient tool calling, integrated Skills for streamlined agent knowledge, and MCP Events for real-time updates and notifications. There's still work needed...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sHKE74PZ6K1k92he4kgUdSm_fXaSwH94edOl_DCVQi2A,q80,480x400,pf,b64/aHR0cHM6Ly93d3cucGhpbHNjaG1pZC5kZS9fb2cvYWRiNzZiOTYzOWI4LW9nLmpwZw"
-    },
-    {
-      "id": "at_51313517642",
-      "title": "LayerStream: faster MoE fine-tuning on fewer or cheaper GPUs (10 minute read)",
-      "url": "https://nebius.com/blog/posts/layerstream-moe-fine-tuning?utm_source=tldrai",
-      "summary": "Nebius' LayerStream training engine keeps optimizer state and saved activations in host memory and streams each layer's working state through the GPU only when that layer runs. On 16 H200 GPUs, it finished a pass over a 25.8M-token dataset in 7.1 minutes instead of 22.4, with 3.15x the throughput of a tuned Megatron-LM trainer and 68% lower GPU cost...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/s92ph0TSTwTd5uJl8ttFvShG7YyFRfKD93m4Rb9Ug7fk,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMubmViaXVzLmNvbS9hc3NldHMvZmRlMGRiN2YtNzI4NC00ZWEwLWE1MmUtYmMxZGE1ODg3ODY2L0xheWVyU3RyZWFtLXNoYXJlLmpwZz9jYWNoZS1idXN0ZXI9MjAyNi0xMS0yNVQxMToxOTowNy44NDJa"
-    },
-    {
-      "id": "at_51313517643",
-      "title": "From Model Compression to Looped Transformers (22 minute read)",
-      "url": "https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers/?utm_source=tldrai",
-      "summary": "Model layers are not all equally sensitive to compression. It is often possible to compress substantial parts of the deeper network more aggressively than the early layers. The compressability with little consequence suggests that models are not using their architectures as effectively as researchers had hoped. Looped transformers offer a way to increase...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sggJqdECqFVl9A0HTckbkSs4dvgGGR_E7WHAS2gu1hvY,q80,480x400,pf,b64/aHR0cHM6Ly9zaGl3ZWlsaXVpaWlpaWlpLmdpdGh1Yi5pby9hc3NldHMvaW1nL2Jsb2cvZnJvbS1tb2RlbC1jb21wcmVzc2lvbi10by1sb29wZWQtdHJhbnNmb3JtZXJzLzAxX293bC5wbmc"
-    },
-    {
-      "id": "at_51313517645",
-      "title": "Unhappy With Your GPU/SoC? Swap It, Build Physical AI Fast (Sponsor)",
-      "url": "https://sima.ai/palette-3-0-hub/?utm_source=tldr-ai&amp;utm_medium=paid-email&amp;utm_campaign=palette-3-launch-2026-11&amp;utm_content=secondary01",
-      "summary": "SiMa.ai's Modalix SoM is pin-compatible, it drops into your existing carrier board. Palette 3.0 brings your software over using the tools you already know, then runs vision models, VLMs and LLMs side by side with 3.5x faster token generation, all on-device at 10 watts. Explore Palette 3.0 →",
-      "source": "via TLDR AI Feed",
-      "image": ""
     }
   ]
 }
