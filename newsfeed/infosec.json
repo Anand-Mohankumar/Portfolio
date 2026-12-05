@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-05T00:58:54.367428+00:00",
+  "updatedAt": "2026-12-05T09:05:50.270779+00:00",
   "articles": [
+    {
+      "id": "at_51387392501",
+      "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
+      "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
+      "summary": "The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break. In a Dec. 3 statement, the agency said it would soon publish a tighter phaseout schedule and urged public and private organizations to move their highest-risk systems to post-quantum cryptography...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/srdfinA2IPqaaB-Vm3hvuqj1KtwlnkqFkcuTJxgTKITE,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvbmlzdC16ZXJvLXRydXN0LWltcGxlbWVudGF0aW9ucy53ZWJw"
+    },
+    {
+      "id": "at_51387389793",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sPna1yHNi-4X38PqUbWBj18AQcIWRMSVMkLf8j4SsfYI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnM0lqMjROWmtMYVBKMVVGUkFLMU1Qb0pXeHhNUnEzd0tTa3lFR3YxNGlUcDdCd0lUY0JEWFBuVl91YXpXcHNjLXJNQ2R4cnFIQVY2MFFlcEVyR0dKRG1CR2NJcW45ZWtzdzBCZXlCQkYzbUQtdzZUT1B2ZW12MVhTWmdJekZiODNJdVZwdG9zZWFGZF82RmxVS01Nd2ZuOTc4eVM4dVRJYTk5UjVvQ1ZMaDN1bFNOUzBXSVBpSVF2UHZ0UG1ML3MxNjAwL2FwcGxlLXNweXdhcmUucG5n"
+    },
+    {
+      "id": "at_51387292835",
+      "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+      "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+      "summary": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations. CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, 2026, setting a December 7 remediation deadline for federal...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/stVUeZTTccGQQUTFvvRckIV32mJVecP5Skc8nZtujaI0,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTWljcm9zb2Z0LUF6dXJlLUFQSS1BdXRob3JpemF0aW9uLVZ1bG5lcmFiaWxpdHkud2VicA"
+    },
+    {
+      "id": "at_51387094414",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sQyYvF4RcSASf7ghLQEiZ9OBQfDvDNUQn6hBI9KEPsDw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnSkh0clozNFI1Z1pIMnMzWWhFaG5KanRtMGYtUmVvRkVkUXlpa2gySmFtWFctbmJXX0hCU0ZmQmlpcVhXWlp4bkYwZ1ZMT3hDbXItMjFodjIxVUNwWWFQX1ZxOEYxT1JySG1uWmthNXJtdkpVOGtxVnlTcTktZll0S05CWktSRG1mcWRIUVk4WUd6V2ljTXlSU29uMHpxb0dWWXV2TFZXOG9OTmFpeS0zakw0T0NQdjVzU3RwcTdKUkd1MnJzL3MxNjAwL2Npc2FhLnBuZw"
+    },
+    {
+      "id": "at_51386148253",
+      "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
+      "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
+      "summary": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, when users reported that links for Trident Z Lighting Control no longer fetched files from gskill.com. The altered links exposed users who visited...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s3vB0ILj_L1Mfi0gHFWt8JKN_8MjCRoBvDvd02vOJHUI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoSWhoRXpwSXdWeTl0UkFwTnpBU0x0Z0ZUUllabU9uMTQ0R05oZnBKVVViaHd1dlhFNmxVeHhxMlRlV0dnVlJnQUo1LTZnY3JqNml0T0RCRGdsZjBtNzR5U3dYcy03dkdjUXlpckdHWktuZDRucndUeWtPZW02Z3JTTEJwRGZUMTJOVWstNlk1T3l5YTBjMlZhOEN6TEVod0NEM1NhbjQ2ZDFERmV0NDFVVE1IN0FVMDVQaVhnZ0NDUGotYzNyL3MxNjAwL0cuU0tJTEwncyUyME9mZmljaWFsJTIwV2Vic2l0ZSUyMEhhY2tlZDEud2VicA"
+    },
     {
       "id": "at_51385521389",
       "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
@@ -1560,46 +1600,6 @@
       "summary": "A critical vulnerability in Google Gemini CLI’s automated GitHub Actions workflows could let remote attackers execute commands and read sensitive files through crafted GitHub issue text. Tracked as CVE-2026-85259, the flaw affects legacy workflows in Gemini CLI and the run-gemini-cli GitHub Action from before May 12, 2026. Google published the...",
       "source": "Guru Baran via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sDfb_NtdmxuJlRI524v2XPr-Nz3T5z8CNjPkpA3Ap8R8,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtR2VtaW5pLUNMSS1WdWxuZXJhYmlsaXR5LndlYnA"
-    },
-    {
-      "id": "at_51358467177",
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sWgNzmCK6sBqUTkAuWq-wCHp3cripI6FROizNlFzs2gk,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnSXkzZzR6cHBaM1dJWWZIRE5LUzAydVoycG9vb1k0cFlHN3o0RlJxM0d1UEpUZ3dKb3I3T2FTN00yNUpvY3hKRWxNX3R4M1BYc3ROdGRGX3E5dG9SV2tvb1NyOG5HbkFBRWJQaXR1N0lCdkcxMzgtTE82WnpyVV8wRzNRdjNvZU9fcDl2Q05fRmR1QWZIa1dNN1dFWHQyc0xkd2JDM093Yi03R09LRDQ2ZmxhbXU2djdseWQ0c3RlZUUyYjdlL3MxNjAwLzRTSEVMTC5qcGc"
-    },
-    {
-      "id": "at_51358385117",
-      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-      "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-      "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sB53KEZkFLh0DANcn6mAB5lGy4AedvdPLb6kTgUlbuPA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMS9mdW5kaW5nLWludmVzdG1lbnQtbWFya2V0LTEuanBlZw"
-    },
-    {
-      "id": "at_51358318013",
-      "title": "FBI Warns Fake European Investors Are Stealing Cryptocurrency From US Tech Startups",
-      "url": "https://cybersecuritynews.com/fbi-warns-fake-european-investors/",
-      "summary": "The FBI is warning U.S. technology startups about scammers posing as European venture capitalists to steal cryptocurrency. In a December 1 public advisory, the bureau said the impostors find targets through public information on investment websites or at investment conferences, then send unsolicited emails offering funding. The pitch...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sjVoIlqndu-jVZyT2ABMijVDKIJQ6hYfuHip8RQo7tBs,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRkJJLVdhcm5zLUZha2UtRXVyb3BlYW4tSW52ZXN0b3JzLUFyZS1TdGVhbGluZy1DcnlwdG9jdXJyZW5jeS1Gcm9tLVVTLVRlY2gtU3RhcnR1cHMud2VicA"
-    },
-    {
-      "id": "at_51358312720",
-      "title": "Google announces new Android security and privacy features",
-      "url": "https://www.scworld.com/brief/google-announces-new-android-security-and-privacy-features",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sEsLsDRwtns_mJ5R9_85xwp4DKLhUcPECMHelwcrCs5c,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja181MDI0NTAyODZfRWRpdG9yaWFsX1VzZV9Pbmx5LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51358312725",
-      "title": "Researchers uncover widespread fraud in South African social grant system",
-      "url": "https://www.scworld.com/brief/researchers-uncover-widespread-fraud-in-south-african-social-grant-system",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s2pptm9fLYuBdy1uh2D6kiLso1J9QEJhu8KxovdMIn-c,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja181ODc1NjI3Mi1zY2FsZWQuanBlZw"
     }
   ]
 }
