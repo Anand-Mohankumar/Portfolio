@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-05T09:05:50.270779+00:00",
+  "updatedAt": "2026-12-05T18:00:18.704609+00:00",
   "articles": [
+    {
+      "id": "at_51390110980",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sYWq5VNI4KOUUO3c83aEZq4B-Nrc17wqv6qfkwfbGfx0,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMjIvcm91dGVycy1rdm1zLmpwZw"
+    },
+    {
+      "id": "at_51389889911",
+      "title": "BreachForums leak was copied on handover day in August, not stolen in November",
+      "url": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
+      "summary": "Ransomnews says the bf.st BreachForums dump was copied on 11 August, not in a November breach, as a new admin took over. Check the file, not the claim. The BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files say it was copied on 11 August, the day the old administrator handed the site to someone...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/syjAItXxrpBmPBxN9twl_I81-A7uPWicUSezC4ZGMzAw,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTgucG5n"
+    },
+    {
+      "id": "at_51389824991",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "summary": "[...]",
+      "source": "Sponsored by CTM360 via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s_67KVPLhJ67ClFldQeeem4WmocAnDD7gk1wsBA-r50E,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvcG9zdHMvMjAyNi8xMi8wNC9jdG0zNjAtZmFtZWJhaXQuanBn"
+    },
+    {
+      "id": "at_51389557792",
+      "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
+      "url": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html",
+      "summary": "Hackers exploited a critical JetBrains TeamCity flaw one day after disclosure, impersonating build agents to steal secrets and tamper with software builds. JetBrains disclosed CVE-2026-136858 (CVSS score of 9.1), a critical authentication bypass in TeamCity On-Premises, on December 2. The vulnerability affects all TeamCity On-Premises...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51389002526",
+      "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+      "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+      "summary": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent. Security firm watchTowr detected exploitation attempts on December 3, 2026, through its Attacker...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sM1EUI611kMeNggVQQcT8HVuZ64NUjYNdSJDXHEJCMVY,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVGVhbUNpdHktVnVsbmVyYWJpbGl0eS1FeHBsb2l0ZWQud2VicA"
+    },
+    {
+      "id": "at_51388872773",
+      "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51388847091",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sSjPJ4e8Wus960W6Upz-4eUkwCCH69AwRe-OUu6CuCD4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnLW92SHdkbTZweWNPc3VYYVhZSEVJZWRyN2ZmSUNmRDhrX0VobEZaOGtDTHNCY0drOExNSXJEenlSdlNuVTVhdl9sTk5yQlZxUm1rVUs0MXNjMnFLRVdUME1odmhaT2pjeU1jb2Y2YlFtRVhVMWZwQmVhY1dZdkpGdGlLRWplMVlSV29EZHRFcEp4WkphNl9Qb3pmRGt2S0JPSHlmejcwem9OcEtKMzRxcGN2UnNhRWZzcHQxbDNVdERYalUvczE2MDAvc3RhdGUucG5n"
+    },
+    {
+      "id": "at_51388847109",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sDedQ7Nv9q_odxlsRwUfE5AP8JWP8fFlwTdhrzwRaAOU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpNVU3WUdjV2tzRVFpSm9VbEw0MFJEZEh4YnhHLWFoV0tyUzJRVlF4eFZNUkV6YzNzTkFnaGRzMmkxZl9pVmx1cS1PRUtZQ1ctV0t2cURyMk9EUUhQTlc2LUg3TXhnWENWbXNjNTdwUkszSWtrRkFmQVlwck9OMENvUzA1amRjNnUxc29vWFhFQkc3YVI1ejBtS0tIQnBSZDlfVmFGWlNvd2VwbHlBTlJKdEYtcmg5RFh0cE1XYm16czVoSzF1L3MxNjAwL29wZW4tdmVlYW0uanBn"
+    },
     {
       "id": "at_51387392501",
       "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
@@ -1536,70 +1600,6 @@
       "summary": "",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/sDsEU043YJ0dDjGBoi1UGLE46Xw9_OpblaV5kkHXvjqI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xMzUzNTUxNzE3LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51358967686",
-      "title": "Docker sandboxes vulnerability exposes developer API keys",
-      "url": "https://www.scworld.com/brief/docker-sandboxes-vulnerability-exposes-developer-api-keys",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sZwZEBFC7zzl5xiMcP9JBRIysxaMTMycqMHVW_YNOYFI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja181NDc1MTQ4MDAtMS5qcGVn"
-    },
-    {
-      "id": "at_51358967691",
-      "title": "JERA investigates data breach involving business contact information",
-      "url": "https://www.scworld.com/brief/jera-investigates-data-breach-involving-business-contact-information",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/seyCch0-uZNnrw6usxSDdzFh9nkgZnIBCVE_ePn3fFmw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xMDQyNjE1MDU2LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51358931497",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in...",
-      "source": "BrianKrebs via Krebs on Security",
-      "image": "https://www.inoreader.com/camo/svgp0Yobg4T0cg1IFCY88JE9oXv9C-WtS7twWi6O4gA4,q80,480x400,pf,b64/aHR0cHM6Ly9rcmVic29uc2VjdXJpdHkuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2lkY2hlY2t2ZW5kb3JsZXR0ZXIucG5n"
-    },
-    {
-      "id": "at_51358835226",
-      "title": "Java4Shell (CVE-2026-114938): what security teams need to check right now",
-      "url": "https://securityaffairs.com/204548/security/java4shell-cve-2026-114938-what-security-teams-need-to-check-right-now.html",
-      "summary": "Java4Shell exposes OpenJDK runtimes to remote code execution, putting applications like Jenkins and Confluence at risk. Security teams know which versions of Jenkins and Confluence they run. But do they know which Java runtime sits underneath? That question has become urgent following the November 17, 2026 disclosure of Java4Shell (CVE-2026-114938),...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sXMy0V9GSQFobLtrv7tKvl9eLhYBwI9FLKsjInyl-Hko,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL0dlbWluaV9HZW5lcmF0ZWRfSW1hZ2VfaDAwb3F1aDAwb3F1aDAwby1lMTc5NjIyMzgyMjc5Ny5qcGc"
-    },
-    {
-      "id": "at_51358771421",
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0)...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sthVp0tURbGUIDmZXIKlpDybQgSm4uPhV-lUSLGpUA-Q,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpVmdGZXdtSWtVY3c5MVU3Q29PT3Z3RnNOeVdiSzUxc05HU3NYZXJvSkFHT0c1NkNRdUMzeDJ3ek0tUFZNRm1Td1FPckwtQ3k5YU9wLW9JVGJsTGpXdEtuVnpXMUlQQldEdlJ5LTVlWDlrNk1zZklMSXd2NmJZMFZuSjhBczBOZG9zUGEyNlVXVG1tR0FCcFRwOGd4bExlSkoyTVQzRENvVXc3NklrVlF2bzQ0eS1BLTFzQzROSl95eUhTUGZkL3MxNjAwL2hwZS5qcGc"
-    },
-    {
-      "id": "at_51358668512",
-      "title": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
-      "url": "https://cybersecuritynews.com/mcp-oauth-flaws/",
-      "summary": "Security flaws in three major online services could have let attackers gain access to AI-connected accounts after a signed-in user clicked a single malicious link. The findings cover a cloud collaboration platform, a social network’s advertising tools, and an online payments provider’s merchant tools. Depending on the permissions involved,...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sC_MB33WEz84HLzkBAl3Wh_pvvQdqCqX6IH9slhOk_rI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoQmJielJxZWFkQ3ZLWWtiZWpXQW9FLTZZazRxTy1mYUp3VHFVVlZTb0dBazhwQ1FVbDBsenZUWXgzWloyZDFHQVA5eUxGVTlqdmFtcDNNTk9IdGk2YnlaaWV2bFNFcjBjOUdxNGxIdVhOYnA5d2JCWVlFS3BDTGVTVkRwQktjUUdfNzhwZUFmamFxbmJhLVZZZ2ZPSUdYNFlnbzcwRV9Ba19POFhpakhHUk0tNVJwa1RPWk9hZ29yWUVvRlEvczE2MDAvQXV0aG9yaXphdGlvbiUyMGNvZGUlMjBpcyUyMHNlbnQlMjBhZnRlciUyMHRoZSUyMHVzZXIlMjBhcHByb3ZlcyUyMGFjY2VzcyUyMChTb3VyY2UlMjAtJTIwU2FsdCUyMExhYnMpLndlYnA"
-    },
-    {
-      "id": "at_51358568084",
-      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-      "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek.",
-      "source": "SecurityWeek News via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51358467635",
-      "title": "Critical Gemini CLI Vulnerability Lets Hackers Run Malicious Commands Without Login",
-      "url": "https://cybersecuritynews.com/gemini-cli-security-flaw/",
-      "summary": "A critical vulnerability in Google Gemini CLI’s automated GitHub Actions workflows could let remote attackers execute commands and read sensitive files through crafted GitHub issue text. Tracked as CVE-2026-85259, the flaw affects legacy workflows in Gemini CLI and the run-gemini-cli GitHub Action from before May 12, 2026. Google published the...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sDfb_NtdmxuJlRI524v2XPr-Nz3T5z8CNjPkpA3Ap8R8,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtR2VtaW5pLUNMSS1WdWxuZXJhYmlsaXR5LndlYnA"
     }
   ]
 }
