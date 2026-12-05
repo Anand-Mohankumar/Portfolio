@@ -1537,7 +1537,7 @@ document.addEventListener('DOMContentLoaded', observeMutations);
 //   - random blinks, sometimes a double blink
 //   - idle: breathing, slow sway and random glances while the cursor is still
 //   - click / tap: a quick nod plus a double blink
-//   - the frame leans in (zooms) while the cursor is near the face
+//   - the frame zooms on direct hover (CSS)
 //   - prefers-reduced-motion: eyes still track, no idle motion or lean
 // The frame loop only runs while the Home window is on screen and the tab is visible.
 (function initProfileCharacter() {
@@ -1567,12 +1567,10 @@ document.addEventListener('DOMContentLoaded', observeMutations);
     doubleBlinkChance: 0.18,
     idleAfter: 2.2,                    // seconds without cursor movement before idle glances
     glanceEvery: [1.6, 4.5],
-    glanceHold: [0.6, 1.4],
-    zoomMax: 1.45,                     // frame scale when the cursor is over the face
-    zoomNear: 2.6                      // frame radii over which the zoom eases in
+    glanceHold: [0.6, 1.4]
   };
 
-  const frame = character.closest('.profile-avatar-frame');
+  const avatar = character.closest('.profile-avatar');
   const home = character.closest('.window-card');
   const pupils = character.querySelectorAll('.av-pupil');
   const lids = character.querySelectorAll('.av-lid');
@@ -1595,7 +1593,6 @@ document.addEventListener('DOMContentLoaded', observeMutations);
   let glance = null;               // {until}
   let nextGlance = rand(o.glanceEvery[0], o.glanceEvery[1]);
   let nod = 0;                     // click reaction, 1 -> 0
-  let zoom = 1;                    // last frame zoom written
   let pointer = null;              // latest cursor position on screen
   let scale = 0;                   // css px per canvas px
   let last = performance.now();
@@ -1625,7 +1622,7 @@ document.addEventListener('DOMContentLoaded', observeMutations);
   document.addEventListener('pointermove', e => point(e.clientX, e.clientY), { passive: true });
   document.addEventListener('touchstart', e => { const t = e.touches[0]; if (t) point(t.clientX, t.clientY); }, { passive: true });
   document.documentElement.addEventListener('mouseleave', () => { pointer = null; target.x = 0; target.y = 0; });
-  character.addEventListener('pointerdown', () => {
+  avatar.addEventListener('pointerdown', () => {
     if (!home.classList.contains('background-window')) { nod = 1; scheduleBlink(0, true); }
   });
 
@@ -1680,28 +1677,6 @@ document.addEventListener('DOMContentLoaded', observeMutations);
     }
   }
 
-  // ---- lean-in zoom: 1 far away, zoomMax with the cursor over the face -----
-  function stepZoom() {
-    if (!frame) return;
-    let z = 1;
-    if (pointer && !reducedMotion) {
-      const r = frame.getBoundingClientRect();
-      if (r.width) {
-        const radius = (r.width / zoom) / 2; // un-zoomed radius
-        const d = Math.hypot(pointer.x - (r.left + r.width / 2), pointer.y - (r.top + r.height / 2)) / radius;
-        if (d <= 1) z = o.zoomMax;
-        else if (d < o.zoomNear) {
-          const t = (o.zoomNear - d) / (o.zoomNear - 1);
-          z = 1 + (o.zoomMax - 1) * t * t * (3 - 2 * t);
-        }
-      }
-    }
-    if (Math.abs(z - zoom) > 0.004) {
-      zoom = z;
-      frame.style.setProperty('--avatar-zoom', z.toFixed(3));
-    }
-  }
-
   // ---- frame ---------------------------------------------------------------
   function tick(ts) {
     raf = visible ? requestAnimationFrame(tick) : 0;
@@ -1713,7 +1688,6 @@ document.addEventListener('DOMContentLoaded', observeMutations);
     if (!glance) aim();
     stepBlink(dt);
     stepIdle(now, dt);
-    stepZoom();
 
     gaze.x += (target.x - gaze.x) * o.easeEyes;
     gaze.y += (target.y - gaze.y) * o.easeEyes;
@@ -1762,8 +1736,6 @@ document.addEventListener('DOMContentLoaded', observeMutations);
       target.x = target.y = 0;
       glance = null;
       nod = 0;
-      zoom = 1;
-      frame?.style.setProperty('--avatar-zoom', '1');
     }
     if (visible && !raf) { last = performance.now(); measure(); raf = requestAnimationFrame(tick); }
   }
