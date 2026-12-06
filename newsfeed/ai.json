@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-05T18:00:18.609388+00:00",
+  "updatedAt": "2026-12-06T00:06:25.061715+00:00",
   "articles": [
+    {
+      "id": "at_51392668298",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security...",
+      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/sSGc5Zx2zdGX0BaqsJ9aG_3xjeqzC-DdpVdaGMyE8vNk,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMi9pbWFnZS53ZWJwP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
+    },
+    {
+      "id": "at_51392005423",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": ""
+    },
+    {
+      "id": "at_51391830872",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that...",
+      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/sOGv-jmX82LAzUlqkwNR3tRIHO1_rNiPvW0KdhXAcyuM,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8wNS9TVEs0NTNfUFJJVkFDWV9FX0NWaXJnaW5pYS5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
+    },
+    {
+      "id": "at_51391534794",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sIJlvBrVChtjEIaQfKdJQ6XVNC93JTa0ShYMi84-Y4BI,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNy95b3V0dWJlLW11c2ljLWljb24uanBnP3Jlc2l6ZT0xNjAwLDEwNjc"
+    },
     {
       "id": "at_51390784629",
       "title": "Jensen Huang does not recall",
@@ -1568,38 +1600,6 @@
       "summary": "Verified Garbage is an experimental cryptography library written entirely by LLMs.",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/sVgUlWaMC3cSnfC_lLR04rptpN2qMGbMwOKRxCr8f5GI,q80,480x400,pf,b64/aHR0cHM6Ly92ZXJpZmllZC1nYXJiYWdlLmRldi9hc3NldHMvYW5ub3VuY2luZy12ZXJpZmllZC1nYXJiYWdlL21sLWtlbS1yeXplbi05OTUweC5wbmc"
-    },
-    {
-      "id": "at_51340660097",
-      "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls (1 minute read)",
-      "url": "https://saybackend.com/blog/code-mode-explained/?utm_source=tldrai",
-      "summary": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sSOYZrj_kXNBM48n8XU1-dCENeICBG_sWL_ME5YIyvI8,q80,480x400,pf,b64/aHR0cHM6Ly9zYXliYWNrZW5kLmNvbS9pbWFnZXMvMjAyNi1jb2RlLW1vZGUtZXhwbGFpbmVkLW9nLnBuZw"
-    },
-    {
-      "id": "at_51340660102",
-      "title": "d1.3-ultra (2 minute read)",
-      "url": "https://x.com/liquidai/status/2126374995399975380?utm_source=tldrai",
-      "summary": "d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sy5EeF1FQMuUN11Hj08DfN_il-2PyoTurMjC67Mw2r_k,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0hZSm1qRExYb0FBUVk1UT9mb3JtYXQ9d2VicCZuYW1lPWxhcmdl"
-    },
-    {
-      "id": "at_51340660104",
-      "title": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe) (17 minute read)",
-      "url": "https://flaviocopes.com/google-ai-account-bans/?utm_source=tldrai",
-      "summary": "A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it,...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sN-StrQslN4QnLL0QCa0SpIry59Fpe5eLKOnoeQxSSOI,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuZmxhdmlvY29wZXMuY29tL2dvb2dsZS1haS1hY2NvdW50LWJhbnMvb2cuanBnP3Y9MDliMjgyMDE"
-    },
-    {
-      "id": "at_51340530000",
-      "title": "AI agents make the strongest case yet for hybrid cloud",
-      "url": "https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud",
-      "summary": "The next phase of agentic AI will require more deliberate decisions about what to automate, which models to use and where those models should run. My discussion with Carsten Thoma, president and executive chairman of Celonis, brought those decisions together around a practical question: Does the organization, from business process owners to IT leaders,...",
-      "source": "[email protected] (Rob Strechay) via VentureBeat",
-      "image": "https://www.inoreader.com/camo/sGZV7_vok9r_hzucasxaNq5jGwlBNv3taghwNmTioTZM,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvMzZrbW9nbTYydk9Tbzl1SWtLNzFvci8wYzM3YWJhNjU4YWJjNGU3YTQwZDcwMTFhZmMyOTJkZi9HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzZoOTBqdTZoOTBqdTZoOTAuanBlZz93PTE2MDAmcT04MA"
     }
   ]
 }

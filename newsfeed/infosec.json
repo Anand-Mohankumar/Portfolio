@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-05T18:00:18.704609+00:00",
+  "updatedAt": "2026-12-06T00:06:25.369683+00:00",
   "articles": [
+    {
+      "id": "at_51392061072",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s2P6NuQoyZeAkQCSfLYiPv0vh7pFKpcDLzp9txH7NkOo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDUvbWl4cGFuZWwtaGVhZGVyLmpwZw"
+    },
+    {
+      "id": "at_51391760982",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sYbhXDJQuKUQzFmvDBxxbQWxfqq7Tfnly00iXyOldAOA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjIvMDUvMTIvYWktY3liZXJzZWN1cml0eS1oYWNrZXIuanBn"
+    },
+    {
+      "id": "at_51391620232",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/skQoOVE7Ecs9ezC2M470RD14p7ycVDixz585H_QVENus,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUEdDNUozcm9ieEtfWEd6ampnMkttd2NkMlpxenJZaG9IcFFrb1JOZTJ4Z3ZvRUNEazRfdGo3ejRGdnowRWRDV3NXUF9NOEI3YmVhLWU2Qnc5UVBrNjRTVXdZVTZST2plVEItMTZmVzV5eXZna2lCa2k1MXc2ZzFpNkp6MmlVRTJyOVFHdlhLanlrYTlzV3JnWDNXTVB1cXBCWXExek1rOVhQTUdOTDBpdmpXTGd5RTQtMjRacnd5OTNnYzgvczE2MDAvb3Blbi1haS5qcGc"
+    },
+    {
+      "id": "at_51391553022",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
+      "source": "Associated Press via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51391389601",
+      "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
+      "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
+      "summary": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed in the underlying mathematics, rather than being introduced by a software update. They said the...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/ss0LfxA1lLm7n-87oyDODIw1ysjFGH5lidobX1HNugqE,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvT3BlbkFJLWFuZC1BbnRocm9waWMtQ3J5cHRvZ3JhcGh5LVdlYWtuZXNzZXMud2VicA"
+    },
+    {
+      "id": "at_51391309325",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sO6WiWBkZDklisy_3K2_5xz2rn_LQDTaPLzG0K-L5dko,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpWTRPT05sN1BvQ2F3XzRaVTdmdDF4SXIzWlE0ZTFYemJ3NHZpZ0o5amxZX0lWSXVxWDFSNEUyV0N3bkpkU3VMNng0djhyZng5cjNPUTdBcVhKQjFjcFBkM0x5b0dodjJlTmJPN29Ea2dUZlViTHRPN0RLS2xveTQyaFJYMzZYT0lyUmZjcGZPb3I4NmRLTWJMQTlYTDhIaXU0UmpCUGVNUzRkUUoyMkRiNzhLU1pxeTl4T2U4ZU90SU5HdzQvczE2MDAvZmJpLWFpLnBuZw"
+    },
     {
       "id": "at_51390110980",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -1552,54 +1600,6 @@
       "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level...",
       "source": "[email protected] (The Hacker News) via The Hacker News",
       "image": "https://www.inoreader.com/camo/sisV0GuTXZd3W4Xcx8Eyx1anBNS0ERmh4t3QGgTdPLBo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqT3VJTng4REJBUGdsakV0YWpBZlRkMnNxaTRwUHMxek5vV2prTDhLdlVNZWtaZlZQbXY3eGV4RGVyWTh0a2psYmpnV2dfX2pDbWJLbUZhM0VJcDVfTGVaUlFhTS1nOHhZa3U1U0dWbFU0SERWOWhWeHczb3hjRF90QlFBWjNCLU9pUWFteUNUeWd6MXcyRUg2TUcycW9iZTZoUF9LcnU2V2J5ZXk2Q3NlWW9aZDFVR2ZTRTBTSklVbGpWVUUvczE2MDAvYW5kcm9pZC1wYXRjaC5qcGc"
-    },
-    {
-      "id": "at_51359819912",
-      "title": "Django4Shell High-Severity Flaw Could Let Hackers Execute Malicious Code on Web Servers",
-      "url": "https://cybersecuritynews.com/django4shell-vulnerability/",
-      "summary": "Django released security updates on December 2, 2026, to fix a high-severity flaw that could let attackers run malicious code on web servers using the Python framework. The vulnerability, known as Django4Shell and tracked as CVE-2026-124827, affects GeoDjango, the part of Django that handles geographic data. The Django team credited...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/svwMxk4GM311oUUvBQe6Q6ZBvaAd0zmlzPF_RRLYjIsc,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRGphbmdvNFNoZWxsLndlYnA"
-    },
-    {
-      "id": "at_51359646278",
-      "title": "Name resolution is the dependency under every other control and belongs to nobody in security",
-      "url": "https://www.scworld.com/tech-explainer/name-resolution-is-the-dependency-under-every-other-control-and-belongs-to-nobody-in-security",
-      "summary": "",
-      "source": "SC Editorial Intelligence, expert reviewed via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sLKfZTM1MkFAcEePPiBKhSmFoMA5O90bTwwOmFrQWJA8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvVGVjaC1FeHBsYWluZXJfTmV0d29yay1zZWN1cml0eS5qcGc"
-    },
-    {
-      "id": "at_51359418766",
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/siBKmI8Pk_jRRFUPLT_RVhxiZuNUkd_qf9CVZW3_yZME,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDIvcGNsb3VkLmpwZw"
-    },
-    {
-      "id": "at_51359407557",
-      "title": "How to Save 450 Analyst Hours per 1,000 Alerts: A Guide to Building a Stronger SOC in 2027",
-      "url": "https://cybersecuritynews.com/how-to-save-450-analyst-hours-per-1000-alerts-a-guide-to-building-a-stronger-soc-in-2027/",
-      "summary": "If your SOC suddenly had 450 extra analyst hours, where would you invest them? In threat hunting? Improving detection coverage? Investigating sophisticated attacks that rarely receive enough attention? For many security teams, these activities remain on the to-do list while incoming alerts consume most of their working hours. According...",
-      "source": "Balaji N via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sPoeavKNtNnHjQw72HzQsTcxcTsvB2BjS2XqfuIdDe4w,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VocEgtTlBqdm9KZllHSW00Yld6cVR6MEtBN2ctZDhVeEcwVXhkdlFlaVI0eDRmbC1NVFAxMjBnUkpUT1N1X2Fxdld2aHFBczVXaTU2ejZVZHB0dzJVUHp4bktEdk80bzBDXzF6dmltanVKSU9lc2MtcmN3WWdDX2UzXzFBaUY1Y3FNQ0R6T1JSR3hpQl8zZ0tmQ3JwSURHVm5LM1hDYU5HeDI2b1NEV3VGdXNOUl9ueFJWNEJwQnBMQ000ZTgvczE2MDAvaW1hZ2U1LmpwZy53ZWJw"
-    },
-    {
-      "id": "at_51359300568",
-      "title": "Node.js Issues Security Alert Over High-Severity Flaws Affecting Three Major Versions",
-      "url": "https://cybersecuritynews.com/node-js-issues-security-alert/",
-      "summary": "The Node.js project has issued a security alert for its 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, December 9, 2026. The advance security notice, updated December 2, says the highest severity rating is High for each of the three lines. The alert gives developers and system administrators...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/snM7fvxSOMV1Odg25lgZobejsOcX0B1WyDHO4z6BdYXw,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTm9kZS5qcy1Jc3N1ZXMtU2VjdXJpdHktQWxlcnQud2VicA"
-    },
-    {
-      "id": "at_51358967684",
-      "title": "Researchers discover a method to bypass Windows TPM lockout counters",
-      "url": "https://www.scworld.com/brief/researchers-discover-method-to-bypass-windows-tpm-lockout-counters",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sDsEU043YJ0dDjGBoi1UGLE46Xw9_OpblaV5kkHXvjqI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xMzUzNTUxNzE3LXNjYWxlZC5qcGVn"
     }
   ]
 }
