@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-06T07:35:23.567019+00:00",
+  "updatedAt": "2026-12-06T17:10:59.302373+00:00",
   "articles": [
+    {
+      "id": "at_51397448578",
+      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125",
+      "url": "https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html",
+      "summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal UltraMob: Android and iOS Spyware framework Government Malware Was Just Sitting on...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51397324638",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s7OeF1m7gEyEWSva2Au-9J4lCu-A9x4knEZJNHJzBMsE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDQvbW9uYXNoLmpwZw"
+    },
+    {
+      "id": "at_51396542878",
+      "title": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
+      "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+      "summary": "On December 3, 2026, DoorDash disclosed that hackers used automated artificial intelligence tools to access user data, including phone numbers and delivery addresses. DoorDash discovered the breach in November, shut down unauthorized access, launched an investigation, and patched the affected systems but has not disclosed how many people were...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/spyraiaHk0dLwPo8HfH5egPFAGNnGIGMGQmN2adjPi1U,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1Vc2UtQUktdG8tQnJlYWNoLURvb3JEYXNoLWFuZC1TdGVhbC1Vc2Vycy1Ib21lLUFkZHJlc3Nlcy1hbmQtUGhvbmUtTnVtYmVycy53ZWJw"
+    },
+    {
+      "id": "at_51396035853",
+      "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini – INTERNATIONAL EDITION",
+      "url": "https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html",
+      "summary": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. BreachForums leak was copied on handover day in August, not stolen in NovemberHackers exploit...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sipvOyBoxz2AXi2WIy_ZqJtpjI--D-5iZYnS_Khjf8nk,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzA5L3NlY3VyaXR5YWZmYWlycy1uZXdzbGV0dGVyLmpwZw"
+    },
     {
       "id": "at_51394517238",
       "title": "Greece takes tax portal offline after cyberattack on government systems",
@@ -1568,38 +1600,6 @@
       "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
       "source": "Bill Toulas via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/sC5gVQtwwilApKP9r0HizShfa8eTvzoOurI-9zsj27ss,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMTYvcm9ib3QuanBn"
-    },
-    {
-      "id": "at_51361269251",
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sXuXw7uaqRxq3U85lUiOJOlV7cjbSWJgNtkkKr0s1df0,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMDUvMTMvRm94Y29ubi1oZWFkcGljLmpwZw"
-    },
-    {
-      "id": "at_51360318462",
-      "title": "NSA Urges Immediate Shift to Post-Quantum Cryptography to Protect National Security Systems",
-      "url": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/",
-      "summary": "The U.S. National Security Agency is urging owners, operators, and vendors of National Security Systems (NSS) to speed up their move to post-quantum cryptography (PQC). In a December 1 cybersecurity advisory, the agency said teams can reduce risk now by finding where vulnerable cryptography is used, updating network services and signing systems,...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sABBnWBGcp1af-95jgdSrob955-6CFDmrlmDoesD5ITI,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTlNBLXBvc3QtcXVhbnR1bS1jcnlwdG9ncmFwaHkud2VicA"
-    },
-    {
-      "id": "at_51360242099",
-      "title": "OpenAI models compromise secure network in government-backed testing",
-      "url": "https://www.scworld.com/brief/openai-models-compromise-secure-network-in-government-backed-testing",
-      "summary": "Advanced artificial intelligence models from OpenAI have successfully breached a hardened network simulation, demonstrating the potential for autonomous cyberattacks without human intervention, based on information published by The Register.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sIcU-W1f4NPut2_V-k2hxo-zhZQJWAj_CewWUbaVFX4Y,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDUvQWRvYmVTdG9ja182MDM3MjM0NTZfRWRpdG9yaWFsX1VzZV9Pbmx5LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51360242103",
-      "title": "How a 'galactic-sized' attack met a planet-sized overreaction",
-      "url": "https://www.scworld.com/perspective/how-a-galactic-sized-attack-met-a-planet-sized-overreaction",
-      "summary": "The industry may have overreacted to the Anthropic cryptography news, but AI’s impact was real.",
-      "source": "Keenan Skelly via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/seMRQChGjsN5lMS723UCOBSFONhqDjOYu8P20VFWwTjo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvQWRvYmVTdG9ja18xNzc0NzcxMDE1LXNjYWxlZC5qcGVn"
     }
   ]
 }

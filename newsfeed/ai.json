@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-06T07:35:23.534265+00:00",
+  "updatedAt": "2026-12-06T17:10:59.510978+00:00",
   "articles": [
+    {
+      "id": "at_51397810203",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/s-B8mNNKxB76NKtvHjiRF1gpTvnX-8H6_Ct6lZ7k5yjs,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS9NYXgtSGVhZHNob3QucG5nP3Jlc2l6ZT0xNjAwLDkwMA"
+    },
+    {
+      "id": "at_51397771433",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already...",
+      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/sYgUkP0LMcg7s1DMiXJHvR-EnE0LiD-EpuTaK7Z9oLNI,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8wNS9TVEs0NjdfQUlfTXVzaWMud2VicD9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
+    },
     {
       "id": "at_51392668298",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -1584,22 +1600,6 @@
       "summary": "Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality.",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/s0BulFZYUDxDKxK34hACjoXhCiKxpljvY2BXnzKmftQA,q80,480x400,pf,b64/aHR0cHM6Ly9wZW5nYW5keS5jb20vYXNzZXRzL3Bob3Rvcy9ldmVudHMvMjAyNi1ldmFscy1ib29rLWxhdW5jaC1jLTE2MDAud2VicA"
-    },
-    {
-      "id": "at_51340660089",
-      "title": "Does Task Framing Change How Claude Code Works? (9 minute read)",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html?utm_source=tldrai",
-      "summary": "A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51340660092",
-      "title": "Verified Garbage: An Experimental Formally Verified Cryptography Library (4 minute read)",
-      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/?utm_source=tldrai",
-      "summary": "Verified Garbage is an experimental cryptography library written entirely by LLMs.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sVgUlWaMC3cSnfC_lLR04rptpN2qMGbMwOKRxCr8f5GI,q80,480x400,pf,b64/aHR0cHM6Ly92ZXJpZmllZC1nYXJiYWdlLmRldi9hc3NldHMvYW5ub3VuY2luZy12ZXJpZmllZC1nYXJiYWdlL21sLWtlbS1yeXplbi05OTUweC5wbmc"
     }
   ]
 }
