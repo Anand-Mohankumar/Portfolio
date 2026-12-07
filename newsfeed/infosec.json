@@ -1,6 +1,478 @@
 {
-  "updatedAt": "2026-12-07T08:14:29.050589+00:00",
+  "updatedAt": "2026-12-07T21:56:23.038687+00:00",
   "articles": [
+    {
+      "id": "at_51409489523",
+      "title": "CISA flags exploited Microsoft Azure API Management flaw",
+      "url": "https://www.scworld.com/news/cisa-flags-exploited-microsoft-azure-api-management-flaw",
+      "summary": "CISA flags an exploited Azure API Management flaw that exposes secrets and enables admin access.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sTJDbrfFht4om9rsic134t13PatSN8z2gTnTTndanZqU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDUvMDUwMzI0X21pY3Jvc29mdF9henVyZS5qcGc"
+    },
+    {
+      "id": "at_51409197137",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sdsi_mpheOZUH_cSxReSkRzOqkO7HLWAhB1i7cuKTeOo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcvTEcuanBn"
+    },
+    {
+      "id": "at_51408822757",
+      "title": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. CISA adds Microsoft Exchange Server vulnerability CVE-2026-145693 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Microsoft Exchange Server flaw, tracked as CVE-2026-145693 (CVSS score of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51408347593",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s_-x63g9-t1a5vRPtwuCHYOS46ziy1GCTHZnXtTSsE-s,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnZXd4Y3JWVy1oSnJwdzBoa2w1YzJGMjdyQjZmZW8yX2lONzdPYmNYSFRDWlFha216VXdzaDZCWjRwYzRzNk15dDlBbkFIdGdQSVNJRkxkS19RSi13Y3pmR1poLXpjQTk1NDNPWDF4OGQxc3FDVFppdV9IT0p3S3RxVUNjT192eFA0alM0SlJHRUpRLU9VQ1pYc3NFM2syWUJJRGxkcmg0bEU3MkIxWEpCNXNwMWZsNzIwdVpJcklfWEtUUjZXL3MxNjAwL2FwZXJlby5wbmc"
+    },
+    {
+      "id": "at_51408305852",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/soxg4iXb2rZapnLb0a4dvhr2RlI_4K-ygz4PZecSLOu4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcva2V5LmpwZw"
+    },
+    {
+      "id": "at_51408305873",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/soOrSBeOSe7yWzQ2Rm9bLjh0t6JFkIn_jON-kunKxkuU,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcvTWljcm9zb2Z0LUF6dXJlLmpwZw"
+    },
+    {
+      "id": "at_51408106606",
+      "title": "An acquisition adds exposure before it adds the access to manage it",
+      "url": "https://www.scworld.com/practitioner-decision-guide/an-acquisition-adds-exposure-before-it-adds-the-access-to-manage-it",
+      "summary": "",
+      "source": "SC Editorial Intelligence, expert reviewed via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sfC0zBuquh7vShM4e0-Yeqpga9zgarMeBMs-gEmBPlVQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvUHJhY3Rpb25lci1EZWNpc2lvbi1HdWlkZV9BdHRhY2stc3VyZmFjZS1tYW5hZ2VtZW50LmpwZw"
+    },
+    {
+      "id": "at_51407588872",
+      "title": "Detection coverage is counted in techniques and bounded by telemetry you may not collect",
+      "url": "https://www.scworld.com/feature/detection-coverage-is-counted-in-techniques-and-bounded-by-telemetry-you-may-not-collect",
+      "summary": "",
+      "source": "SC Editorial Intelligence, expert reviewed via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sXmo-toy-K413W5lbhTKfy96FJRkNWiDmAi0-AXgY3L0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvVGVjaC1FeHBsYWluZXJfU2VjdXJpdHktb3BlcmF0aW9ucy5qcGc"
+    },
+    {
+      "id": "at_51407588878",
+      "title": "How to build an OT detection and response program",
+      "url": "https://www.scworld.com/implementation-guides/how-to-build-an-ot-detection-and-response-program",
+      "summary": "",
+      "source": "SC Media Editorial Intelligence, reviewed by Howard Wolfe via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s_2X28zLe2iWeBQ9w3gcDxoWD9IX5jGms7aawXSstRGc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvSW1wbGVtZW50YXRpb24tR3VpZGVfU2VjdXJpdHktYXJjaGl0ZWN0dXJlLmpwZw"
+    },
+    {
+      "id": "at_51407588879",
+      "title": "Can our team withstand a cryptographic shock tomorrow?",
+      "url": "https://www.scworld.com/perspective/can-our-team-withstand-a-cryptographic-shock-tomorrow",
+      "summary": "That’s the question security teams must answer today – and it will take long-term foresight and preparation.",
+      "source": "Roger L. Cloutier, Jr. via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sWnfjYEBeAFHLaTAtvtCht4h7OQUik5uk0ByXA5lnRyg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwMzI2X3F1YW50dW1fY3J5cHRvZ3JhcGh5LmpwZw"
+    },
+    {
+      "id": "at_51407575207",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/srtYE8w-sP_Xb71vbtQuIZAezBDB1OGjQy34Q3lRNwB4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoMjQyQWR3V2dDeWFtdmd6ZVdHOGszWmh5cGhlbmh5cGhlbjdIVTJCdXJONDFJN0M5VEppUHlNTHFsWkZJbzg2dnktek5rWWxfcEZtY3RTYVZuWXJUS1JtRENGRmFiWElJemNUM1ZpWVUwOFlJcm5fa3lTcGF0REl3OXZGNWJUd3RYeDQ4emlMb09zaS1ZT0FONTNwM0VYR3hOQVpCN00yNm1seXZ1Y1EzeWVfM0RwWGhVbmlMaDJVZmVRLW93UTR3OTFEYWF6UC9zMTYwMC9jeWJlcnJlY2FwLmpwZw"
+    },
+    {
+      "id": "at_51406431435",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+      "source": "Sponsored by Flare via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sHZc8bhS7w45TdnjYQVGyF6ESFnD21UcIfCyECv27zvY,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvcG9zdHMvMjAyNi8xMi8wNy9nYW1pbmctY29uc29sZXMuanBn"
+    },
+    {
+      "id": "at_51406427297",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s23NHkd3YLTThwz4Ka4XGhM1snEGD38FGAYYkukf3ntU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoMFB5VjhDekhDZHNUZ2x0VGJGV1VZeTAxWEVkcmpsanlQZFllSlFHOEJWdjJabkVCa244NW1Xek5TajNlT2lxMGRyTE1BYTdtbl9zYWFtVXVub2N1RXFUQWh0RFpKZjhUMU1UREh6MlhSbm8zV1pEWFVrNG43UWlNVTNmS2I4U3NldWltbTlzUElFdzBuVDFRcGlkaWN5MHpCQ2p1TmIwWjkwUEVTeGdYcGFsN1dMb3FlaHlhamV4WnNRcHMvczE2MDAvY29yZS5qcGc"
+    },
+    {
+      "id": "at_51406427324",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/smuabgGCk6u-X5BtkW0NO4CQzJuQPzCtTvqoOguzFye8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0Vobnh4ZHczWnRScXBJUkNyU1ZOTTZHcTg5aHI5TjZIbEtuZThVczJVdHJYVzN0ZExyM1F2bG9KNkxSV0Z6dGZTYThQLWFzVmp2Vm5HSFVjakFTSzlRVnJpZFNHbGRUaTVpNnpJVElFRzBJelJVM2ttVW1TQWR6RlhhdXFpX1JZV04xenB4a28yY01iN28yMzAyZmJTSGVKcDdTQ1ZfbXBEWnFvMm5VM2dxQnpTd2FrdkhjUl95YTJfemd6ZEtOL3MxNjAwL3RlYW12aWV3ZXIucG5n"
+    },
+    {
+      "id": "at_51406423203",
+      "title": "Novee Cyber Security launches autonomous Infrastructure Pentesting tool",
+      "url": "https://www.scworld.com/brief/novee-cyber-security-launches-autonomous-infrastructure-pentesting-tool",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/ss125Q8Jeib60NWL4ZxapZ8COe5m2L_KXVuUT2_IB_9M,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjU1NzM1NzUzLTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51406423208",
+      "title": "Monash IVF Group reports data breach involving patient health information",
+      "url": "https://www.scworld.com/brief/monash-ivf-group-reports-data-breach-involving-patient-health-information",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sb-4c8MajRmoActtaBpan4pigk-hkNYi9ZXe0wB7jLEs,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjMxNTg3NzA0LXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51406423210",
+      "title": "Principal Financial Group addresses security incident",
+      "url": "https://www.scworld.com/brief/principal-financial-group-addresses-security-incident",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sdIR3gXO9uuHqhbLKMmVegqqEDDsIht1ZHZN7_vH-BFU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xMzI0MzI5NDAzLTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51406423212",
+      "title": "Transnet declares force majeure after malware disrupts South African container terminals",
+      "url": "https://www.scworld.com/brief/transnet-declares-force-majeure-after-malware-disrupts-south-african-container-terminals",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s5HTtQG15rysRdBCN2iJcPqE1hrlNV_E-qLFIVUaqd00,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xMDgxOTMwMTU2LTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51406423216",
+      "title": "Liberty Mutual investigates data breach involving third-party vendor",
+      "url": "https://www.scworld.com/brief/liberty-mutual-investigates-data-breach-involving-third-party-vendor",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sfa3l2gbxhj2BMhZVxLH4VU7aGMT5K5cj1vUoTjYUIrA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTk1NTc3MTMyLTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51406335601",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/syxDw6s5uyTSo_S4-7zDGsGjgW_j3zKOQm2UnkQlKfeo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcvZG9vcmRhc2guanBn"
+    },
+    {
+      "id": "at_51406207151",
+      "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
+      "url": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
+      "summary": "Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks. As of December 7, researchers...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sTfhNFhh3cyANZJqZMEu4VwraTqYcwFmpJl_EX3S3SoM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1TdGVhbC1IYXNoaUNvcnAtUmVsZWFzZS1LZXlzLVRoYXQtQ291bGQtVHVybi1UcnVzdGVkLVRlcnJhZm9ybS1hbmQtVmF1bHQtVXBkYXRlcy1NYWxpY2lvdXMud2VicA"
+    },
+    {
+      "id": "at_51406091266",
+      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sry54YZFRO5l5pKJPv74Me6QyfrCoEMU7LUkTlaAIxfs,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8xMi9jeWJlci1zZWN1cml0eS1pbnZlc3RtZW50LmpwZWc"
+    },
+    {
+      "id": "at_51406032367",
+      "title": "Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour",
+      "url": "https://cybersecuritynews.com/payment-certificate/",
+      "summary": "Hackers used a Chilean logistics and e-commerce company’s stolen payment certificate and private key to submit 49 fraudulent payouts worth 249 million Chilean pesos, or about $265,000, in under an hour. A live payment provider accepted and processed the instructions, issuing a transaction ID for each one. The records show that the payouts entered...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s6lYG-g_p-bBsdBomOa_YE3GFpqoukD-YGctvosyDdYs,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VneDU3aXE3V2duNlhNcFNOUW1Md3NEczZ1SUtHUkE2M3Z1eTFBM3pKcWE5b1plWGRFU2RmQVBRblJCb2h5cGhlbmh5cGhlbnVXUFNGUEdQazhvc2hfRExZa2dHVTV6NjdIeGhWLWowRDNCQUZnRmtwV2hFRjBMRjlFeVlpSDI3aHJ5UzNpalFaYU1tNExKS2dFQmNubUpySmUxbDFVMTBIWnZCMHZoWWNjVmpDSHpmMWtnODcxeU5BZHZ2X1B3T1NCTVJmZXJBL3MxNjAwL1RoZSUyMGdhdGV3YXklMjBhdHRhY2slMjBjaGFpbiUyMChTb3VyY2UlMjAtJTIwSHVudC5pbykud2VicA"
+    },
+    {
+      "id": "at_51405949070",
+      "title": "Critical TeamViewer Vulnerability Lets an Attacker Execute Code Over a Network",
+      "url": "https://cybersecuritynews.com/teamviewer-remote-code-execution/",
+      "summary": "TeamViewer released security updates on December 7, 2026, to fix a critical vulnerability chain that could let an attacker run code on an affected device over a network without signing in. The issue, tracked as CVE-2026-125690, affects clients used with TeamViewer Remote, Tensor, and ONE. The company said it had no indication of exploitation...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/slgU7AWNXLGQkKlq5miHuljcqHjibc_rKCU1P940maAM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVGVsZWdyYW0tUkNFLVZ1bG5lcmFiaWxpdHkud2VicA"
+    },
+    {
+      "id": "at_51405949073",
+      "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
+      "url": "https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
+      "summary": "New York, USA, December 7th, 2026, CyberNewswire Former Microsoft, CyberArk, and SafeBreach executives join as company accelerates machine and agent identity security strategy heading into 2027. AppViewX, the leading machine and agent identity security company built for the AI and quantum enterprise, today announced the appointment of...",
+      "source": "Cybernewswire via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/suuJ0B1uFvm_0gziT9ugdkDD1CDIy1xcWsgb-hJDQu28,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnenhfZmFZNzZ2d01VYXB0OG84V2dwM1loUHVFMjgyQVVQZlF3YVBOUzlqeVNjaUhWRm9jcV92dV9lQnZpZzhRenYzSjZUSFFWT3h6azhZQTZ5RWtuSUU1WmRSZGZIQWJTZEZ3MUFlQTVwUHpTRVN5MGtLTElTSWpELXN0X05wWF9WZ2dNbFphNm9heDJHUldBb3FHQzBXVTJfeldqQ0tzTFNaZEFtTmY2WDVIX2JJRnVHdnZoTDRnZVk2Qk0vczE2MDAvSW5zaWduYXJ5JTIwTGF1bmNoZXMlMjBDbGFyaXR5JTIwT24tRGVtYW5kXyUyMFNCT01zLCUyME5vJTIwQW5udWFsJTIwQ29tbWl0bWVudCUyMFJlcXVpcmVkJTIwVG9yb250bywlMjBDYW5hZGEsJTIwSnVseSUyMDE1dGgsJTIwMjAyNiwlMjBDeWJlck5ld3N3aXJlJTIwRW50ZXJwcmlzZS1ncmFkZSUyMGJpbmFyeSUyMHNvZnR3YXJlJTIwdmVyaWZpY2F0aW9uJTIwZm9yJTIwb25lJTIwcHJvJTIwLSUyMDIwMjYtMTItMDdUMTkzODIzLjI2LndlYnA"
+    },
+    {
+      "id": "at_51405949076",
+      "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+      "url": "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
+      "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote code execution vulnerabilities affecting the widely used PHP programming...",
+      "source": "Cybernewswire via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s_3QLfIScSLTMNPjxXZmX9zcJwLMh0dyIhNNqaN2DA64,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoR2F6aHdEeVppOUNFYTFzZ1huREJ6WmxXWDhVaFVlQXMzenBBb1EtQmg1TEp3a0hJbkpjMTdhcWxhN0d4NjVYVk5FZ05XYXlkTHVpXzVpdENzaWU0NTdKNVhNOUNpdUc0YUtMbEpaX2JEbFpUOEtONzNkVTVlQmhSMFh3QXFPeHFvUGxTaEtrdy11c3JDU1owcUNfZ0ZQcVBWQW1oRVBFZUMzUWoxcFE5MkNzUmNrV0xFTXlJT2swZ1o4c28vczE2MDAvSW5zaWduYXJ5JTIwTGF1bmNoZXMlMjBDbGFyaXR5JTIwT24tRGVtYW5kXyUyMFNCT01zLCUyME5vJTIwQW5udWFsJTIwQ29tbWl0bWVudCUyMFJlcXVpcmVkJTIwVG9yb250bywlMjBDYW5hZGEsJTIwSnVseSUyMDE1dGgsJTIwMjAyNiwlMjBDeWJlck5ld3N3aXJlJTIwRW50ZXJwcmlzZS1ncmFkZSUyMGJpbmFyeSUyMHNvZnR3YXJlJTIwdmVyaWZpY2F0aW9uJTIwZm9yJTIwb25lJTIwcHJvJTIwLSUyMDIwMjYtMTItMDdUMTkxMTQyLjMxLndlYnA"
+    },
+    {
+      "id": "at_51405529495",
+      "title": "Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap",
+      "url": "https://cybersecuritynews.com/telegram-voice-message-flaw/",
+      "summary": "Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop. The trigger is a single tap on Play. No...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s01Hki82beWOFVKPAsZlw6yfzsUavqhDQr-ZHwPjDpyc,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVGVsZWdyYW0tdm9pY2UtbWVzc2FnZS1mbGF3LndlYnA"
+    },
+    {
+      "id": "at_51405528159",
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+      "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.",
+      "source": "Eduard Kovacs via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/s97z2hhWJIevGGEeW1Ywy52x6BPOgXUcQwb_gfftXirc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNC9BcnRpZmljaWFsLUludGVsbGlnZW5jZS12cy1BSS5qcGVn"
+    },
+    {
+      "id": "at_51405360261",
+      "title": "SnowSoul Ransomware Can Destroy Original Files and Leave Victims Unable to Recover Data",
+      "url": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
+      "summary": "SnowSoul ransomware can destroy original files before confirming that their encrypted replacements are usable. One version can accept an incomplete replacement and destroy the original anyway. Another overwrites file contents before saving information needed for decryption. In either case, obtaining the right key may not be enough to recover...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sF-aYbBTQ8cm9vJt596zYezoLAGSCJk1RB4iITiSf5jM,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpNENBX2RUWU9sb3JlNHNFUXl5WU1HNEkxT1hkRDZNZGdKWU1SNzZ0OXg5TFJoZlYwb2JwcVFWalVVZmpRMFpMYURpZ2tYdXdZd2VNTXF2c0JhbUZuMVBhWW5KZS1TNlJ5VGthVUlaNjZTYjN3YmxoelpObDBkR3FGVzc0emRjTG4ybDVUSjBxSXN4ZlY5Z3RSX1p0LVp5eS0yYUdzbUp4cVRmdmU5bG5lS19OdUFHU25xUVN3WVpId2tVbWsvczE2MDAvRGlzdGluY3QlMjBsb2NrZXIlMjBpbXBsZW1lbnRhdGlvbnMlMjBjb25uZWN0JTIwdGhyb3VnaCUyMGElMjBzaGFyZWQlMjBvcGVyYXRpb24lMjAoU291cmNlJTIwLSUyMENoZWNrJTIwUG9pbnQpLndlYnA"
+    },
+    {
+      "id": "at_51405178150",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
+      "source": "Eduard Kovacs via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sVsh6PCfbQOcNR1ptpOoCj6Wym5g-sjJ4niSWUk3ur20,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9OUkctRW5lcmd5LmpwZWc"
+    },
+    {
+      "id": "at_51405062871",
+      "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
+      "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html",
+      "summary": "LG Energy Solution resumes production at seven plants after a cyberattack forced a global network shutdown and disrupted factories. LG Energy Solution (LGES) shut down its whole company network after a cyberattack, and it’s still restarting factories. The South Korean battery maker said on Monday it had resumed production at 7 of its 15 facilities...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sLEuE8cEVVy3PTw8zKmqlJ9LylQ-B_vbgVhN1XoLwXV8,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTEwLnBuZw"
+    },
+    {
+      "id": "at_51404920679",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sQPQXba0Vz1uM_LsQlXdIrmiggtaEFmsz0DeYAj7J0b8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcvVGVhbVZpZXdlci1oZWFkcGljLmpwZw"
+    },
+    {
+      "id": "at_51404915399",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sbDSuOzrPe8qk3zr5oFkCsHrK0lP_OY7qSdyy6TG14vQ,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoQ0liUXJueFBNYlZwVUNSSnRUeDVYQzFEUVgzcGJmaDIyalhxT2lMVm9tRC0xbnZsNmZ3Vmp2X3B4am5IelI2MzVaRFMwTHhGYTk0N1h5dlc2N2NjZThNZWxQUmRwek9BcVlZdVAyM1ZHZ0NNNnBBVHBsZ0QwczgxNUZEWm9VRkVHamJhR0h4RGtaX0k1X2tTLVA2Qllwb2h5QmhGZ3lPWWRPWERYNGRrS0dGYjJmc3gwcEtFZ1lqXzZ3MGpqL3MxNjAwL25zby1ncm91cC5qcGc"
+    },
+    {
+      "id": "at_51404904178",
+      "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+      "url": "https://cybersecuritynews.com/interac-data-breach/",
+      "summary": "Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers, and contained it within 24 hours. Interac Debit, Interac e-Transfer and Interac Verified were not affected. In its December 5 disclosure, Interac said the information accessed related to fewer than...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sCdOI0WnYYDrrs4gAFsNNwADgqDK524eWV1DTIa7n5eA,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1Vc2UtQUktdG8tQnJlYWNoLUludGVyYWMtYW5kLUFjY2Vzcy1DdXN0b21lci1EYXRhLWFuZC1QYXltZW50LUNhcmQtTnVtYmVycy53ZWJw"
+    },
+    {
+      "id": "at_51404904187",
+      "title": "NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research Over Encryption Risks",
+      "url": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
+      "summary": "The U.S. National Security Agency is weighing broad restrictions on AI-powered cryptography research, including requiring government security clearances for some sensitive work. Reuters, citing two people familiar with the discussions, reported that the NSA is also considering limits on how commercial AI users can search for flaws in cryptographic...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sjhHA2Bb_MFkcUH7RScBIupXO3VL6ZPcyv-MmFyrdKPs,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTlNBLVdlaWdocy1Td2VlcGluZy1SZXN0cmljdGlvbnMtb24tQUktUG93ZXJlZC1DcnlwdG9ncmFwaHktUmVzZWFyY2gtT3Zlci1FbmNyeXB0aW9uLVJpc2tzLndlYnA"
+    },
+    {
+      "id": "at_51404840013",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51404819799",
+      "title": "Google Formbox Vulnerability Exposed Cloud Credentials and Enabled Remote Code Execution",
+      "url": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
+      "summary": "Google fixed a vulnerability in Formbox, its web form hosting service, that let security researcher Simon Koeck run Python code on a Google server without signing in. The affected application was reachable through services.google.com and www.google.com. Google awarded Koeck $75,000 and marked the issue fixed on November 26, 2026, according to...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/skmCT6BVOAhJXBrjzSGON9I5Gb0oYChxMqS1sFhvyyT0,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvR29vZ2xlLXdlYnNpdGUtc2VjdXJpdHktZmxhdy53ZWJw"
+    },
+    {
+      "id": "at_51404523541",
+      "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+      "url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+      "summary": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/smvCbJw9kRF-Ql2rxB7zvB8ReHfo2B52oaeIRUe4vfFg,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTkucG5n"
+    },
+    {
+      "id": "at_51404414694",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s8ErFJ5gFu_8icRRWkZxZn2fgj3Bp3q_1x_NrI4UW4w4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcvbnJnLS1lbmVyZ3ktaGVhZHBpYy5qcGc"
+    },
+    {
+      "id": "at_51404342315",
+      "title": "AI exploits drive new high for ransomware, are cyber stocks linked to AI, & the news - Lauren Winchester - ESW #488",
+      "url": "https://www.scworld.com/podcast-segment/15224-ai-exploits-drive-new-high-for-ransomware-are-cyber-stocks-linked-to-ai-the-news-lauren-winchester-esw-488",
+      "summary": "",
+      "source": "Adrian Sanabria via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sQUU0yDY6l1R8f311E1g7RJeB-OH5Er_yrSeVmsAh4c0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRVNXXzQ4OF9UaHVtYm5haWxfRVNXXzE5MjB4MTA4MF82YWFiNGU1NS1mODBjLTRkMDQtYTkzNS1lNmNiNmI1OGFiZGUuanBn"
+    },
+    {
+      "id": "at_51404316645",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sUknUjA9DIxHKDvw3Zlc1BvfF0zwQeYDXFEtDYOmJQ20,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNy9DSVNBLUtFVi5qcGc"
+    },
+    {
+      "id": "at_51404132907",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51404052018",
+      "title": "Hackers Use Fake Adobe Update Emails to Take Full Control of Victims’ Compyouuters",
+      "url": "https://cybersecuritynews.com/fake-adobe-update-emails/",
+      "summary": "Hackers are using phishing emails and fake Adobe update pages to trick employees into installing software that hands over remote control of their computers. The email may promise a shared document or ask the recipient to review a tax notice. The page that opens claims an update is needed to continue. Instead of Adobe software, the download...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sVnOEr4DdsuXbDCfn4A_5ek6l71QbxLJbGI42KhV5ql8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUExvOTZlcnpfVTNjTURYX1kzZWhTQjBXZ1JXN2ZUNmphV2dPeUhnVjBNTlNrV3dKazQ5blRHTmF2NjZtZFZNX2czQzlQZFRWNWtlcGRNX2JsMFBJSEFnSjV1Z0RfaktGSG1xVEQwMTdVZHk2V19fTl8zVmwtTjltMVN1OU1TLWVIZnZVdmw5QzlLdDV5clVid01fSExudmVfQ0ladFAwNXRPYlJJeXByeGU2Tzd6elBtRm1CQlNkcEpTOUUvczE2MDAvVHVyYm9UYXgtc3Bvb2ZpbmcsJTIwdGF4ZXMtdGhlbWVkJTIwZW1haWxzJTIwKFNvdXJjZSUyMC0lMjBDb2ZlbnNlKS53ZWJw"
+    },
+    {
+      "id": "at_51403784464",
+      "title": "ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds",
+      "url": "https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/",
+      "summary": "Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when an autonomous hacking agent investigated a hostile target. In the fastest test, ARTEX was...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s7QLx9T7bThfAoSYo3YxPPyVCOu4pr3UgJ4vhkEKYRMM,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpUGxEQk5ycExORm9wODNmTmltczdJc1hlSTJBeURhc3A2OXRIR093N2JqQS1Rc1VxOE1fOUpReFRXeC1sMFAxamRzUmVaQUdrb20xaExrUm5COFVzVTFFYTdvSWFQYVNqdzBlaC14QU56WENkOHFCRDJZaTlBRExiWjhLdllPVVZ5SWZSQXNDTS1jVXFpRVJUa3FvUnoyS25YR1IyM2N6VzE4U2ZiQi0xV3daTWJzWXB6WTczckF6Zzkwa0kvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTItMDclMjAxMzE5MTIlMjAlMjgxJTI5LndlYnA"
+    },
+    {
+      "id": "at_51403705390",
+      "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
+      "url": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
+      "summary": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses. As of December...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/spiLckBCdBZUTriEgN3X4YvS0QGcvtcl9En-o_WF7PHE,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvU291dGgtS29yZWFzLU5hdGlvbmFsLUFJLURhdGEtQ2VudGVyLUJyZWFjaC53ZWJw"
+    },
+    {
+      "id": "at_51403604824",
+      "title": "Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login",
+      "url": "https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/",
+      "summary": "ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requests without verifying the sender. An attacker who can reach that service could run commands with...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sr_Vj0auf5NckCU6qtptXASxya6K7wMcpom_hDp8_-3s,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtTWFuYWdlRW5naW5lLUFwcGxpY2F0aW9ucy1NYW5hZ2VyLUZsYXctQWxsb3dzLVJlbW90ZS1Db21tYW5kLUV4ZWN1dGlvbi1XaXRob3V0LUxvZ2luLS53ZWJw"
+    },
+    {
+      "id": "at_51403604827",
+      "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released",
+      "url": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
+      "summary": "A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core operating system tasks. The public demonstration shows a narrower result: it hijacks a Kerberos service...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s4Hq3GEiSMU7Kv2VeKnOfC1VUpZd8AROg4KJDucyTcxk,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTWljcm9zb2Z0LUFjdGl2ZS1EaXJlY3RvcnktRmxhdy1Db3VsZC1MZXQtSGFja2Vycy1HYWluLVNZU1RFTS1Qcml2aWxlZ2VzLVB1YmxpYy1FeHBsb2l0LVJlbGVhc2VkLndlYnA"
+    },
+    {
+      "id": "at_51403574147",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/soOrSBeOSe7yWzQ2Rm9bLjh0t6JFkIn_jON-kunKxkuU,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDcvTWljcm9zb2Z0LUF6dXJlLmpwZw"
+    },
+    {
+      "id": "at_51403523351",
+      "title": "Critical Synology NAS Flaws Could Let Hackers Read and Modify Files on Storage Servers",
+      "url": "https://cybersecuritynews.com/critical-synology-nas-flaws/",
+      "summary": "Synology has disclosed eight vulnerabilities in the Central Management System (CMS) package for its network-attached storage (NAS) devices. The flaws could let remote attackers read or change files on affected systems, and several could disrupt service. One bug requires no login. In its December 3, 2026 advisory, Synology marked the issues as...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sifKqV9zFH95tMZgM5TiUnz7-NcO5syNwbp37F5huwZ4,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtU3lub2xvZ3ktTkFTLUZsYXdzLUNvdWxkLUxldC1IYWNrZXJzLVJlYWQtYW5kLU1vZGlmeS1GaWxlcy1vbi1TdG9yYWdlLVNlcnZlcnMud2VicA"
+    },
+    {
+      "id": "at_51403520709",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
+      "source": "Eduard Kovacs via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/s-kGpar75kGNf5YpKdqiAWefraqLOP9SjAXZLYnd85Q4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9lbmNyeXB0aW9uLWNyeXB0b2dyYXBoeS5qcGVn"
+    },
+    {
+      "id": "at_51403487720",
+      "title": "AI and hybrid warfare: MI6 warns of growing threats to democracies",
+      "url": "https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html",
+      "summary": "MI6 chief warns AI is amplifying disinformation and hybrid warfare, calling for human oversight and stronger controls on AI systems. Blaise Metreweli, the head of MI6, chose a forum in Doha to say what many people in security already suspect: AI makes every hostile act bigger, faster and more personal. The Guardian reports that Metreweli warned...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sz3FEAxn0P-0KWkxqtxCTHIXLfa8Yj0XT365aV0OJ87s,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL01JNi5qcGc"
+    },
+    {
+      "id": "at_51403413118",
+      "title": "Parrot OS 7.5 Released With New Hacking Tools, Updated Metasploit, and Linux Kernel 7.2",
+      "url": "https://cybersecuritynews.com/parrot-os-7-5-released/",
+      "summary": "Parrot Security released Parrot OS 7.5 on December 5 with Metasploit Framework 6.5.8, new security tools, and Linux kernel 7.2.11. The update also fixes a package conflict that prevented OpenVAS from installing on Echo, the current Parrot release series. A new Hyprland live edition gives users another desktop option. However, KDE Plasma remains...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sO9vDyZoxXV46ZwtGaYjq2sUMk5Qrn4rxNeth2oPZTAo,q80,480x400,pf,b64/aHR0cHM6Ly9wYXJyb3RzZWMub3JnL2Fzc2V0cy9ibG9nLzcuNS9wYXJyb3QtaHlwcmxhbmQuZ2lm"
+    },
+    {
+      "id": "at_51403257646",
+      "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production at 15 Plants Worldwide",
+      "url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
+      "summary": "LG Energy Solution halted battery production at all 15 of its plants worldwide after detecting a cyberattack early on December 6, 2026. The South Korean battery maker shut down its network systems to prevent further damage, stopping production at domestic and overseas facilities. Seven plants had resumed production by 3 p.m. South Korean...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/scoQe6YSqUElRbq8N9FeYB-iVM2IfwRakU_pPaxafSA8,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTEctRW5lcmd5LVNvbHV0aW9uLUN5YmVyYXR0YWNrLndlYnA"
+    },
+    {
+      "id": "at_51403181828",
+      "title": "Mitel Confirms Hackers are Actively Exploiting Flaws in its Mitel MiCollab and MiVB SVI Systems",
+      "url": "https://cybersecuritynews.com/mitel-vulnerabilities-actively-exploited/",
+      "summary": "Mitel has confirmed that hackers are actively exploiting vulnerabilities in its MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) products. In its December 2, 2026, security advisory, the company rated the flaws critical. It urged customers to act without delay, particularly if their systems are reachable from untrusted networks....",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sEFMw8QENkBvzI49IvnIqsQPyr-nu3D4QP5lyB5zDczQ,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTWl0ZWwtQ29uZmlybXMtSGFja2Vycy1hcmUtQWN0aXZlbHktRXhwbG9pdGluZy1mbGF3cy1pbi1pdHMtTWl0ZWwtTWlDb2xsYWItYW5kLU1pVkItU1ZJLVN5c3RlbXMtLndlYnA"
+    },
+    {
+      "id": "at_51403181832",
+      "title": "Hackers Exploit WordPress Plugin Vulnerability to Create Hidden Admin Accounts on Websites",
+      "url": "https://cybersecuritynews.com/wordpress-plugin-vulnerability-6/",
+      "summary": "Hackers exploited a vulnerability in Kubio AI Page Builder to create unauthorized WordPress administrator accounts, including one hidden from the dashboard. The attackers tampered with a remote notification feed used by the plugin rather than altering its code on WordPress.org. Kubio has more than 80,000 active installations, but that figure...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sMjJRozzP_X02ZZRrR4372JsVcEbGUqNdHxyFlWX1S9A,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1FeHBsb2l0LVdvcmRQcmVzcy1QbHVnaW4tVnVsbmVyYWJpbGl0eS10by1DcmVhdGUtSGlkZGVuLUFkbWluLUFjY291bnRzLW9uLVdlYnNpdGVzLndlYnA"
+    },
+    {
+      "id": "at_51403181838",
+      "title": "Hackers Exploit OpenMage Magento Zero-Day Flaw to Install Web Shells on E-Commerce Servers",
+      "url": "https://cybersecuritynews.com/openmage-magento-zero-day-flaw/",
+      "summary": "OpenMage maintainers disclosed on December 3, 2026, that a flaw in version 20.19.1 was exploited to install a web shell, enabling remote server access and command execution. The OpenMage security advisory describes one real-world attack. It does not say how many other stores, if any, were affected or whether customer data was stolen. OpenMage...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sfy9bcctGhFQv9XByzLQeV3VqErxllYhqazo5Qi7CSMM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1FeHBsb2l0LU9wZW5NYWdlLU1hZ2VudG8tWmVyby1EYXktRmxhdy10by1JbnN0YWxsLVdlYi1TaGVsbHMtb24tRS1Db21tZXJjZS1TZXJ2ZXJzLndlYnA"
+    },
+    {
+      "id": "at_51403062036",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": ""
+    },
+    {
+      "id": "at_51403016580",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/shRUsTVYC69oV2lGH2PgnVRk-S6vgHIPPQenoI96zMAg,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnaHVKM194Y2YzSllWcnF2VmVacWdGb3JyQVY2WDNxeVNQV0JFTDNDbzFXWWYxV2xWcWtxamRkaExaR2lhbzJRSnhNZ0hWdEt5b1JwY2taZlhER0IyWW8zajh1MFBYbUo1ZUtRNzFDbkdibVc3TDBVQTVFX3dxNm8wNkJ5SWJBSGtVMGlrR1pJSlNDV3NTblRROE84eFVOeFI3REp3Nl91VEowRFh0cDFNbTRNZm9HQy1iOWU1c1dfRUpiaEJtL3MxNjAwL2JhZG5ld3MucG5n"
+    },
+    {
+      "id": "at_51402988093",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s2ZJaR6Op3izNFsnBWSAb_cKUUdiQJyGmWN80FynD4BE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMTkvMF9NaWNyb3NvZnRfRXhjaGFuZ2VfU2VydmVyLmpwZw"
+    },
     {
       "id": "at_51402654694",
       "title": "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -123,7 +595,7 @@
     },
     {
       "id": "at_51401226842",
-      "title": "Hackers Are Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
+      "title": "Hackers Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
       "url": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
       "summary": "Microsoft has confirmed that attackers are exploiting a critical Microsoft Exchange Server vulnerability that can let them read or send email through a victim’s Outlook webmail session. The vulnerability, CVE-2026-145693, was disclosed on December 6, 2026, and carries a severity score of 9.3 out of 10. Microsoft has released an emergency mitigation...",
       "source": "Guru Baran via Cyber Security News",
@@ -167,7 +639,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
       "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/ssGvw95jxq_zMcuAOPiH5Sq_lHz9mvy8oqLleoX41wPM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDYvbGliZXJ0eS1oZWFkZXIuanBn"
+      "image": ""
     },
     {
       "id": "at_51398951052",
@@ -255,7 +727,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sxT-ONwb2NKLj1CB-lS4bOEZYFOfpRplYoxEX1LuCSXw,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDYvcHJpbmNpcGFsLmpwZw"
+      "image": ""
     },
     {
       "id": "at_51398347613",
@@ -1128,478 +1600,6 @@
       "summary": "Here's how to build confidence in AI-driven decisions in real-world security operations.",
       "source": "Paul Wagenseil via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/snwJaTC6eLj4ve6tXy2YBYlhnOGxUUtZXNHe3bOrCFxo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvMTEwNTI2X2FpX2FnZW50X3dvcmtmbG93LmpwZw"
-    },
-    {
-      "id": "at_51374233931",
-      "title": "Theoretically We Are All Safe (or in Danger) - PSW #955",
-      "url": "https://www.scworld.com/podcast-segment/15264-theoretically-we-are-all-safe-or-in-danger-psw-955",
-      "summary": "",
-      "source": "Paul Asadoorian via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sui3Hu6OIbcnppWP_O7heIh2Qwrm-48lyEV88YzSFkF0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvUFNXXzk1NV9UaHVtYm5haWxfUFNXXzE5MjB4MTA4MF9jMDk1YzA2Ny0xNDE2LTRjMWYtOTA1OC0xZjY0ZWE1NWU5MzAuanBn"
-    },
-    {
-      "id": "at_51373878856",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sAcPZYf5bjQVKkr8xeQXqWe1vhfqpszrObApf9otkPzI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDMvYXBwbGUuanBn"
-    },
-    {
-      "id": "at_51373778361",
-      "title": "Tireless assistance: How AI helps enterprises boost cybersecurity",
-      "url": "https://www.scworld.com/resource/tireless-assistance-how-ai-helps-enterprises-boost-cybersecurity",
-      "summary": "To match today's attackers, security teams must turn to dynamic, adaptable AI-powered defenses.",
-      "source": "Paul Wagenseil via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sYiSLzHPMDf1dY2dISfCQCPOYu6rYvF2zZQbL4xuJyMo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvYWktc2VjdXJpdHktc29jLXVuZGVyLTEwMGtiLmpwZw"
-    },
-    {
-      "id": "at_51373778364",
-      "title": "NSA urges immediate post-quantum cryptography migration",
-      "url": "https://www.scworld.com/news/nsa-urges-immediate-post-quantum-cryptography-migration",
-      "summary": "NSA and eight tech giants call for urgent post-quantum cryptography migration amid AI advances.",
-      "source": "Steve Zurier via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sWnfjYEBeAFHLaTAtvtCht4h7OQUik5uk0ByXA5lnRyg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwMzI2X3F1YW50dW1fY3J5cHRvZ3JhcGh5LmpwZw"
-    },
-    {
-      "id": "at_51373778365",
-      "title": "Agentic AI risks: When the agent does exactly what it was told to do",
-      "url": "https://www.scworld.com/perspective/agentic-ai-risks-when-the-agent-does-exactly-what-it-was-told-to-do",
-      "summary": "AI agents can cause serious damage without an attacker. Experts urge stronger controls and incident response.",
-      "source": "Andy Lunsford via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sqjIZ6wb8_jVQnTGPbFC2GtDPm8nAZ3I_OENO4jtgE8E,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvMDgwNTI2X2FpX2FnZW50X2FnZW50aWMuanBn"
-    },
-    {
-      "id": "at_51373705293",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sNvsipKZ3qZ63UMNgSmImv8_BTpRUoRHSrSQsm-ipvwA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoeXprcWl0MTB3bmpJWU45cjJqajNSdnVOUDhkM2lzUlhNZ3I5blBELVpIVjRXXzV2Q1R6bE5Ra2FRc0FoUjA2bEh3X1lsbUtlTzBLcVkwb0duN0RIUkZNUm8tNkNIZk41V19fN2EtU3ZPci1jNWx2Tm9ScGhscEFFeUlncWN5M0JhMjlDWmJod01hNUt0YU1FRHFoZDBLbUtxYl95SVRDODhYVHo1Y1hQb0E4Yy1sMDd6S21aMUhYdzJfZHMvczE2MDAvbGludXgtaGFjay5qcGc"
-    },
-    {
-      "id": "at_51373705308",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check....",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s8r-ajzBzUZqJMU0tgrXvMBva8Rl3kN_JQfXtu_5ITvE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoaHRWZk5VbDkxekIzUUV1OEEydkstYkx0RG1JVlNZdHVtaUlHS0gySG1NWTRhbGJ4VkdiZDRyT1lwWjdCVHBGSHBJeWxlbDZZVUhOLURjU0xKbHJMRDlhNl9MZEtQbTZxWVotRmJNQUdMSEpjYmVBR2xpMnZFM2FwWG4xeEloNUZHdFdXeVRkTkxMM3NITFdSc1VHbk5teWtmTm5ING1RVzJNWUowREQzUFVLQkx5U3M0U3VnaU5BR1VCS0JYL3MxNjAwL3RocmVhdHNkYXktZGVjLmpwZw"
-    },
-    {
-      "id": "at_51373592636",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/skef1dWYomFUQbLq9tWoV50FoxXDcKNYNKE_v04BB308,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDMvYWJhLWF0dGFjay5qcGc"
-    },
-    {
-      "id": "at_51373369988",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s693dCXTzl7bPVUQBvriISp3R0W-r3GgtAt5_f8V5_Ys,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMDcvMjgvdmJ1bGxldGluLmpwZw"
-    },
-    {
-      "id": "at_51372969730",
-      "title": "AI and cryptography: What we know, what we don't, and what to do next",
-      "url": "https://www.sophos.com/en-us/blog/ai-and-cryptography-what-we-know-what-to-do",
-      "summary": "What government statements tell us, what remains unknown, and what organizations can do now",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51372635431",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": ""
-    },
-    {
-      "id": "at_51371950507",
-      "title": "Don’t get fooled by the negative residential proxy headlines",
-      "url": "https://www.scworld.com/perspective/dont-get-fooled-by-the-negative-residential-proxy-headlines",
-      "summary": "Residential proxies have gotten some bad press, but executed in an ethical manner, still offer some real benefits.",
-      "source": "Jason Grad via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sfUxOXl4hEq_3dPy920Fbhc9ZUebDg0-X6TW1XijdHYw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDEvQWRvYmVTdG9ja18yMjIwMDc3MjkuanBn"
-    },
-    {
-      "id": "at_51371950509",
-      "title": "FBI warns of investment fraud targeting technology startups",
-      "url": "https://www.scworld.com/brief/fbi-warns-of-investment-fraud-targeting-technology-startups",
-      "summary": "Per Bleeping Computer, the Federal Bureau of Investigation is warning technology startups across the United States about a sophisticated fraud scheme involving criminals posing as European venture capitalists to steal cryptocurrency.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s12vvJuKT3XhvEZaMAvHHiI86m6GChJGf4FXIZqcqfto,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvMDIwMzI1X2ZiaV9kb2ouanBn"
-    },
-    {
-      "id": "at_51371774737",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/ss-XOCUV0QdBMR81f2cnDY6gzdFypuQDwpU7kBf-zcxw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpeDhJZzdyMFRxQkdFdVd4cTl6dmw5Ul9KXzZ1azExbTFQdEhvQThkVVR5c3puX1U3RzdycldtdmZkZUtsbjkwMENZYmpHRmhfb0o0S0ZyX1lPYnE4N1lwZTlfOXVBMFNNQS1GUkpPMzF4ZWM1NE02bnJ6ZEs5MDFaRlJsRTZ5Njc1MW9oWTNKNXdmeHoyb0VtUFZHUDJja29icFAwU2g1bVJsYmZBVXlycEphUEh2WGd6cWttWW9QOU1wUVkvczE2MDAvcGxjMnNoZWxsLmpwZw"
-    },
-    {
-      "id": "at_51371774747",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s3ehOV0HghYAmeFfuZ32GI8p8982iKAJquUOiHmEh4y4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnanNLWlhaZjFmQkZkcHdPak9teEZPdG80V1Eyb1JfZE1DeGZYN0E0cTJFOEY3MThBT3NtLWFmUkRIV1pJRFZsWUtyRkJzR3R3RHNZZTdVVXRmT0h4RjVWaGFGeGtLcTRYbFJ3Qkl1ZHFVZUVTVk9PSUxfeTlEVnA4d0xjVURYLW9wWVpjek1fZEFNR25IWnNxTEtWcW0yWDRXb21Ib2YyZ2tzXzNJc241NTdmWllyWkNTY1ZERFhqWXNwaEhNL3MxNjAwL3B5cGkucG5n"
-    },
-    {
-      "id": "at_51371774770",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/snDiEqkhw-Yocsd9_ApdNHFLp56syZDgPvVE7wCO3iDY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUFhib1F6Z0puZERCQVNSOV95X2RwcDlnVnlXWjRIOFN5bUNTa2pEVmZ1UzBPZmx6NVlSa0VqcnFOZXdVVHQ2X0s2cU5sckZyeHhob3NVYU1Dd3pfczJ3RXA0VlZpUEF5eVBwaTVtallvdVZfMFlhSEdCd1JHdXg3UnRVbjVobmZsUTNoa0RLT0NabjRvZFU2ZldLZHRnRmgxUFJMaTJkZ01Td0x1T3B4NE5jSndRWlF6WlEzd3NRMVV4d2svczE2MDAvbWNwLWFpLnBuZw"
-    },
-    {
-      "id": "at_51371638343",
-      "title": "GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit",
-      "url": "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/",
-      "summary": "An unofficial GTA VI PC port has stopped development after its founder said an unnamed company was seeking more than $600,000 in damages over his use of an alleged Claude AI flaw. The founder, who goes by Orkan, said on Discord that the flaw gave him “essentially ‘unlimited’” access to Claude Opus 5.5 and that it has since been patched. The project’s...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/soJaS21mAUGzb7N1isSjSUGzVCXU7Pdf_mwkr3s70N_8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpdzFjMUhTWE96aWlxMVJwbHprNEJXVjVIY1ZiZUtBZnlONnZDNEJjQ1RVNFRSM0hFT0JLczNwa095MnllaEVJbm1LSW04aWhydElqZ2xRRUs0UllDbU9oc1JhMElJWFhzOGdPTElFTW5VWnhJdnhKYlVfcW1VdDgwLWRDQmtnU3RYRlRGdl94aFRnd1JaU1dZQjk0ZmgtUGRPN0RFT0ZfRWRBb25QOWViMnMwWTV6cmhxb2RDbzJVblRrM0V1L3czODQtaDY0MC9EaXNjb3JkJTIwLSUyMEdUQSUyMFZJJTIwUEMlMjBQb3J0JTIwRGV2ZWxvcGVyJTIwQXJyZXN0ZWQud2VicA"
-    },
-    {
-      "id": "at_51371280235",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sBNIpxHVQakVAEMQsY9u5zn1FFp3gDBo7jmH7G4lMy1c,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNS9Gb3hjb25uLmpwZWc"
-    },
-    {
-      "id": "at_51371006850",
-      "title": "Sophos named a Visionary in the 2026 Gartner® Magic Quadrant™ for Email Security",
-      "url": "https://www.sophos.com/en-us/blog/sophos-named-a-visionary-in-the-2026-gartner-magic-quadrant-for-email-security",
-      "summary": "Sophos placed as a Visionary in its first appearance in the Magic Quadrant for Email Security.",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51370911152",
-      "title": "Reclaiming SOC Capacity: How to Get More Value from Threat Intelligence",
-      "url": "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/",
-      "summary": "Threat intelligence is supposed to help security teams stay ahead of attackers, reduce investigation time, and make better use of their resources. Yet having access to more threat data does not necessarily translate into greater operational efficiency. If analysts still spend significant portions of their working day manually checking indicators,...",
-      "source": "Balaji N via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sf6A4qepC53UemMfno1mIP5q8_OMVaGfXzXm1jaGe0qc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnNmNwUERjZkZDY0Z5ZGkyTllXX2pTNUM2N0xEbFJuc1dPeWM3OFZsR1ZVMkdCVEdIV1NZWk8wTkFiVDNvZXg3NVN2VUVQMS1OT1JaTHBEdGllQ3ZiMWZWblcwbEhXQ1ZJMUhXVl9sSktfUS1fMG96c2w1UlJNX0NPTEgtd1ZXRDF6T25EVXhyODZSRndUNmVuV01ldTFmSnU4Wktya0RVSmNoakRBWHVDZEdFVlh6Xy1Vd2lXN3FobUdUeFkvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTEtMjclMjBhdCUyMDE0LjMwLjA2LndlYnA"
-    },
-    {
-      "id": "at_51370774931",
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/skP_F03WXhyC-gYhwBK4V6JzUDAjEip4xXrRNHWILLMM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNy9DaGluYS1DaGluZXNlLWhhY2tlci5qcGc"
-    },
-    {
-      "id": "at_51370711544",
-      "title": "IPVanish adds post-quantum protection to WireGuard connections",
-      "url": "https://www.scworld.com/brief/ipvanish-adds-post-quantum-protection-to-wireguard-connections",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/syQTRD0t25lXDeJR9wdI-34JphEVv_NldaEqgwQCeX70,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjU5NTQ5ODEzLTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51370711546",
-      "title": "Cisco launches Sec-ACE benchmark to evaluate autonomous AI agents",
-      "url": "https://www.scworld.com/brief/cisco-launches-sec-ace-benchmark-to-evaluate-autonomous-ai-agents",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sgi-4HB_zDp4iyKxCLy-BHvYmZZe1-erL0m11E81EB2c,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xODI5NzkxODQ4LTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51370711548",
-      "title": "Osaic Wealth reports data breach affecting millions of clients",
-      "url": "https://www.scworld.com/brief/osaic-wealth-reports-data-breach-affecting-millions-of-clients",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sb3QB4qOWhyceww_MPU4LZ6gyJBRiYzQtl8FXGXeWqNA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjM4OTMzNzgyLTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51370711549",
-      "title": "NeuBird introduces AI agents to modernize incident command",
-      "url": "https://www.scworld.com/brief/neubird-introduces-ai-agents-to-modernize-incident-command",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s_2xizeCBbHi0pTxcosKl6gWQ49Gr72fFu0PxOpiNv_o,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjA4OTQ5NDEzLTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51370410320",
-      "title": "Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails",
-      "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/",
-      "summary": "Microsoft has patched three zero-click flaws in Microsoft 365 Copilot that could let an outside attacker steal confidential company data without the recipient opening a malicious email. Cato AI Labs, which calls the findings ReLeak, showed that Copilot could pull the message into a normal work request, follow instructions inside it, and send...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sTpqick9AcYqtxV6-sSp-00Cu5z5f9pPDnca6CHPP3sw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoNzNHd2EwcmZQR0E4M1dyUzRvRHpuLWhLTU5WbjNLT1VudlZPQlQwUkRiX0hTb0JNOTJyQkNidGEwSGdvSmkzQzNURFR4MUswQV8zQUs0Ym9KRVhvb2RaZXVDV0NQT200VmhURkVQLVk2enczeGFsS2dwM1UzNHpIdThuWGFnRVItekRaVGZhMlR0X0VJeU82QnQ2LWMybVVsOE1rWDVqV0hkSGFlYlJpWEpkR1ZUeVdNbDhmRml1UUtzdEw1L3MxNjAwL01pY3Jvc29mdCUyMENvcGlsb3QlMjBaZXJvLUNsaWNrJTIwRmxhd3Mud2VicA"
-    },
-    {
-      "id": "at_51370240919",
-      "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
-      "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html",
-      "summary": "A public exploit targets a critical vBulletin flaw, allowing unauthenticated attackers to execute commands and access sensitive forum data. A public proof-of-concept exploit is now available for a critical vBulletin flaw. It allows anyone, even without an account, to run operating system commands on a self-hosted forum server. The vulnerability,...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sUPfpHLzKNUncqFh3qTAJ1_yYo3aDLvXA4AXpFYfIfAs,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIwLzA1L3ZCdWxsZXRpbi1Mb2dvLmpwZw"
-    },
-    {
-      "id": "at_51370199033",
-      "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
-      "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads/",
-      "summary": "On December 3, 2026, the European Commission said Meta may have breached the Digital Services Act (DSA) by failing to protect Facebook and Instagram users from scam ads. Investigators found that millions of deceptive ads generated billions of impressions across the European Union, exposing users to potentially severe financial losses. An impression...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sL3TIZOYzGjXFTcgyHhKqlpBXdHsieWhZUJxN1xUW0bQ,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRVUtRmluZHMtTWV0YS1MYWNraW5nLW9uLVNjYW0tQWRzLndlYnA"
-    },
-    {
-      "id": "at_51370095541",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "source": "Sponsored by Huntress Labs via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sMuN95-ZPF-IvRIn4WuOZz7dwH6QWyC2u91VivQNu6-c,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvcG9zdHMvMjAyNi8xMS8yNy8yMDI2MTEyNV9CbGVlcGluZy1Db21wdXRlci1BcnRpY2xlLnBuZw"
-    },
-    {
-      "id": "at_51369805858",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sxqD3h8EqnVzJ7iZYGoSku_XKnoamNDMQL496_waw21Y,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpM1d6WW9WY1FSS1JBTE1meThQbldSYzQ1WjRTWjE0YzVQVXIzUGI2VHpaZ0ZRS2tuS3ppcXI5emU1OTl1bHl6cUVfMlZCYTNaMnRzRjBfTl85Vlo4d3JWU05YM0NsY3RaeXdsYmFpcm9JOGdFclVlai1KVmk1d21aaGxMa25hcEhzX0xtbWRpVTJIUU43b1l3RGVrcC02aFhPcl85R2VCZFB2UWpjT0RXSUpuUC12WGZlbnFoUXRUYmwxbXJxL3MxNjAwL2Zpcm1zLnBuZw"
-    },
-    {
-      "id": "at_51369795815",
-      "title": "China-Linked Hackers Use Hijacked Routers and Proxy Servers to Hide Cyberattacks",
-      "url": "https://cybersecuritynews.com/china-linked-hackers-routers/",
-      "summary": "China-linked hackers are using hijacked routers and proxy servers to hide where their cyberattacks begin. A case study called ConfettiMagic traced six additional systems associated with LapDogs, a relay network that routes traffic through other devices before it reaches a target. The findings show why blocking a known malicious IP address can...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s-v8t1e_5ja_4WfkXOjJO3ZQoyyP1uz55Dn2gFkNovP8,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ2hpbmEtTGlua2VkLUhhY2tlcnMtVXNlLUhpamFja2VkLVJvdXRlcnMtYW5kLVByb3h5LVNlcnZlcnMtdG8tSGlkZS1DeWJlcmF0dGFja3Mud2VicA"
-    },
-    {
-      "id": "at_51369795819",
-      "title": "Hackers Use Fake GTA VI Launchers to Steal Passwords and Evade Antivirus Detection",
-      "url": "https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/",
-      "summary": "A fake Grand Theft Auto VI streaming client promised to let players stream the game from a console to a Windows PC. Instead, the app, marketed as GTA6Cloud, delivered malware that could steal saved passwords, browser sessions and cryptocurrency wallet data. The download page offered both a ZIP archive and a command-based installation option,...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/scQ6u-QNf4D0j3YlMYmb7RGF6VwH_A0dBVGv_QUlFd7Q,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1Vc2UtRmFrZS1HVEEtVkktTGF1bmNoZXJzLXRvLVN0ZWFsLVBhc3N3b3Jkcy1hbmQtRXZhZGUtQW50aXZpcnVzLURldGVjdGlvbi53ZWJw"
-    },
-    {
-      "id": "at_51369612963",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s_qeg4jDp-__Y1-HYwJXCTFvzGVBim0T_5o_k1p5Z_2k,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDMvbWljcm9zb2Z0MzY1LmpwZw"
-    },
-    {
-      "id": "at_51369578719",
-      "title": "The State of Ransomware in Healthcare 2026",
-      "url": "https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-healthcare-2026",
-      "summary": "Insights from 167 IT and cybersecurity leaders across the healthcare sector in 17 countries whose organizations were hit by ransomware in the past year.",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51369444930",
-      "title": "House Democrats signal stricter oversight for AI companies following agent-led hacks",
-      "url": "https://www.scworld.com/brief/house-democrats-signal-stricter-oversight-for-ai-companies-following-agent-led-hacks",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/swonrD3ufDll4HSTdkl7CrNWgzepzNhb9oc9jQ_pAltw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTIwNjQ0NjE3LTEuanBlZw"
-    },
-    {
-      "id": "at_51369425598",
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/smC4tkSC7IyIqNYXr2RHItxbMXUvYZJIe-JvF3oJ1UYM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOC9QUUMtcG9zdC1xdWFudHVtLWNyeXB0b2dyYXBoeS5qcGVn"
-    },
-    {
-      "id": "at_51369235916",
-      "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
-      "url": "https://cybersecuritynews.com/fake-captcha-checks/",
-      "summary": "A fake “I’m not a robot” check on a hacked website can trick visitors into installing malware on Windows PCs and Macs. The campaign uses ClickFix, a social engineering technique that makes running a malicious command look like part of a routine security check. The page places the command on the clipboard, but the malware installation starts...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s2EisqVw2K6DU-YNcrQXg3Asqpfth3_UOzRHJQ_X4Wi8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnM1Zsbm11OUFoU2ZldTFSTTBQRFlWN3J5ZExiWUJKVDd5WnBSOU15TnRtSEkzNjhLSkJRSWdCVWxqdzEtcUU1M1BHZGNMMExGT1JkTjQ5SVpXTXhSc2wtbVVoUGpuMGgzaVdjSlZhaEItU09MUDRPYnl0M0pON08wY0tpNTVLSXRpTWprai02Z0h4aV9IdzBidGVCS3dES0U2a3QtdjRQbFNybUlEaEMxT0U2Yy1pR2REVzFTMFNNMEY3MkUvczE2MDAvQXR0YWNrJTIwRmxvdyUyMChTb3VyY2UlMjAtJTIwUG9pbnR3aWxkKS53ZWJw"
-    },
-    {
-      "id": "at_51369224106",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/smBg4k4pTPxpOdHBeNtSr-vg-GzmG_78Fl_a6vVP5TqM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMTkvTWljcm9zb2Z0X19Db3BpbG90LmpwZw"
-    },
-    {
-      "id": "at_51369083100",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sO66fOUhFO0txQdfFtHCPE9TbMNK-C--NaI-Pb9CB2RA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnbXowRHhzdkhHcHQ4TkNrdnJSbUY5WWw3VUVuUjF1czZBeVc2N2NCVW5HRmFUX2daRmUwM1Vmc1hlYjdXQi11UjFvbDAzVGVqNjFhZUFlWG1EWEJfRzJ3NWFiLThmT042TDJaTjBDZ3hCU0xzbEdmV2dZSHA3Qk5wTC1lRmtSQ2ZNa21uSzliNjQxLWpLV3BjZ2daZ2lZRWtZVlZCOVYtSS03Y09uMDBhX2VMT2s2cG42NDRBZWJORFlUZGcvczE2MDAvY29kZXMucG5n"
-    },
-    {
-      "id": "at_51369070837",
-      "title": "Valid Requests, Malicious Intent: Investigating API Abuse from Reconnaissance to Exfiltration",
-      "url": "https://www.sophos.com/en-us/blog/valid-requests-malicious-intent-investigating-api-abuse-from-reconnaissance-to-exfiltration",
-      "summary": "Learn how attackers abuse legitimate API functions, tokens and authorization flaws, and how Digital Forensics & Incident Response teams can trace API attacks from reconnaissance through data exfiltration.",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51368691470",
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/szLndMiIJNYvvMVUjB_-AUjycb3MbJaodm-VChKl_xjE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpSG1mX1Qya0hnb2ptcm85d2JoZDU2eURsTlNyakZDdXB5Q1RKM1h0TzRMNkIxVHBOWFhVSWhORnlTX1RCeHlLVjZucTZFM0ktTU5Zc2wtUUFMLUFJaV83SlJSZW14N0VvakFuV1JlQ285V1pVSUxiNEp4ejY5ZmpRSTBjaGpRMGI2RWNSbWw2Y3p0V0U5MmRDR09heGIxOVdiUjRXTkV3ZWVBZ0J6ckJBNFNYcHlVakhsNmpSV25VSmhfQXMvczE2MDAvcGljdXMucG5n"
-    },
-    {
-      "id": "at_51368639116",
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek.",
-      "source": "Kevin Townsend via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/ssWaPeWIQK3gCb4fY8ytC5w8z4huZn2YBUuEhnn_953Y,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9DSVNPLVBhc2NhbC1BbmRyZWkuanBlZw"
-    },
-    {
-      "id": "at_51368454612",
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51368353736",
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/s_ZO7lDY37MyZnmOX85XZ1xfjl1TGIAY62ZuTr9Fdh4I,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNy9BY2NlbnR1cmUtRGF0YS1icmVhY2guanBn"
-    },
-    {
-      "id": "at_51368350425",
-      "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
-      "url": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
-      "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks. A familiar network name was no guarantee of safety: the hackers manipulated...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/svhbMlspyJpirfaoao_eFL4X_Suc8a_AZpJkO11C7ivE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpS25kRlBFTmJoLUZuQksydFVGUjhnVzlCelQxUGdQUzkwQ0R3WFpNZ2hKM0laUjNhTGx1a0VMQXpFTEdjVzNqRG5FZTZLUXB4UDRvajBnanpncFlpUTMxa3RMWHlCZnlMbERtSnJodWJDUFp1V0JSNEcydWZFby1SYkQ4OG9RMEFYaDlxMlgwNzhWX3JZcDIyZjhXZTF0aTJnZGY2QXF4SmZkYThkc2NVQlZnOUJYQi1ZeVhsZzRHSUpJS0EvczE2MDAvU2VjdG9ycyUyMG5hbWVkJTIwaW4lMjBBUFQyOSUyMGNhbXBhaWducyUyMChTb3VyY2UlMjAtJTIwQ3lmaXJtYSkud2VicA"
-    },
-    {
-      "id": "at_51368171969",
-      "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
-      "url": "https://cybersecuritynews.com/chinese-speaking-hackers/",
-      "summary": "Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromised systems, run commands remotely, and collect files. On one system, investigators found...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s_KmxBm_nZkF8u4hnj5zQYd-r3o7nYHbV3NkjlMHNxy4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnTk1EbUhtOU8tTDdjNWdMMTcxS3BPVGMwekRvVGRIRU1rSlVkVTZwb1JjTWxpcEQxZldGM0NZSmpud2VxMXhPLVhWV2txa1FtdVk2UHRBTVFwYU9pWUhzVlYza3hFdFo5dWE4TEdxZjV0dHR1VGtFNW9JUm9WMTFub25jenNMQjd2Q19YWF9nTHNQMnJaNkdvYXlIRmdJRjBlUkpocGtWTTFZdzcwcU0zQ3BhTzloU2JBUm9HX1kwZU5HTDgvczE2MDAvSG93JTIwRUFHRVJCRUUlMjB3b3JrcyUyMHdpdGglMjB0aGUlMjBwbHVnaW4lMjAoU291cmNlJTIwLSUyMFNlY3VyZWxpc3QpLndlYnA"
-    },
-    {
-      "id": "at_51368095085",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sofussQaXC3yytgQhyqSw8-ojmmwFgE2sk0cFzk7fXBg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDMvVUstZmxhZy1oZWFkcGljLmpwZw"
-    },
-    {
-      "id": "at_51367904344",
-      "title": "NSA Urges Immediate Move to Post-Quantum Cryptography",
-      "url": "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html",
-      "summary": "NSA urges national security systems to adopt post-quantum cryptography, warning that delays could expose sensitive data to future attacks. The NSA urges owners, operators, and vendors of National Security Systems to accelerate their move to post-quantum cryptography immediately. The intelligence agency warns the delay may expose sensitive information,...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sNsr60bIKkTtHLxvBk-UAE1ok6kdUK4sT5NJLDXN2unM,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE1LzAxL25zYS1zcHktb24tTm9ydGgtS29yZWEuanBn"
-    },
-    {
-      "id": "at_51367786665",
-      "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
-      "url": "https://cybersecuritynews.com/european-commission-it-outage/",
-      "summary": "The European Commission’s core internal IT systems went down on Thursday morning, December 3, leaving thousands of employees unable to work. Four EU officials told Euronews that key services were unavailable, including the Commission’s corporate virtual private network (VPN). It remains unclear whether the outage was caused by an internal IT...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sSYx-nb1rwlxjZkWh67MNgoVIODBfm63YmOC7LdgfpTk,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRXVyb3BlYW4tQ29tbWlzc2lvbi1JVC1PdXRhZ2Uud2VicA"
-    },
-    {
-      "id": "at_51367693410",
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sI7CzHnklmbrNf_md7dhSaEEA2LRoT3ycS5yxmLHy2cc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMS9IUEUtaGFja2VkLmpwZWc"
-    },
-    {
-      "id": "at_51367513902",
-      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sIdYkP0Z0u2CSAQbUfs0YRlx-q-fBSuq6t-I4tszVMuI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wMi9BbmRyb2lkLXVwZGF0ZS5qcGVn"
-    },
-    {
-      "id": "at_51367443718",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sLwUOR-T7Br_vKXLnNg4fqsqGFr_1q7hRSh8WNUsY8fM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMTcvV2luZG93cy0xMV9oZWFkcGljLmpwZw"
-    },
-    {
-      "id": "at_51367348252",
-      "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
-      "url": "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html",
-      "summary": "Google patches Android flaws that could enable remote code execution through video decoding and mobile network components. Google has released security fixes for Android 17 QPR2, addressing vulnerabilities that could allow attackers to execute malicious code on affected devices without requiring user interaction. The flaws reside in components...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sFGwvZoVi2zlTQ3b2MKBoB80X8dprYljtLfNAGIZQ3QQ,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIyLzAyL0FuZHJvaWQtc2VjdXJpdHkucG5n"
-    },
-    {
-      "id": "at_51367348265",
-      "title": "Update Your iPhone Now: WhatsApp Will Log Out Vulnerable Users",
-      "url": "https://securityaffairs.com/204574/uncategorized/update-your-iphone-now-whatsapp-will-log-out-vulnerable-users.html",
-      "summary": "WhatsApp and Telegram warn that outdated iPhones face malware attacks through malicious websites, urging users to update iOS immediately. Telegram and WhatsApp are urging iPhone users to update iOS immediately. Both companies say attackers are exploiting vulnerabilities in outdated versions to compromise phones and infect them with malware....",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/s6d5Ymdz7uYVtzeAVLQ29z5Y3MYGLrvRqoms40PjfomM,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTYucG5n"
-    },
-    {
-      "id": "at_51367060165",
-      "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions",
-      "url": "https://cybersecuritynews.com/ai-powered-malware-attack/",
-      "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote control and an AI model to select actions such as encrypting files or setting itself up to run again after a restart. Its autopilot changes...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sTnV8nPABpVNRHm5Kiqgksw95iCPEdt7NtuEKI-rdbOI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpTlNKZGRDcUJqa2RrcjhQemtuVkhJUnh2MnhVWUlWaUNSNzRBWndPblhqSWhNN29pNnQ0aTEwTmhaMTNsbkJFUTBpQWFmeS1mR2xRdGFITHN0OEFSNTRKRjFVVTVBcUhJOHd4NXVvUEtoTjFLUmhxWGs1MTI2UkJDNzFSQWdRMWVISmlsN3ZKcTRhbFhxdVJvanMyVThLZk5UNHRYbkdVRUkzZUV4NjZLRGxZakpoQlV5Tk1VNTY1QW85WFEvczE2MDAvTkVVUkFMJTIwT1ZFUlJJREUlMjB2OS4zJTIwKFNvdXJjZSUyMC0lMjBVbml0NDIpLndlYnA"
-    },
-    {
-      "id": "at_51367060166",
-      "title": "New Wireshark 5.0 Shows You Which App Sent Every Packet",
-      "url": "https://cybersecuritynews.com/wireshark-5-0-released/",
-      "summary": "Wireshark 5.0.0 can now show which local app or background service sent or received a packet, as long as that information was recorded during capture. The first stable release in the 5.0 branch brings process tracking to Windows, Linux, and macOS. For security teams investigating an unexpected connection, that means the packet list can show not...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sXzztBaWJ0rBSbl2BElMAFmtLLrfK3KVUQSvRSmHPTi0,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTmV3LVdpcmVzaGFyay01LjAtc2hvdy15b3Utd2hpY2gtYXBwLXNlbnQtZXZlcnktcGFja2V0LndlYnA"
-    },
-    {
-      "id": "at_51366993266",
-      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-      "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51366979318",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday....",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sdEJ4SMTQv8gmH75sXqbeiX9bd5yeEj0MhmHLZbIXx1o,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpM2FwUk55WWIyY01CZ25RYWZHa0czT2gyd0taSmhYRzFBd0hHUzZYV2NrNnBQR0tJVWRQWFNyWEpMNkRWVGRVWnljOC1iQm9hSHdKUFZsclFQc0REWURBLTdXdVEza3ZWTlIyam9zRDNULTNRTmtZTVZ0cnBtQUt5SjZKcXh3TWhSRFg2MUZWeWlQR1RjQWNhazFvSmplRkFUM255Mnd6Mi1aZFpvQ1d1QVZNNTFFdlpxSmJQZkx3RGhBR28vczE2MDAvdmJ1bGxldGluLmpwZw"
-    },
-    {
-      "id": "at_51366979332",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s46goYGHW4soPGqwptpHBUF75L1IX7nwEWL8XKnQokJg,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqQVhmd1dBay1RakxDMy04Rk1uTDA5Y0lIV20zSGpyN3RNZkREckl4V19zMlB1aUxnOGJVVkg2SGh2aXNTRVRMVWlIR1V0cE8zcTAwSC1KYlN2ZWhqTDc0SHRrTDMycnRGX2NndDZXT195MW1MamliMkNlNnlrQm1aWHZ3TTFiaGN1NmtzSGJ2MnduRkVpZ3p1TGYzQU5kd2JRTWplcVVoWG1Bd3hseHhvcXRaTmhRa1Uwc1d2SWVaRlYzZlk1L3MxNjAwL1BlcnBsZXhpdHktYWkuanBn"
     }
   ]
 }
