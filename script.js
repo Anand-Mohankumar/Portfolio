@@ -1137,16 +1137,31 @@ const mdfyBtnCopy = document.getElementById('mdfy-btn-copy');
 // on first open (pinned versions, downloaded in parallel, executed in order) instead of
 // blocking every page load.
 const MD_LIBS = [
-  'https://cdn.jsdelivr.net/npm/turndown@7.2.4/dist/turndown.js',
-  'https://cdn.jsdelivr.net/npm/turndown-plugin-gfm@1.0.2/dist/turndown-plugin-gfm.js',
-  'https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js' // the build the old unversioned URL served
+  {
+    src: 'https://cdn.jsdelivr.net/npm/turndown@7.2.4/dist/turndown.js',
+    integrity: 'sha384-VRHmZZ8b5mH5yknWcg48OJS6RmXZmlgvsqhOXJqY0rwvwirs1M12xd+49c3NpW6a',
+  },
+  {
+    src: 'https://cdn.jsdelivr.net/npm/turndown-plugin-gfm@1.0.2/dist/turndown-plugin-gfm.js',
+    integrity: 'sha384-2TroN1N6OfLQ+K4qttptnIfMREzUlMa3hW/nZqDZXv7Sm9BkESfGEupDEqCbzyRl',
+  },
+  {
+    src: 'https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js',
+    integrity: 'sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+',
+  },
+  {
+    src: 'https://cdn.jsdelivr.net/npm/dompurify@3.5.1/dist/purify.min.js',
+    integrity: 'sha384-0wW2WsM7JTc/TTsxe+kNSzU+dvZH64ADzDeTAofsegjyZ0zHFqR13c2PNlRYidAV',
+  },
 ];
 let mdLibsPromise = null;
 function loadMarkdownLibs() {
   if (!mdLibsPromise) {
-    mdLibsPromise = Promise.all(MD_LIBS.map((src) => new Promise((resolve, reject) => {
+    mdLibsPromise = Promise.all(MD_LIBS.map(({ src, integrity }) => new Promise((resolve, reject) => {
       const s = document.createElement('script');
       s.src = src;
+      s.integrity = integrity;
+      s.crossOrigin = 'anonymous';
       s.async = false;
       s.onload = resolve;
       s.onerror = () => reject(new Error('Failed to load ' + src));
@@ -1156,6 +1171,13 @@ function loadMarkdownLibs() {
   return mdLibsPromise;
 }
 const withMarkdownLibs = (fn) => loadMarkdownLibs().then(fn, (err) => console.warn('[markdownify]', err));
+
+function renderMarkdownPreview() {
+  mdfyEditor.innerHTML = DOMPurify.sanitize(marked.parse(mdfySource.value), {
+    USE_PROFILES: { html: true },
+    FORBID_TAGS: ['style', 'form'],
+  });
+}
 
 let turndownService = null;
 function initTurndown() {
@@ -1188,7 +1210,7 @@ if (mdfyToggleVisual && mdfyToggleSource) {
     // Parse markdown back to visual if typing in source
     withMarkdownLibs(() => {
       if (mdfySource.value !== getMarkdown()) {
-        mdfyEditor.innerHTML = marked.parse(mdfySource.value);
+        renderMarkdownPreview();
         saveHistoryState();
       }
     });
@@ -1218,7 +1240,7 @@ if (mdfyToggleVisual && mdfyToggleSource) {
 
   // Live preview logic from Source to Editor
   mdfySource.addEventListener('input', () => {
-    withMarkdownLibs(() => { mdfyEditor.innerHTML = marked.parse(mdfySource.value); });
+    withMarkdownLibs(() => { renderMarkdownPreview(); });
   });
 }
 
