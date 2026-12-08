@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-08T02:14:35.300648+00:00",
+  "updatedAt": "2026-12-08T07:44:02.873951+00:00",
   "articles": [
+    {
+      "id": "at_51413260837",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "source": "Sergiu Gatlan via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s1G4U5fTjOfFhSzNrGLBvILvQLA8kezo509fKTnFYHj8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDgvRm9ydHJhLmpwZw"
+    },
+    {
+      "id": "at_51412972821",
+      "title": "10 Leading Microsoft Defender XDR Alternatives for 2027",
+      "url": "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/",
+      "summary": "Microsoft Defender XDR is a formidable platform, and for organizations deep in the Microsoft 365 E5 ecosystem it is often the rational choice. But plenty of security teams in 2027 are looking elsewhere because they run heterogeneous, non-Microsoft environments, want autonomous response or deeper third-party correlation, prefer a vendor whose...",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s3AU_j_OQzjrhYL92oA3xEzGYDEZ3lh2IUYmPAE1RGWY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoOXRxSWNaTmFMMThNNXc2VW9fc1UtUkI5VGtocTdjU2p0Q2VUTE50OXJTR01qY2U4cHJBclNiaVI1eDhWOENYVUlwcnRzdUFhSE1YdUE2UUdoUHlYQVJqdmhYZnJJVFozU3pWeWtEYXMweDVnbHJmY0x0SExMRXNWVndQeEc5cFY3RFRydFU0Z25TQ2x5eV9icTlrVHFWa0VONFZTUG1fVlhoRmdqRzFwMXFWZ2UtR3VwWXhXeHRRamtBdVkvczE2MDAvc2VudGluZWwlMjBvbmUlMjBFRFIlMjAud2VicA"
+    },
+    {
+      "id": "at_51412972824",
+      "title": "10 Leading XDR Platforms for Financial Services in 2027",
+      "url": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/",
+      "summary": "Financial institutions sit at the intersection of the highest-value targets and the heaviest regulatory scrutiny, and extended detection and response has become the backbone of how they defend themselves. In 2027, a bank, insurer, or fintech must correlate threats across endpoints, identity, cloud, and network while satisfying operational-resilience...",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s0MeD6aK1etS30k85PQHiby1CG5Locr9j819dw5Nmoe8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpR3piZmkwU25haDU0cVY2cjQzYnhfZlhMM3duTXpjLUdwMEZ0S29WVGg2NlRpZWNzbDItNkpLbk83TzQ2Y2ljd2VLb0x0TEhfazhRR29PYVJabWl0d2ZMelk5RUhMSmd6VlY1SkVVc241S2NGNW42enhrNFdVNElJTk50VWhsWFV6MjY2dUZDMlpyZFZLaFFpOXdZWmpWcUtSNUp2Y25tZlFfSGtXOGEyWVNkdEN2eVhsYVdRMmZwLTFibXMvczE2MDAvY3Jvd2RzdHJpa2UlMjAlMjAoMikud2VicA"
+    },
+    {
+      "id": "at_51412972828",
+      "title": "10 Leading XDR Platforms for Healthcare in 2027",
+      "url": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/",
+      "summary": "Healthcare organizations face a detection-and-response challenge unlike any other sector: they must correlate threats across traditional endpoints, electronic health record systems, and a vast fleet of connected medical devices all while ensuring that response actions never disrupt patient care. Extended detection and response (XDR) is the...",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/su2aVAYLJildYENMiZIv3yo45QBNIie3m6Vw3GPZiglI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqSTZZLWZhamFHcWJOdlRFWTlZUndodkdwUWpJVXNhVnNqUEUxOTlvTVo1MFBUcDY4QWM2SDBfcWpYREFZTV9SSWViaWxNSGdubFNjTUJqaHlwaGVuaHlwaGVuV0RMRU0yQ09mQVpHUzdySUhPd3pqUzVFNUIwYXYxemhOX2I0Q0JoWC1EVEVyaUpLckU5T1R4Z245YkpfVWNrNGtRRVRiZUlYMFVHdTdPbWN1QW94QVlWSzB2aXhLUDdFTHdDemdZcTI2bGZzL3MxNjAwL21pY3Jvc29mdCUyMGRlZmVuZGVyJTIwc3VpdGUlMjAud2VicA"
+    },
+    {
+      "id": "at_51412972829",
+      "title": "XDR Platforms for Startups: 10 Leading Options in 2027",
+      "url": "https://cybersecuritynews.com/xdr-platforms-for-startups-10-leading-options-in-2027/",
+      "summary": "For a startup, extended detection and response sounds like an enterprise luxury until an investor’s due diligence or an enterprise customer’s security questionnaire asks how you detect and respond to threats across your environment. By 2027, XDR has become attainable for lean teams, but only the platforms that run largely by themselves or come...",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s3AU_j_OQzjrhYL92oA3xEzGYDEZ3lh2IUYmPAE1RGWY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoOXRxSWNaTmFMMThNNXc2VW9fc1UtUkI5VGtocTdjU2p0Q2VUTE50OXJTR01qY2U4cHJBclNiaVI1eDhWOENYVUlwcnRzdUFhSE1YdUE2UUdoUHlYQVJqdmhYZnJJVFozU3pWeWtEYXMweDVnbHJmY0x0SExMRXNWVndQeEc5cFY3RFRydFU0Z25TQ2x5eV9icTlrVHFWa0VONFZTUG1fVlhoRmdqRzFwMXFWZ2UtR3VwWXhXeHRRamtBdVkvczE2MDAvc2VudGluZWwlMjBvbmUlMjBFRFIlMjAud2VicA"
+    },
+    {
+      "id": "at_51412898521",
+      "title": "XDR Platforms for Enterprises: 10 Leading Options in 2027",
+      "url": "https://cybersecuritynews.com/xdr-platforms-for-enterprises-10-leading-options-in-2027/",
+      "summary": "Extended detection and response has become the organizing principle of the enterprise security operations center. By 2027, the question for most large organizations is no longer whether to adopt XDR, but which platform to build their detection strategy around because the choice shapes how endpoint, identity, cloud, email, and network signals...",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sXpGiQu7sAooH5TA6x0QS2NmNKIQgiYZgHkoNfK7bv84,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqVHFJVXl1LWlBMzdUaXhYWXROblFRcXhHOUtkb2V3SjE0bTh2QnRDUnRoN3dUT0hQRXZ3ZzBxbFJFWXFGcHdvQWJFZkJqblFNaGs4c1dlZnR5Um1yUEIxVUQ1VzJrRkFrYWx5SDRMaWoxcWlkVzBIYUNwZ2pZZEZWbzhWMWlEcWN1Q1l1NW94c2NaVkpYT0x1VEFfSmdfZTJ2R3dHTnpNaDkxb0o3TU5uazRrd0IxWWxlSkVpUC1IckwtaTgvczE2MDAvY29ydGV4JTIwRURSJTIwLndlYnA"
+    },
+    {
+      "id": "at_51412898524",
+      "title": "Microsoft Warns Windows PCs Could Lose Security Updates in 2027 Due to Expiring Certificates",
+      "url": "https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/",
+      "summary": "Microsoft has warned that some Windows PCs and servers will stop receiving security patches and other updates in 2027 unless they install replacement certificates. The certificates that help devices verify they are connecting to genuine Windows Update servers expire on May 17, 2027, and June 19, 2027. Microsoft is delivering the replacements...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sm__O3ZMvJnrd0W_2nt3i2X-eqXR3nzXLke3TRh5oG3I,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTWljcm9zb2Z0LVdhcm5zLVdpbmRvd3MtUENzLUNvdWxkLUxvc2UtU2VjdXJpdHktVXBkYXRlcy1pbi0yMDI3LUR1ZS10by1FeHBpcmluZy1DZXJ0aWZpY2F0ZXMud2VicA"
+    },
+    {
+      "id": "at_51412831603",
+      "title": "Hackers Use AI Agents to Breach Apereo CAS Servers and Steal Login Credentials",
+      "url": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
+      "summary": "An unidentified threat actor breached Apereo Central Authentication Service (CAS) deployments at three companies between October 4 and 9, 2026, stealing credentials and other secrets used to verify logins. CrowdStrike assessed that the operator almost certainly used an AI agent guided by a human. At one insurer, the intruder reached a database...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sbGRsUDNie2dFnx3TDfgYu08ia4EANw_L-uMY0l4tKHM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1Vc2UtQUktQWdlbnRzLXRvLUJyZWFjaC1BcGVyZW8tQ0FTLVNlcnZlcnMtYW5kLVN0ZWFsLUxvZ2luLUNyZWRlbnRpYWxzLndlYnA"
+    },
+    {
+      "id": "at_51412194191",
+      "title": "212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks",
+      "url": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/",
+      "summary": "Nearly 212,000 Microsoft Exchange webmail sites are reachable from the internet, as Microsoft confirmed active attacks exploiting a critical zero-day in Outlook on the web. The vulnerability, tracked as CVE-2026-145693, can let attackers read or send email through a victim’s browser session. Microsoft disclosed the issue on December 6, 2026,...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sC43HDgufPQ7bn-3CTqpfI3AWHhWHJzsYN4SMdR1YBQI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnN1VYNXc0dUpXTktLb1hXeXh5NnJ1T2d0LTBfUEhXOW5iTGZycVVnUktDaHJrTjJyUnhMRnp1clVobzZHdHpVcWdOcUlIUFM3REc1MjBEbUsxa0ZPZTJwRlhCT3VjT3pLNnV4UjhrY3ltNUxhN004NEw0aHFYQWRuNTlaY1NqS2t4b0FZdE1wUVJ3b2pxNDN6TVd5ODNVOFBibzY5V1p4Rk1yd0s1STBuWThXM04td3VLbzF5YndudDM2Sl9sL3MxNjAwL01pY3Jvc29mdCUyMEV4Y2hhbmdlJTIwemVyby1kYXklMjBFeHBsb2l0ZWQxLndlYnA"
+    },
+    {
+      "id": "at_51411643004",
+      "title": "Medical device manufacturers face increased scrutiny over cybersecurity integration",
+      "url": "https://www.scworld.com/brief/medical-device-manufacturers-face-increased-scrutiny-over-cybersecurity-integration",
+      "summary": "Medical device developers are increasingly required to integrate cybersecurity into the design process rather than treating it as a post-development documentation task, as first reported by MedTech Dive.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/swH-YF4wpyRfyynZ1cwGnlpOk05-vBCdyO9krvnh6M_I,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjIvMTIvMTIwNjIyX2N0c2Nhbi5qcGc"
+    },
+    {
+      "id": "at_51411643007",
+      "title": "OpenText sells security and backup units to Securonix for $800 million",
+      "url": "https://www.scworld.com/brief/opentext-sells-security-and-backup-units-to-securonix-for-800-million",
+      "summary": "In a report by The Register, OpenText announced an agreement to sell its consumer security and small business units, including Carbonite, Webroot and Zix, to the cybersecurity vendor Securonix.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sDswcO78mVGQR5bpz7njh2UY6ucPOPN_qxPiLLccEDL4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDMvY3liZXJtZXJnZXJfQWRvYmVTdG9ja0ltYWdlc19jcm9wcGVkLXNjYWxlZC5qcGc"
+    },
+    {
+      "id": "at_51411643008",
+      "title": "Kora Security launches with $20 million to deploy enterprise AI agents",
+      "url": "https://www.scworld.com/brief/kora-security-launches-with-20-million-dollars-to-deploy-enterprise-ai-agents",
+      "summary": "Kora Security Ltd. has officially launched with $20 million in new funding to provide artificial intelligence agents for enterprise security teams, based on information published by Silicon Angle.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s5SuzX48u5O4FKfHBU9Fyiht5TNvhIHCwc8iqJcuIR0U,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvbW9uZXktcGl4YWJheS0xMDI0eDI5NC0zLmpwZw"
+    },
+    {
+      "id": "at_51411643009",
+      "title": "Security researcher earns $75,000 for discovering Google remote code execution flaw",
+      "url": "https://www.scworld.com/brief/security-researcher-earns-75000-for-discovering-google-remote-code-execution-flaw",
+      "summary": "Remote code execution vulnerabilities within Google services have been mitigated after a security researcher identified a critical server-side template injection flaw, according to a recent report by The Register.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sWwi6CSf_gsChtEHZ2hrgON5h5Gwxq5wqUFWH4EYPzPY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTEvMTExNF9jYXNoX21vbmV5LmpwZw"
+    },
+    {
+      "id": "at_51411643010",
+      "title": "Amazon Web Services pivots to AI agents amid security concerns and industry scrutiny",
+      "url": "https://www.scworld.com/brief/amazon-web-services-pivots-to-ai-agents-amid-security-concerns-and-industry-scrutiny",
+      "summary": "Amazon Web Services Inc. has announced a strategic shift to reorient its cloud infrastructure around artificial intelligence agents, prioritizing security and verifiable performance, as first reported by Silicon Angle.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s5j2eVgDa8HWNqgMzJIqg6QiqpPnmDyFZFhaHxC5ksbY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvMTEyMDI1X2F3cy5qcGc"
+    },
+    {
+      "id": "at_51411643011",
+      "title": "Experts clarify AI and encryption threats",
+      "url": "https://www.scworld.com/brief/experts-clarify-ai-and-encryption-threats",
+      "summary": "Concerns regarding the security of modern encryption methods have intensified following reports that artificial intelligence could potentially undermine current cryptographic standards, as first reported by The Register.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sM7PAt04Uqq3R5UCXxQNcYw72UmSIM8zW6cCBXkGdiDo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvMDczMDI2X2FpX3JhbnNvbXdhcmVfZGVjb3lfZW5jcnlwdGlvbi5qcGc"
+    },
+    {
+      "id": "at_51411643012",
+      "title": "HashiCorp bot accounts compromised in credential theft incident",
+      "url": "https://www.scworld.com/brief/hashicorp-bot-accounts-compromised-in-credential-theft-incident",
+      "summary": "Hackers recently compromised two HashiCorp bot accounts to execute credential-stealing workflows across 12 repositories, potentially exposing sensitive release-signing keys, based on information published by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/ssv1BbvrLhTKpMoowDtMiHQ-_1ttLDAOY_d0XKwTibkw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvMDIwNTI2X2Rldl9jb2RlLmpwZw"
+    },
+    {
+      "id": "at_51411643013",
+      "title": "FIDO Alliance develops new standard to replace SMS-based verification",
+      "url": "https://www.scworld.com/brief/fido-alliance-develops-new-standard-to-replace-sms-based-verification",
+      "summary": "In a report by Cyber Insider, the FIDO Alliance has announced a new initiative to replace SMS-based phone number verification with a secure, cryptographic alternative.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sKSKVDMsusHiL-sYVjXj9wR4wSqO2ZkjHj5y4l8hRujM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDUvMDUxMzI0X3Ntc190ZXh0LmpwZw"
+    },
+    {
+      "id": "at_51411454442",
+      "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+      "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
+      "summary": "Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero. The group posted its claim on December 6, 2026, and set a 20-day countdown, threatening to publish the files around December 26. Nestlé has not confirmed that data...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s13WjUEDUHg-FRG0IseNqVq7WR6bJmba-tyFIhue1qaw,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTmVzdGxlLUZhY2VzLTgwLU1pbGxpb24tUmFuc29tLURlbWFuZC53ZWJw"
+    },
     {
       "id": "at_51411070830",
       "title": "AARP takes systems offline over AI-related security concerns",
@@ -1456,150 +1600,6 @@
       "summary": "Amazon Web Services (AWS) recorded 94 actions in 12.7 minutes during an intrusion attempt against a decoy server. AWS assessed with moderate confidence that an autonomous AI agent was behind the activity. The server was part of MadPot, Amazon’s global honeypot network, which uses decoy systems to capture suspicious activity. The report did not...",
       "source": "Tushar Subhra Dutta via Cyber Security News",
       "image": "https://www.inoreader.com/camo/szr_aiV3mRViYzuq9IDAj8_NwbtC_513bWglcM1n96xg,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQVdTLURldGVjdHMtQUktQWdlbnQtQXR0ZW1wdGluZy05NC1DeWJlcmF0dGFjay1BY3Rpb25zLWluLUp1c3QtMTMtTWludXRlcy53ZWJw"
-    },
-    {
-      "id": "at_51377754702",
-      "title": "Woolworths Data Breach Exposes Customer Details as Hackers Access 14 Million-Record Database",
-      "url": "https://cybersecuritynews.com/woolworths-data-breach/",
-      "summary": "Woolworths Group disclosed on December 4 that cybercriminals gained access to a database holding about 14 million Australian customer and loyalty program records. The supermarket operator told the Australian Securities Exchange that it was still assessing how many people were affected. The numbers describe the size of the database, not the number...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s1XC6jgOd_ceWXgBOVyzw8Ep2TxlU71tz3Uccw9kSbuE,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvV29vbHdvcnRocy1EYXRhLUJyZWFjaC53ZWJw"
-    },
-    {
-      "id": "at_51377572720",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/s0Lc5Nq6rQY40LyN25_NF610HV1kehpew3ZOJNOaEujM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNy9BY3JvbmlzLmpwZWc"
-    },
-    {
-      "id": "at_51377522674",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/suW6sOLVc9Q_R4ejK-6KuTM-WSY5nW-tqpNrvw14L-OI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoOG85ZnAxcXNlaVFleDI3Z29lbWNTeTEydE1zd0dfVV82UDVDeVU2akZMRm5LeXVjZm1VdUhYNkJyanQwSlcwSmphNHZRRXIzMVJKdm9qT2N1Rmg1VDhpUHhGSHdIZHAydmF6cDU0VjkzSkp5YUlTdXpsZUxRSzZieWVEYUtoZmFZMGJDS3ZfQ3gyWldEOVZlOTlmQnZlNXNlUWU0Ukt4cW1wYlFvRUs0Y0F4c0hqcFV5N21wa0hRbVUxM2cvczE2MDAvemltYnJhLWhhY2tpbmcucG5n"
-    },
-    {
-      "id": "at_51377431417",
-      "title": "Hackers Hide IRAHook Malware in Fake UnoPlay Game to Steal Passwords and Spy on Windows Users",
-      "url": "https://cybersecuritynews.com/irahook-malware-in-fake-unoplay-game/",
-      "summary": "A fake UnoPlay installer for Windows hides IRAHook, a Java-based remote access trojan designed to steal browser passwords and let attackers spy on an infected computer. The installer borrows the name of the familiar UNO card game, but the threat reaches well beyond gaming accounts. The malware contains code to collect browser cookies and saved...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sJPb_CtERk7wgPNyCzwtouD-62PQY151-A4eGzTFjhhA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqV2FSVjN6YmZXbjRZdGZ3OU5qY001Vl9oTHVWZGdPQUtybE5pMkJOQ2JncnctakpEcEtSRWZOZVBNT1FkbkNXYTdUWEdlZXJuR3NFT2tXbUZ2aEZlLTVTY1V6aFEtMmNJdnRlc2laMDNNTVFIME14ZXhSeXpJT0V3WVJyUFNhSUVndno0SUF6QVVKNFgxOXlHbUlPYTlMclVLYXJrWEx5LVN4YUZfVEJvUXBWbVFpUEVyMGRDbjU5YUlRVlkvczE2MDAvRXhlY3V0aW9uJTIwY2hhaW4lMjAoU291cmNlJTIwLSUyMEclMjBEYXRhKS53ZWJw"
-    },
-    {
-      "id": "at_51377373594",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sHtPipf5aCeSJRoNda0AvU3q8Cd3UhlPFsvdUMPQoCxs,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDQvQWNyb25pcy5qcGc"
-    },
-    {
-      "id": "at_51377236190",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sbaBceMlueFLnTKuLNfiZ1YX5iFZoV_i4Ekun4n7itB0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnWlFxVTZiMWlxSDQtVnNCZzFSd0s3b0FpUUJiWTliZy1UQmZaSzV4RkNvRVVUdHF3Z1lZanZhQ3RLTnM2Z3lzTmszdndpXy1HN216c05YV2hsYWFOMzMxamNmUGJ5OW9Ib1RwRlRoRnlrMzFjZ2J4ZDlFUTQ3TDZMZEl6WmdFQm1WT1hTcjRUX3N6WUZRaUJLSzRsdy1Zdm8wVW5UNjJrd3doeVh3TmVUNGhZeVBEckJDa2VwbERrSzJleGdML3MxNjAwL3VrLXJhbnNvbXdhcmUucG5n"
-    },
-    {
-      "id": "at_51377208951",
-      "title": "Top 10 Best Cybersecurity Training & Certification Platforms in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-cybersecurity-training-certification/",
-      "summary": "Certifications open doors; hands-on skill keeps you in the room. The best platforms deliver one or both rigorous instruction and respected credentials, or the lab-based practice that turns knowledge into capability. This ranking scores eleven across both: instructional depth, credential recognition, hands-on realism, and value. SANS/GIAC...",
-      "source": "Swathi via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s92jdTLtoyZl90qMICOYFZXItNw6o9NLhILcxEKdrHLg,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqZXllSEIyZllRd2t0em04Z1pDa3BXSzQzU01wWkRhV3hyWWVSYUdxVlEyT1RLdFRaUWFxN0pVZGxtTmIzd1FDRUhndGdIeHhHdkVwUHgzVDNaemxRdzJ4N0lGQ3h4OWd3dDFMWmZ4bEVTaVd3SUFmaGNzX3BzMHBLQjJLZkNJOEtURDBtWDh3bkZCOE5BZGpldXVpUm1jWEhXRkx0S0tvQVBacUxEUTVIaks2NHo2WFZRV3RjYjVCNjRPM1JEL3MxNjAwL3NhbnMud2VicA"
-    },
-    {
-      "id": "at_51377208961",
-      "title": "Top 10 Best vCISO & Cybersecurity Consulting Firms in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-vciso-consulting/",
-      "summary": "Most organizations need CISO-level strategy long before they can justify a full-time CISO salary and even large enterprises rent specialist advisory for transformation, M&A, and incident-driven work. These firms span the range from Big Four transformation practices to incident-response-informed advisory to boutique vCISO services, and they...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s8YveTgZ54xuuV0DRH5J2XhIDO-0t3kfKU3bZT1q-3Iw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoWHhqbGp5QTh3YXJQaEE1dFFQaTJDRklLcWROSkMyZE9aMjYxb0JCcURvS3ZkZld0RnllanNiVmk5OUg5M1N5QTBfRGRYb196TThzaFZSdVNETlFfM3Z6QUE0T3lyMmpjaDJYVG02VmF1VjdyTEFrNFhScld3czdBZVJMUjhMUWlXOUw5QUhYLUdISWk2N0J2ejM3Mk1EZ2ZXYmVTbUJiWlF6ZkhQTnJYWm04bW1NWWotU3I4d3JlS0xSQWsvczE2MDAvZGVsb2l0dGUlMjB2Y2lzby53ZWJw"
-    },
-    {
-      "id": "at_51377208968",
-      "title": "Top 10 Best Web3 / Smart Contract Security Companies in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-web3-smart-contract-security/",
-      "summary": "In Web3, code is law and deployment is irreversible a single unchecked reentrancy bug or logic flaw can drain a protocol in one block, with no rollback and no chargeback. Smart contract security firms exist to find those flaws before mainnet, through manual audits, formal verification, and continuous monitoring. These companies separate...",
-      "source": "Swathi via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sL4ubufX_ra_VuJzLG2i1yLY8VUlivDIGNGynRQh35X0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoY2hQaDBjSGJiVkE1RWN3Mm0zdzhrakF6dTktYU81NWJiUUh2WG11TENxZVdBMktSYjJsbUNxcGNWcUVQWW1aVnZvVEtMV1FDTWhvejB5Szk4anNxMmJ6Q1AxR0RYMTZTZzlteHlYNTBtLTlRTmFlUXc0WUpoeG5LRmZvQXRKSDM2U3ZCampxZnU2WDFNYzFRLVpVQnIzdm1RZk01OW00VG5OMzhNbVZ3a2taUHZsLUVPcGhvQUZlZVlaY3I5L3MxNjAwL2NlcnRpay53ZWJw"
-    },
-    {
-      "id": "at_51377130672",
-      "title": "Top 10 Best Cyber Insurance Providers in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-cyber-insurance-providers/",
-      "summary": "A cyber insurance policy is only worth what it pays when you file a claim and in 2026 the best carriers do more than write a check, they actively reduce the loss by scanning your attack surface, flagging exposures before they’re exploited, and bringing an incident-response bench when the worst happens. These providers separate on coverage scope,...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sLJBs8gQMkVcLXfQKAXsssMYu00mZRNKX8r2ln5jlz8Q,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoNmlPc1ZTUHZSamRiNFpKUHJDN0pKTDA4TDFCZEpTNERQc004WGhBMXZPeDc0dVNHaHpYRzBST0U2MlRRX0EtdkZxbWt4Ml9BeEhhbWM4N3JKNzhTSVo4eVBaWkpUUm9JZnFFWkYwa1BMdDZSdV9Sb2ExUXo3bVRXanNSZm12ZzFpcGJGV0xDU0FDenl3eG1IaVBvWmNaVkJFd1RDMUJ1QlF5ZVp2QmhocHVaU245aGZuc1pUWWV6ODNOOWcvczE2MDAvY29hbGl0aW9uJTIwLndlYnA"
-    },
-    {
-      "id": "at_51377061808",
-      "title": "Top 10 Best Bot Management Solutions in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-bot-management/",
-      "summary": "Automated clients make up a hefty chunk of web traffic, and much of it is harmless but the hostile fraction hammers login pages, scrapes content, hoards inventory, spins up fake accounts, and runs fraud at machine speed. The genuine challenge isn’t swatting crude bots; it’s telling the human-mimicking ones apart from real visitors without piling...",
-      "source": "Swathi via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sk2fw62MlZ93tcqZ4QIASBuzKQd6X2SrMDQwHoKftW3k,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpQzdyZWlWRUtWMWNVbnNoQVhnZUNHXzJQUVhJSWVNaHZWdnM0YmlLRWU3eXROeENVVVYxVGFEdXZaR2JSZ3FxRGYtT0J6SkdRak9fOUZicDQ1ZjJ4S1J2ZEphMkR6VGVUZVhMbjhSUHl0MFo1TW5IcFh0VVloRlYwQ2VFc3RBNEN3YWlnMUxMNjlYVHI1UnVkTUNDQXpuV3VqQmVQNU5jYmZIWFFIcGt6a2U3dkk1Qm5ISzN3d0NpRHZzRlpHL3MxNjAwL2Nsb3VkZmxhcmUud2VicA"
-    },
-    {
-      "id": "at_51376995826",
-      "title": "Why the world needs the equivalent of the SALT talks for AI",
-      "url": "https://www.scworld.com/perspective/why-the-world-needs-the-equivalent-of-the-salt-talks-for-ai",
-      "summary": "A Silicon Valley insider believes that the techies have not lost their souls – and that it’s up to all of us not to lose control of AI.",
-      "source": "Bert Keely via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s0Sr5H_Qj3MsLw0CP4giBcNcCLmSoSqTo1a_KmPTdlvI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvQWRvYmVTdG9ja18yMDg5MjM3OTYyLTEuanBn"
-    },
-    {
-      "id": "at_51376432518",
-      "title": "MCP Security Flaws Could Let Hackers Run Hidden Commands and Access AWS Cloud Resources",
-      "url": "https://cybersecuritynews.com/mcp-security-flaws/",
-      "summary": "The official Git server for the Model Context Protocol (MCP) returned a familiar message during a security test: “Working tree clean.” The reply was accurate, but it left out what happened on the host. Alt researchers found five high-severity flaws across three MCP projects, including a status check that triggered server-side commands, all fixed...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sB9G4z0uf7eAQUWu6pZZErrF9WPJV80NRRh-7ypHDrrY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpNkM3SEozVklETGUzU18zQ1VQbDJlRURBb3ZDdFY4R1U5NG9OTmNzT01oRVJIaTI5LWJzbVcwZ2JTb21wZl94M1R3WnVsc1FYMDFJb0NkTThKT18yMmk5czhsYWJOblJPZ1FYa3JlaXZzZzJFM1RWSDlSaFpBYWpMTklJMTVTVktGVE8yaUNqcmVNMUdFS1dKdVhxRVVrWEhGRDlTUC1Yb2pQbEd2c1h1TjV0bGp2Sy02cFRmd1dubVFLa1EvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTItMDMlMjAxNzAzNTYlMjAlMjgxJTI5LndlYnA"
-    },
-    {
-      "id": "at_51376306334",
-      "title": "Internet Society Foundation Awards $3.85 Million to Strengthen Cybersecurity Worldwide",
-      "url": "https://cybersecuritynews.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
-      "summary": "Washington DC, United States, December 3rd, 2026, CyberNewswire Common Good Cyber Fund grants will support 14 organizations protecting communities and strengthening critical Internet infrastructure. The Internet Society Foundation today announced $3.85 million in new two-year grants through its Common Good Cyber Fund (CGCF) Grant Program....",
-      "source": "Cybernewswire via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sTxQD-13t1lXA8Il2DG9SzTT0ca3QCp4UVO9Z6o4DVN0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpLUpGMHY4X0RWOFU0VVAwWVVLOFhoTHJkNEF1bW5KamxQWnM5cGgtaGcxUkJtUWJLb1VvSHJJOFZHTjl2eG0tSTQxRmlMTThMRnZmMTRVcWs5dVZuZl9WamtlZmNCQnd1cFdlSDhIUTJ4dk1SU1lLWkNpajM5cFV0eGFacFU3eWlKSnZ1SmJlNm02bW41UFBnWnZ5dG5LVHpMVlI3aTBfZWFwNTZwLWVJeWFMdnktOHNqaTIxZWFuNjZzeG8vczE2MDAvSW5zaWduYXJ5JTIwTGF1bmNoZXMlMjBDbGFyaXR5JTIwT24tRGVtYW5kXyUyMFNCT01zLCUyME5vJTIwQW5udWFsJTIwQ29tbWl0bWVudCUyMFJlcXVpcmVkJTIwVG9yb250bywlMjBDYW5hZGEsJTIwSnVseSUyMDE1dGgsJTIwMjAyNiwlMjBDeWJlck5ld3N3aXJlJTIwRW50ZXJwcmlzZS1ncmFkZSUyMGJpbmFyeSUyMHNvZnR3YXJlJTIwdmVyaWZpY2F0aW9uJTIwZm9yJTIwb25lJTIwcHJvJTIwLSUyMDIwMjYtMTItMDNUMjAyMTM2LjMzLndlYnA"
-    },
-    {
-      "id": "at_51376245875",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability,...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sCSURE5yZa1hr-KZo1t7sZI2WVaUDVXJ7btLHXE9rcDc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqREQ2QmROSDdlMnE1amV4RFE5V0UtVC1oUEFRc1l0QnJObkdCS2dYdjF5Y3NBQWlWTi16X25uQVpCYkItbk1SNVpVS2c1ZUJxampXRlpWTmRoOUVHdVh3WjRFanRlMERYclc0ZWFWTm9DalpsVjQ5WFdzdTUxUkl2V2k3SHR2aUw3YW1WV0Y0a0xrOFpmeFptSDBnM0hvWjBkM0UwbGdHd0hMZ0NybXhIR0ZwWTMxQm5TdnhRbzNDMGJJbVRGL3MxNjAwL0FDUk9OSVMtQ1BBTkVMLmpwZw"
-    },
-    {
-      "id": "at_51376080214",
-      "title": "Three OpenVPN Flaws Let Attackers Crash VPN Servers and Gain Root Access",
-      "url": "https://cybersecuritynews.com/openvpn-server-crash-vulnerability/",
-      "summary": "The OpenVPN project released OpenVPN 2.7.10 on December 2, 2026, to fix three security vulnerabilities. One can crash a VPN server, another can consume CPU resources before authentication, and a third can allow elevated access through a DNS configuration feature on non-Windows systems. The issues are separate. The OpenVPN security announcements...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sexGgef9ucgooIyG8TbTBAOJVg1SfaijXRRp_VzcJZbw,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVGhyZWUtT3BlblZQTi1GbGF3cy53ZWJw"
-    },
-    {
-      "id": "at_51375862957",
-      "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls Without Login",
-      "url": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/",
-      "summary": "A critical Linux kernel vulnerability can let remote attackers bypass some stateful firewall rules and send traffic to services that should be unreachable. Red Hat rated the issue, tracked as CVE-2026-139281, Critical and assigned it a severity score of 9.1 out of 10. An attacker does not need an account, elevated privileges, or help from a user....",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sDM9i5d4iaRx6vfL8FtBzbYXb2ZWa8BcSJRTtGhfOrXc,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMjEtWWVhci1PbGQtTGludXgtS2VybmVsLUZsYXcud2VicA"
-    },
-    {
-      "id": "at_51375298467",
-      "title": "Lunex stealer evolves with new delivery methods targeting European hospitality",
-      "url": "https://www.scworld.com/brief/lunex-stealer-evolves-with-new-delivery-methods-targeting-european-hospitality",
-      "summary": "Reported by The Hacker News. Cybersecurity researchers have identified a sophisticated delivery chain for the Lunex information stealer, a malware-as-a-service platform currently targeting the hospitality sector across Europe.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sm20mFRgo8_rMI47-qPGmSaxUKe6A_YbGJn-qqTehJIc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTEvQWRvYmVTdG9ja18xMTk1MzQ2MDIuanBn"
     }
   ]
 }
