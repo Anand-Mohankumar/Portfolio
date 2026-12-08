@@ -1129,7 +1129,7 @@ Before a single command, here is the constraint check against your e2-micro:
 | **UFW changes needed** | Ports 22/80/443 | None — gateway is localhost-only | ✅ No changes |
 | **GCP cost** | $0/month | No new resources | ✅ Free |
 
-**The golden rule for your machine: always install the pre-built binary. Never run ./bootstrap.sh without \--prebuilt-only, and never run cargo build. A source build will exhaust your RAM and OOM-kill both Zeroclaw AND n8n.**[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**The golden rule for your machine: always install the pre-built binary. Never run ./bootstrap.sh without \--prebuilt-only, and never run cargo build. A source build will exhaust your RAM and OOM-kill both Zeroclaw AND n8n.**
 
 **Objective**
 
@@ -1149,7 +1149,7 @@ Internet
   │  └── zeroclaw daemon :42617      │  ← new, localhost-only  
   └──────────────────────────────────┘
 
-Zeroclaw's gateway binds to 127.0.0.1:42617 by default — just like n8n's 127.0.0.1:5678 — so nothing is exposed to the internet.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+Zeroclaw's gateway binds to 127.0.0.1:42617 by default — just like n8n's 127.0.0.1:5678 — so nothing is exposed to the internet.
 
 **Prerequisites**
 
@@ -1163,7 +1163,7 @@ Zeroclaw's gateway binds to 127.0.0.1:42617 by default — just like n8n's 127.0
 
 **Description:** Confirm you have enough free RAM and disk before proceeding.
 
-**Why:** The e2-micro has 1 GB RAM. n8n occupies 200–400 MB. You must confirm there is headroom before adding any new process.[\[2\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.oxymqxocinna)
+**Why:** The e2-micro has 1 GB RAM. n8n occupies 200–400 MB. You must confirm there is headroom before adding any new process.
 
 \# Check RAM and swap  
 free \-h
@@ -1190,7 +1190,7 @@ cd \~/n8n-stack && docker compose ps
 
 **Description:** Install curl and tar which are needed to download and extract the pre-built binary.
 
-**Why:** The pre-built binary approach skips Rust entirely. You only need curl to download it and tar to extract it. Both are tiny and already likely installed, but this command is idempotent.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** The pre-built binary approach skips Rust entirely. You only need curl to download it and tar to extract it. Both are tiny and already likely installed, but this command is idempotent.
 
 sudo apt install \-y curl tar
 
@@ -1204,7 +1204,7 @@ sudo apt install \-y curl tar
 
 **Description:** Download the Zeroclaw pre-built binary directly from the official GitHub releases page for x86\_64 Linux (your VM's architecture).
 
-**Why:** This bypasses cargo build entirely. The pre-built binary is \~8.8 MB. Your VM's architecture is x86\_64 because GCP e2-micro is Intel/AMD.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** This bypasses cargo build entirely. The pre-built binary is \~8.8 MB. Your VM's architecture is x86\_64 because GCP e2-micro is Intel/AMD.
 
 \# Move to home directory  
 cd \~
@@ -1221,7 +1221,7 @@ ls \-lh zeroclaw-x86\_64-unknown-linux-gnu.tar.gz
 
 41. \-O — save the file with its original filename
 
-42. The filename zeroclaw-x86\_64-unknown-linux-gnu.tar.gz is the standard Rust binary target triple for Intel/AMD 64-bit Linux[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+42. The filename zeroclaw-x86\_64-unknown-linux-gnu.tar.gz is the standard Rust binary target triple for Intel/AMD 64-bit Linux
 
 **Expected result:** File downloaded, size shown as approximately 8–12 MB.
 
@@ -1233,7 +1233,7 @@ ls \-lh zeroclaw-x86\_64-unknown-linux-gnu.tar.gz
 
 **Description:** Extract the archive and install the binary to /usr/local/bin so it is available system-wide.
 
-**Why:** /usr/local/bin is in every user's $PATH on Ubuntu. Installing here means you can run zeroclaw from any directory without any PATH changes.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** /usr/local/bin is in every user's $PATH on Ubuntu. Installing here means you can run zeroclaw from any directory without any PATH changes.
 
 \# Extract the archive  
 tar xzf zeroclaw-x86\_64-unknown-linux-gnu.tar.gz
@@ -1269,7 +1269,7 @@ zeroclaw 0.1.7
 
 **Description:** Run Zeroclaw's built-in doctor to confirm the environment is ready.
 
-**Why:** zeroclaw doctor checks that required dependencies are present and reports any missing components before you start configuring.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** zeroclaw doctor checks that required dependencies are present and reports any missing components before you start configuring.
 
 zeroclaw doctor
 
@@ -1281,7 +1281,7 @@ zeroclaw doctor
 
 **Description:** Run the interactive onboarding wizard to configure your AI provider, memory backend, and gateway settings.
 
-**Why:** zeroclaw onboard \--interactive walks you through every configuration option and writes \~/.zeroclaw/config.toml. You must choose an external AI provider here — **do NOT configure Ollama or any local LLM**, as the e2-micro cannot run them.[\[2\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.oxymqxocinna)[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** zeroclaw onboard \--interactive walks you through every configuration option and writes \~/.zeroclaw/config.toml. You must choose an external AI provider here — **do NOT configure Ollama or any local LLM**, as the e2-micro cannot run them.
 
 zeroclaw onboard \--interactive
 
@@ -1298,7 +1298,7 @@ zeroclaw onboard \--interactive
 | **Autonomy level** | supervised | Safer for a shared VM |
 | **Runtime kind** | native | Docker mode is optional; native uses less memory |
 
-💡 **Tip:** If you already have a free Gemini API key from Google AI Studio (used in n8n), you can reuse it here with provider gemini.[\[2\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.oxymqxocinna)
+💡 **Tip:** If you already have a free Gemini API key from Google AI Studio (used in n8n), you can reuse it here with provider gemini.
 
 **Expected result:** Wizard completes and says config saved to \~/.zeroclaw/config.toml.
 
@@ -1310,7 +1310,7 @@ zeroclaw onboard \--interactive
 
 **Description:** Inspect the generated config to confirm gateway is bound to localhost and runtime is native.
 
-**Why:** You need to confirm the security-critical binding before starting the daemon.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** You need to confirm the security-critical binding before starting the daemon.
 
 \# View the config  
 cat \~/.zeroclaw/config.toml
@@ -1335,7 +1335,7 @@ kind \= "native"       ← MUST be native, not docker (unless you chose docker)
 
 **Description:** Run a quick one-shot agent message to confirm Zeroclaw can reach your AI provider and respond.
 
-**Why:** This confirms end-to-end connectivity: binary → config → API key → AI provider → response.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** This confirms end-to-end connectivity: binary → config → API key → AI provider → response.
 
 zeroclaw agent \-m "Hello\! What is today's date and time?"
 
@@ -1347,7 +1347,7 @@ zeroclaw agent \-m "Hello\! What is today's date and time?"
 
 **Description:** Register Zeroclaw as a persistent background service so it survives VM reboots alongside n8n.
 
-**Why:** n8n uses Docker's restart: unless-stopped policy. Zeroclaw uses systemd user-level service for the same effect — automatic startup on reboot, no manual intervention needed.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** n8n uses Docker's restart: unless-stopped policy. Zeroclaw uses systemd user-level service for the same effect — automatic startup on reboot, no manual intervention needed.
 
 \# Install the systemd user service  
 zeroclaw service install
@@ -1375,7 +1375,7 @@ Gateway:  running on 127.0.0.1:42617
 Memory:   sqlite (auto-save: on)  
 Service:  active (running)
 
-**Cost/free-tier check:** Zeroclaw daemon uses \<5 MB RAM at runtime. With n8n using \~200–400 MB, total is still well within the 1 GB \+ 1 GB swap envelope. No GCP billing impact.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Cost/free-tier check:** Zeroclaw daemon uses \<5 MB RAM at runtime. With n8n using \~200–400 MB, total is still well within the 1 GB \+ 1 GB swap envelope. No GCP billing impact.
 
 **Pause here. Reply with: Done, Need help, or paste the exact output.**
 
@@ -1383,7 +1383,7 @@ Service:  active (running)
 
 **Description:** Confirm n8n and Zeroclaw are both running and using separate resources without conflict.
 
-**Why:** This is the final health check before you consider the installation complete.[\[2\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.oxymqxocinna)[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+**Why:** This is the final health check before you consider the installation complete.
 
 \# Check n8n is still healthy  
 cd \~/n8n-stack && docker compose ps
@@ -1412,13 +1412,13 @@ docker stats \--no-stream
 
 **Concepts Learned**
 
-* **Pre-built binary vs. source build** — Rust compilation is RAM-hungry at build time (2–4 GB), but the resulting binary is tiny at runtime (\<5 MB). Always use pre-built binaries on constrained machines.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+* **Pre-built binary vs. source build** — Rust compilation is RAM-hungry at build time (2–4 GB), but the resulting binary is tiny at runtime (\<5 MB). Always use pre-built binaries on constrained machines.
 
-* **Port isolation** — Zeroclaw gateway defaults to 127.0.0.1:42617, identical security posture to n8n's 127.0.0.1:5678. Neither is directly internet-accessible.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+* **Port isolation** — Zeroclaw gateway defaults to 127.0.0.1:42617, identical security posture to n8n's 127.0.0.1:5678. Neither is directly internet-accessible.
 
-* **Systemd user services** — Unlike Docker's restart: unless-stopped, Zeroclaw uses a systemd user unit. Both achieve the same outcome: automatic restart on reboot.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+* **Systemd user services** — Unlike Docker's restart: unless-stopped, Zeroclaw uses a systemd user unit. Both achieve the same outcome: automatic restart on reboot.
 
-* **Trait-driven provider architecture** — Zeroclaw's AI provider, memory, channels, and tools are all swappable via config.toml. You can switch from Gemini to OpenRouter with one line change and a service restart.[\[1\]](https://docs.google.com/document/d/1eF6aTNWVQue-_kLKYjRGMlYv4Lc6mB0B/edit#bookmark=id.yhpu8hd45rsg)
+* **Trait-driven provider architecture** — Zeroclaw's AI provider, memory, channels, and tools are all swappable via config.toml. You can switch from Gemini to OpenRouter with one line change and a service restart.
 
 **Quick Reference**
 
