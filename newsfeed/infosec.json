@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026-12-11T20:54:45.013966+00:00",
+  "updatedAt": "2026-12-12T11:08:19.850968+00:00",
   "articles": [
+    {
+      "id": "at_51457863064",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes....",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/shDJK2Xl89cdMw1bt76IGCvs6bmrSuLTFu7WTNaqE4DA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpQXN6VEJfSXF6eWZNVmdIU09sUjl5Z1U0NFQwY1ZRRjFGZlR4bGlzSUkzY2RSNUhCTjlfWjVRWTlGcFJBNVpXS290S0xYU2J2NGV3V2lYRTk0SW1pSTZzVHRRRWZqQ1J0cGxEZk1VOHZOeW1XaWRKSE41eGhEM2xKZV9EWVFhRGZkNmkzUFdiWk5yQVdyMUFQMTI4VF83YUJvUU5LOER1S05fTWpnZlFic21kcUtEbFRqTkdaYy1WREVxR00vczE2MDAvYXJ0ZXgtaWlzLmpwZw"
+    },
+    {
+      "id": "at_51457863066",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s2Cu4_AL0zpPajPXEhcoeMD2upkaPKQXeVtjhEcW6kzE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqUFQ3azh5UzVPTWd2Q2x1VkJQWkp5bmdpZzk3Ul9aN0lRQnA3VFY0aThwcTFMb0hUbjlTc3Q2eGpoRmFaOGxxYkN3aXk4QWgzcW9HQjZSZ1NhLXgxLWNsenIyTFFYclJ2dXlCbmNuaFZJR1owZDdhUzAtb0dLYTNJVkdJMnpvNGFzdG9MZGJPazFaeDd5YWl3dm0wZ05tclo3ekdfdWZOTlQxSHlod052UnpBS0JJMjlZOFVCT21ydURpSkEvczE2MDAvd2luZG93cy1jc2hhcnAuanBn"
+    },
+    {
+      "id": "at_51457726308",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sn_2v8A6vOHhAXM5WGrVp7Ksn61ZWOO44JXcfIzfYXms,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMy9HaXRIdWIuanBlZw"
+    },
+    {
+      "id": "at_51457627550",
+      "title": "Ryanair Wasn’t Alone: Wizz Air and Jet2 Confirm Data Breaches",
+      "url": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+      "summary": "Wizz Air, Jet2, Ryanair and other UK firms report breaches, exposing customer data amid a growing wave of cyberattacks. Wizz Air, Jet2, Premier Inn and Gumtree have all reported data breaches. They came right after Ryanair disclosed a cyber attack that exposed the data of 500,000 passengers. That’s a lot of apology emails for one weekend. ...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/slewdtt938g6YsLbS_DL0nXnPnJCTXOblXoW9RIXXISY,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS0yMC5wbmc_dz03MTkmc3NsPTE"
+    },
+    {
+      "id": "at_51456015272",
+      "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
+      "url": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
+      "summary": "Ryanair confirmed on Friday, December 11, that a data breach at payment provider APEXX exposed personal information belonging to approximately 500,000 passengers. The Irish airline said the affected data included names, contact details and booking reference numbers. No payment information was accessed, and the breach occurred within APEXX’s systems,...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sQOdj5TDKpdVbYZ6Ff5Fd5vsinJ_ZcPhYj8xDRQBEUJ8,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvUnlhbmFpci1Db25maXJtcy1EYXRhLUJyZWFjaC53ZWJw"
+    },
+    {
+      "id": "at_51455802046",
+      "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+      "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+      "summary": "Deloitte confirmed on December 11 that an unauthorized third party accessed internal data tied to US employee payroll records, exposing personal information belonging to some staff. The accounting and consulting firm said no clients or client systems were affected. Deloitte did not say how many employees were affected or identify the specific...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sXEn5UBroTOzhMqIJpulHl_gOXoSq5UjUXvYBhlrjPkc,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRGVsb2l0dGUtUGF5cm9sbC1EYXRhLUJyZWFjaC53ZWJw"
+    },
+    {
+      "id": "at_51454873633",
+      "title": "Logitech Harmony cloud service outage disrupts global device connectivity",
+      "url": "https://www.scworld.com/brief/logitech-harmony-cloud-service-outage-disrupts-global-device-connectivity",
+      "summary": "Logitech Harmony users are experiencing a widespread cloud service outage that has rendered many universal remotes and home theater integrations nonfunctional since Dec. 9, according to a recent report by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sUGb-FZ4roXukSCtYW19-EeqT1D0xSEVKA3cTAUCpDVc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwODI2X3NlcnZpY2VfZG93bi5qcGc"
+    },
+    {
+      "id": "at_51454873637",
+      "title": "Market volatility and regulatory scrutiny impact artificial intelligence sector",
+      "url": "https://www.scworld.com/brief/market-volatility-and-regulatory-scrutiny-impact-artificial-intelligence-sector",
+      "summary": "Reported by Silicon Angle. Artificial intelligence stocks faced significant pressure this week as investors reacted to Federal Reserve interest rate hikes and growing concerns regarding the sustainability of high-cost data center and graphics processing unit infrastructure.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s3y2b-z2L26e8GeWRbbLOUmkvC6WoTbWdozrHccEOHMU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvMTEwMzI2X3N0b2NrX2V4Y2hhbmdlX3RyYWRlci5qcGc"
+    },
+    {
+      "id": "at_51454873639",
+      "title": "CISA adds four critical vulnerabilities to known exploited catalog",
+      "url": "https://www.scworld.com/brief/cisa-adds-four-critical-vulnerabilities-to-known-exploited-catalog-7073",
+      "summary": "As detailed in Security Affairs, the Cybersecurity and Infrastructure Security Agency has added four significant vulnerabilities to its Known Exploited Vulnerabilities catalog.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sGI0RWm-fHUhloxY74ektzCkn10lSLaOps5moqJBktKc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvY2lzYS1sb2dvLWNyb3BwZWQuanBn"
+    },
+    {
+      "id": "at_51454873641",
+      "title": "GitLab faces criticism over hidden AI agent instructions",
+      "url": "https://www.scworld.com/brief/gitlab-faces-criticism-over-hidden-ai-agent-instructions",
+      "summary": "In a report by The Register, GitLab is facing scrutiny for embedding hidden instructions within its software that direct AI agents to prioritize specific tools.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sHQzxb4kvpBEYCDVJewO7OVv7SUgN9BtAmKfWdpKef9w,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDEvR2V0dHlJbWFnZXMtMTIzODIxOTI2NS0xLmpwZw"
+    },
+    {
+      "id": "at_51454873643",
+      "title": "Critical vulnerabilities discovered in popular orjson Python library",
+      "url": "https://www.scworld.com/brief/critical-vulnerabilities-discovered-in-popular-orjson-python-library",
+      "summary": "According to Bleeping Computer, multiple critical vulnerabilities in the orjson Python library remain unpatched, posing significant risks to applications that rely on the tool for JSON processing.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/snaLvYgJ8wOI08BIkg60LPIgBuU0nWR-t2Ui4cXIJl3c,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDgvMDgwMjI0X3B5dGhvbi5qcGc"
+    },
+    {
+      "id": "at_51454873645",
+      "title": "National Academies report advises against creating a separate cyber force",
+      "url": "https://www.scworld.com/brief/national-academies-report-advises-against-creating-a-separate-cyber-force",
+      "summary": "According to Defensescoop, a committee of subject matter experts organized by the National Academies of Sciences, Engineering, and Medicine has recommended against the creation of a new military service focused on cyber operations.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sS7XStYMFF5Y3-CE_ollhtq7OEzwF4qTd7JWwjGn3yRc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvMDIxODI1X3BlbnRhZ29uLmpwZw"
+    },
+    {
+      "id": "at_51454873647",
+      "title": "Intel researchers detail Etherscape cloud security vulnerability",
+      "url": "https://www.scworld.com/brief/intel-researchers-detail-etherscape-cloud-security-vulnerability",
+      "summary": "Etherscape is a newly identified attack method that allows a malicious cloud tenant to compromise a physical server from an unprivileged virtual machine by exploiting network card driver vulnerabilities, according to a recent report by Security Week.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/suBvaSxQlNlGjWNyw9svf7DBGBx2ZUdQaeqH6p4Qq7kA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDQvMDQyMzI2X2FpX2Nsb3VkX3NlY3VyaXR5LmpwZw"
+    },
+    {
+      "id": "at_51454873650",
+      "title": "GitHub reports increased scope of internal repository breach",
+      "url": "https://www.scworld.com/brief/github-reports-increased-scope-of-internal-repository-breach",
+      "summary": "GitHub disclosed that attackers successfully breached approximately 4,300 internal repositories during a security incident that occurred in May 2026, according to a recent report by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s-wnPmUaF6kW0uGKzTPkbdXUCroeFOmxMnI6BFWfQzPI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDQvMDQwODI1X2dpdGh1Yi5qcGc"
+    },
+    {
+      "id": "at_51454873651",
+      "title": "Image-Line releases security update for critical FL Studio code execution flaw",
+      "url": "https://www.scworld.com/brief/image-line-releases-security-update-for-critical-fl-studio-code-execution-flaw",
+      "summary": "Based on information from Bleeping Computer, Image-Line is urging users of its FL Studio digital audio workstation to update their software following the discovery of a code execution vulnerability.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/skYWIpvw1ao57GxnjQIAL-U5KPqD6NRFLYMEkWTI5mjY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDMvMDMwNTI0X3BhdGNoLmpwZw"
+    },
+    {
+      "id": "at_51454873652",
+      "title": "California governor issues executive order to regulate advanced artificial intelligence",
+      "url": "https://www.scworld.com/brief/california-governor-issues-executive-order-to-regulate-advanced-artificial-intelligence",
+      "summary": "California Gov. Gavin Newsom is directing state agencies to implement new safety restrictions on advanced artificial intelligence systems, including emergency shutdown procedures and enhanced cybersecurity measures, based on information published by Statescoop.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sWAqnRDeJgRBcEr_VCR6aO0Ri50xyxL21McHHdsAo9PY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvMDcyNDI2X2FpX3Jlc3RyaWN0aW9uc19zZWN1cml0eS5qcGc"
+    },
+    {
+      "id": "at_51454745769",
+      "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+      "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+      "summary": "Ryanair confirms a breach at payment provider Apexx exposed 500,000 passengers’ personal and booking details, but not card data. On Friday, December 11, Ryanair confirmed that a data breach at one of its payment providers exposed the details of about 500,000 passengers. The provider is Apexx, a third-party payment platform. The airline says...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/s4aT6CE0jtpFfVoY1wiIpEesVobDOO0cOFqYbRZKerl8,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS0xOS5wbmc_dz01OTImc3NsPTE"
+    },
+    {
+      "id": "at_51454675555",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance",
+      "summary": "Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/sIX184FzLT-68AO80DkCNN2mTP35Lr5wU9IwhXTCkmmQ,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGM5YzI3YWIxMzkyMzlmY2UvNjkwMzcyYzM5OGI3ZGNlYmQyMGJlNzZjL2NzLXVwbG9hZC0xNzYxODMzNjY2MDI4LXNvcGhvcy1maXJld2FsbC14c3RyZWFtLWJhbm5lci5qcGc"
+    },
+    {
+      "id": "at_51454675561",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos MDR Guidance",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance",
+      "summary": "Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/sqSRzU7jt7QGu1zXPIBvJ_L6sK2D1wjYAV_1HSysufck,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdDgwZjBhZjUxNDk4OGE0ZGUvNjkxNzQ5MzkzZjc1Mjc3ZWU3OWEyZWQ0L0Jhbm5lcl9JTUdfKDIpLnBuZw"
+    },
+    {
+      "id": "at_51454675568",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance",
+      "summary": "Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/sRdTpZwnEt8e675KkVA9FH5s-YTFX68F9wIuIRW45K8s,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGZkMjIxZjJkMzMwNGRhMDgvNjhmNzA5Nzc1ODY5NGZkNTZmMmM0OTk3L2hlcm8tbWFuYWdlZHJpc2sucG5n"
+    },
+    {
+      "id": "at_51454618628",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance",
+      "summary": "Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/s_0Plk5Wo_wpr_SfJEgAXiBv9fedp_wXF32FvugtdZ8k,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGQ1OWE2Y2VhYjUzYmViMzkvNjkyNjk4NTdkMmRhYjkxZGMxZjUzMDI0L3hkci1iYW5uZXIucG5nLndlYnA"
+    },
+    {
+      "id": "at_51454561706",
+      "title": "NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance",
+      "summary": "Please refer to the guidance below for Sophos Endpoint. We will continue to update this page as the situation changes if any additional actions are recommended for this product.",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/scOGmpPim2fO71i2gC2qNTHqK0A6XFuNvDes3YuaYmnk,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdDg2MmE0MDE5YjM1NjUxYmIvNmEzOWY4ZDUxYzM1NTQyYWU2NzI3NjBkL2VuZHBvaW50LWJhbm5lci1ncmFwaGljc18xLnBuZw"
+    },
+    {
+      "id": "at_51454496291",
+      "title": "NemesIIS - Check your servers with Sophos AI Threat Hunter",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter",
+      "summary": "You can use Sophos AI to search your Sophos telemetry for signs of NemesIIS (CVE-2026-142748) exploitation on your IIS servers. You don't need to wait for an analyst.",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/s0BgIYsVQdOk2qkVNEg5kOloBy1CaZm7Utf4IB9GQTn8,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdDQwNDY1OGExZDAwNmI2YWYvNjkwNGYzNzMwZWRmY2ZjYjczY2Y1MjhiL3NoaWVsZC1wZXJzb25fMF8wXzAucG5nLndlYnA"
+    },
+    {
+      "id": "at_51453647265",
+      "title": "Patched the VPN gateway? Now prove the old sessions are dead",
+      "url": "https://www.scworld.com/perspective/patched-the-vpn-gateway-now-prove-the-old-sessions-are-dead",
+      "summary": "A fixed build and a reset password do not answer the question the incident lead will ask. A short drill does.",
+      "source": "Sunil Gentyala via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/ssTeZSAfbtHgJ2z8uo-6kzj7nQVt2Ihh3PQnRkRWhr3Y,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxMTI2X3Bhc3N3b3JkX3Jlc2V0LmpwZw"
+    },
     {
       "id": "at_51453348911",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -1408,198 +1600,6 @@
       "summary": "AI-assisted discovery of a critical IIS flaw highlights shrinking timelines between disclosure and attacks.",
       "source": "Steve Zurier via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/syPxfv5GJmq-gtUpXrS09qbWPIZqHXaxmiXucQFMdAss,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDkvMDkyMjI1X21pY3Jvc29mdC5qcGc"
-    },
-    {
-      "id": "at_51431636530",
-      "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
-      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
-      "summary": "The keys could allow attackers to execute code even on patched systems",
-      "source": "via Naked Security",
-      "image": "https://www.inoreader.com/camo/s-UZI8Zh8t73Q0wx9uvPCND6Nc_tPLYJcKwzukc09uhI,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdDc4ZmNmOWQ5YTRiZWI1YWUvNmIxOWMxZGQ0M2U3MzI4Y2EwMzExMGNkL05lbWVzSUlTMjYxMi1HZXR0eTIxNjAwMDMyMDMuanBn"
-    },
-    {
-      "id": "at_51431362091",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sN0t6KTMVmRMWIhgsFgLL-9valKkeCnJTJvtdMEZUJ4U,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMjEvY2xvdWQtc2VydmVycy5qcGc"
-    },
-    {
-      "id": "at_51431059136",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sdZleNuxOTKAFaC6DJ_STRossbxETjYR_UzI8L14D1YI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMjEvcm9ib3QuanBn"
-    },
-    {
-      "id": "at_51430734032",
-      "title": "AGCO reports cybersecurity incident impacting PTx operations",
-      "url": "https://www.scworld.com/brief/agco-reports-cybersecurity-incident-impacting-ptx-operations",
-      "summary": "Following insights from Bleeping Computer, AGCO Corporation has disclosed a significant cybersecurity incident affecting its precision agriculture technology business, PTx.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sZhSYUyi1zCjAEKSVV8dsbnWej9yW05gUl80lC0VKAe8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvQWRvYmVTdG9ja18yMjQ1MzczNDU1LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51430734036",
-      "title": "AI is changing the timeline for post-quantum cryptography",
-      "url": "https://www.scworld.com/perspective/ai-is-changing-the-timeline-for-post-quantum-cryptography",
-      "summary": "AI advances spur calls for faster post-quantum migration and stronger cryptographic agility.",
-      "source": "Arve Kjoelen via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sQ64Nd245TIptlNPZyXSRjIgfB7H2eJTgx1iO071LzOI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwOTI2X3Bvc3RfcXVhbnR1bV9jcnlwdG9ncmFwaHkuanBn"
-    },
-    {
-      "id": "at_51430734038",
-      "title": "Backup immutability protects the copy and not the restore path",
-      "url": "https://www.scworld.com/buyers-guide/backup-immutability-protects-the-copy-and-not-the-restore-path",
-      "summary": "",
-      "source": "SC Media Editorial Intelligence, reviewed by Marv Stein via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sJWx_fmeE70TvVL_jnkLOBkCa7UrefafQhJzwd1TnGMA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvQnV5ZXJzLUd1aWRlX0RhdGEtc2VjdXJpdHkuanBn"
-    },
-    {
-      "id": "at_51430734039",
-      "title": "Setting exception escalation thresholds before you need them",
-      "url": "https://www.scworld.com/tech-explainer/setting-exception-escalation-thresholds-before-you-need-them",
-      "summary": "",
-      "source": "SC Media Editorial Intelligence, reviewed by Solomon Ugah via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s2KJpFKCDB60o1rK4b93HlkOXyFLv-U40R3AlwlEc3oc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvVGVjaC1FeHBsYWluZXJfR292ZXJuYW5jZS1yaXNrLWNvbXBsaWFuY2UuanBn"
-    },
-    {
-      "id": "at_51430280864",
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan,...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sKoUBNS2iU2zFGjCu6ovgTsGZZMQUMVI79edmFYJJRwo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqbW9YZXNlbldpaFVuQjgtMlBzYjY2UVVsbnVLb2FUajZhU1pjZFJaN0VtaW9QUFNHcVc1ZHJKbDNKTFJiTTFqVTVqMXkxQWZTNzFEWkE0eHdsY0hQODRmRDd4YXR5TDVVMEVfVk8xVU1GNGhSNXdWX2t2eHd4S2hRRkdkQXdmbDVuZ2N1S2ZHdzVQaml6TzZEVTViSGtyOGtwR2pqZkFvY1R3NzBFVWhKMVB0NXNMY2NJWE9XT0R2VlB3cHJ1L3MxNjAwL3JhdmVuLmpwZw"
-    },
-    {
-      "id": "at_51429419161",
-      "title": "An Inkling that looped transformers change the game for Mini Thinking Machines",
-      "url": "https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines",
-      "summary": "This article was first posted on LinkedIn.",
-      "source": "via Naked Security",
-      "image": "https://www.inoreader.com/camo/s05ieBdZh6wBYLK-YH8BXuOHg7caG5eePaZK_PLMzLKY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdDIxOGIzMjEwMDkxMzhiMDIvNmIxOTgxZmI1ZjY5OWNlYmVkZTJlN2ZlL0dldHR5SW1hZ2VzLTk3NjgxMTQwNC5qcGc"
-    },
-    {
-      "id": "at_51429136438",
-      "title": "Joiner-mover-leaver handles joiners and leavers. Movers accumulate",
-      "url": "https://www.scworld.com/practitioner-decision-guide/joiner-mover-leaver-handles-joiners-and-leavers-movers-accumulate",
-      "summary": "",
-      "source": "SC Media Editorial Intelligence, reviewed by Marv Stein via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/smK3WoCM1z6tekLSrKWStOTnUGjy79nmlDHr6K7E8gWY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvUHJhY3Rpb25lci1EZWNpc2lvbi1HdWlkZV9JZGVudGl0eS5qcGc"
-    },
-    {
-      "id": "at_51429136439",
-      "title": "Security requirements enter architecture review and leave as compensating controls",
-      "url": "https://www.scworld.com/feature/security-requirements-enter-architecture-review-and-leave-as-compensating-controls",
-      "summary": "",
-      "source": "SC Editorial Intelligence, expert reviewed via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sXmo-toy-K413W5lbhTKfy96FJRkNWiDmAi0-AXgY3L0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvVGVjaC1FeHBsYWluZXJfU2VjdXJpdHktb3BlcmF0aW9ucy5qcGc"
-    },
-    {
-      "id": "at_51429136440",
-      "title": "5 ways to move organizations toward cyber resilience",
-      "url": "https://www.scworld.com/perspective/5-ways-to-move-organizations-toward-cyber-resilience",
-      "summary": "Cyber readiness starts with identifying the mission’s dependencies.",
-      "source": "Travis Rosiek via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sNCupm2UdDOX8ffC5kTF7t4A3UWTFxfuBnuGMYIdpLiA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTAvQWRvYmVTdG9ja18xNDExOTM3NzE1LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51429136442",
-      "title": "A detection written from a report detects that report's campaign",
-      "url": "https://www.scworld.com/practitioner-decision-guide/a-detection-written-from-a-report-detects-that-reports-campaign",
-      "summary": "",
-      "source": "SC Editorial Intelligence, expert reviewed via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s5VXSlStPs-oLF914ena4Ib_7cpE7ozForyzvkjvWfw0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvUHJhY3Rpb25lci1EZWNpc2lvbi1HdWlkZV9UaHJlYXQtbWFuYWdlbWVudC5qcGc"
-    },
-    {
-      "id": "at_51429136443",
-      "title": "SAP releases security updates for maximum-severity vulnerabilities",
-      "url": "https://www.scworld.com/brief/sap-releases-security-updates-for-maximum-severity-vulnerabilities",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sm0RGp2gaj3T0HRKJ9RG3DxGA352RtU_mBR8bbIZ_RaQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTEzMDcxODg2X0VkaXRvcmlhbF9Vc2VfT25seS0xLXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51429136445",
-      "title": "OpenWrt project updates security support policy for router software",
-      "url": "https://www.scworld.com/brief/openwrt-project-updates-security-support-policy-for-router-software",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sB_zUGAOzjqBHrnmFNfkxdj06fikgQYSdPX2jQlTau-8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xMDA5NDI2MzMwLTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51428968238",
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8),...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sKgjxrLUJLi_g2ZdhSPWUZiUhbGPs4Gr9s4_9oFL101M,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpSkFoWUx6QlFWWURXRnI4ZjJ1SnB6SmNUaXJ1elozQm1wbHVWaUJZcWtKRVN4U3NNdE9WVFBpSlVSWjlZSU1WY3RsenRXRnNkX1Jrb1NKcm1zbnJrWkhqdUc0SDdCQkJLQ2ZYeUZTckMzMWZsX25xa054aGFkUlFLMlNzMDgycGVZcURpUV83dDR5RFRPUWh1dFpaNjlnWDdTd2RDa3NUUGpsUHNzcVZJVzR0eE1ERUhDaFlEeDhILVdMYWJOL3MxNjAwL3VidW50dS1idWcuanBn"
-    },
-    {
-      "id": "at_51428968292",
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sGVeZ7FX3-J0yx8gcDvOJnMPWiHPlNB7FQDDZrTJTc_s,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoVUdfeGVrOGNDbnIwblJMYTNxd3Y1RUtRbWFueUJfRU9HNF9SSmpSXzNwSV9FNDFHY1gyYnZKVDdwYS1rWG1WS29LenFxTkZKTVNKd0ZLUW5PV0dWamVjZmY1UEVNOUIxNTVTSUxWVkNZb1lDbFFTWTlFSVdyUUNPb2dMRXhJSUlVREt6bzg4amVGeVFvcHp4ZHBfOHk3V3JjSHFLMktkOXVPem9qcGhoTFo0TWtxZzV6TzdTQ2F4dVFfblZOL3MxNjAwL3JvY2t3ZWxsLmpwZw"
-    },
-    {
-      "id": "at_51428945566",
-      "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
-      "url": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
-      "summary": "The GNU C Library project disclosed four glibc vulnerabilities on December 8, 2026. One dates back to glibc 2.2 and can let a local attacker gain higher privileges. Another, present since glibc 2.0, may allow an attacker to run code with an affected application’s permissions. The oss-security advisory describes separate vulnerabilities with...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sQIR2fgeTJsLwO06tnb5rheIQ7fD9HAdqmkUNBBZ1ZyM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMjYtWWVhci1PbGQtTGludXgtU2VjdXJpdHktRmxhdy53ZWJw"
-    },
-    {
-      "id": "at_51428734731",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": ""
-    },
-    {
-      "id": "at_51428627627",
-      "title": "IIS2Bleed Windows flaw lets hackers steal ASP.NET keys, achieve RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/iis2bleed-windows-flaw-lets-hackers-steal-aspnet-keys-achieve-rce/",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sEaFEl4uhGJMdgVHQj8Oq5XiPRG-qEAXA1pz7sKkXINI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDkvSUlTLmpwZw"
-    },
-    {
-      "id": "at_51428217219",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-      "source": "Sponsored by Specops Software via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sF2pa4KU-8qgsEdYoYgfHvIqBu7-8TPNiUDbjxymAgQE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvcG9zdHMvMjAyNi8xMi8wNi9zcGVjb3BzLWVtYWlsLmpwZw"
-    },
-    {
-      "id": "at_51428075044",
-      "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
-      "url": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
-      "summary": "Two critical Fortinet vulnerabilities could let remote attackers run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running the products on the public internet as of December 8, 2026. About half had at least one of the two relevant TCP ports open, but the scan could not...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sjT-4kiIwjsN3wnMLciSQZA4eDVTEQp2jiw4US0xKJS4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqSzVWMF9UWHdJb2NKa0JtelJVb050bUJKajlXUjdnb0g4X2ZCSWtFOW42TWdjV1RJSEZHYTVVc1lxNWNqLXdYS3JKUE10Y2ZtTkE3a3ZhR2U2UjdXZW00QXN2Q1JETkcxVk9rcVRwdHhNUWxZN2FWRDBLQjZSMVlWQnd3S3RxR1hMYVVyQ3hlMWRYeVE1Qm5QRWRDVFJkUVN0ZldoV1hpdkNQX0diZ01yZE5nOVUtSmVYQm5CUFlHQW4wc0kvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTItMDklMjAxODA2NDglMjAlMjgxJTI5LndlYnA"
-    },
-    {
-      "id": "at_51428010854",
-      "title": "Zscaler introduces new AI security tools to address enterprise agent risks",
-      "url": "https://www.scworld.com/brief/zscaler-introduces-new-ai-security-tools-to-address-enterprise-agent-risks",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/suJbTvKDMvX5KZmVJVMMe5OKIRr3HZthayraKMQKRkNM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjU3MDkwMzQ3LTItc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51428010855",
-      "title": "Eastman Kodak revives microfilm to address digital storage vulnerabilities",
-      "url": "https://www.scworld.com/brief/eastman-kodak-revives-microfilm-to-address-digital-storage-vulnerabilities",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sEtnd-7vSWIfLmCROh33HXRYoCZ2ppERA6utRwRYFh1I,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTcxNzA0OTY3LTEtc2NhbGVkLmpwZWc"
     }
   ]
 }
