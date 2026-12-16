@@ -138,6 +138,10 @@ const { chromium } = require('playwright');
       await swipe(500, 200);
       const down = await scrollTop();
       assert.ok(down > 100, 'swiping over mobile window content scrolls the workspace');
+      await android.setViewportSize({ ...viewport, height: viewport.height - 60 });
+      await android.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+      assert.ok(await scrollTop() > 100, 'mobile viewport height changes retain reading position');
+      await android.setViewportSize(viewport);
       await swipe(200, 500);
       assert.ok(await scrollTop() < down, 'reverse swipe scrolls back toward the top');
       await android.locator('.sidebar-item[data-view="home"]').click();
@@ -145,6 +149,10 @@ const { chromium } = require('playwright');
       assert.ok(await scrollTop() > 100, 'touch scrolling works with multiple mobile windows');
       assert.ok(await android.evaluate(() => !!document.elementFromPoint(innerWidth - 10, 25)?.closest('.topbar')), 'mobile topbar stays above scrolling content');
     }
+    await android.evaluate(() => showView('aiInfographics'));
+    const grid = android.locator('#aiInfographicsCard .resource-hero-grid');
+    assert.equal(await grid.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length), 1,
+      'infographic folders stack on narrow screens');
     await android.close();
     assert.deepEqual(errors, [], 'no uncaught desktop or Android page errors');
     console.log('PASS: window lifecycle/layout checks and Android touch scrolling at 412×839 and 360×640, including reverse swipes and multiple windows');
