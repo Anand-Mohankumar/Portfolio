@@ -36,7 +36,6 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     boot.addEventListener('transitionend', removeBoot);
     animateDockEntry(() => document.querySelector('.sidebar-item[data-view="home"]')?.classList.add('wiggle'));
-    setTimeout(warmLazyImages, 3000);
   };
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     finishBoot();
@@ -60,24 +59,22 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Images inside closed windows are `loading="lazy"`, so they are not part of the first
-// load. Once the desktop is up, quietly pull them into the cache (low priority, one at
-// a time) so windows still open instantly — skipped on data-saver / slow connections.
-function warmLazyImages() {
-  const conn = navigator.connection;
-  if (conn && (conn.saveData || /(^|-)(2g|3g)$/.test(conn.effectiveType || ''))) return;
-  if (!conn && window.matchMedia('(pointer: coarse)').matches) return; // unknown mobile link: be frugal
-  const srcs = [...document.querySelectorAll('img[loading="lazy"]')].filter((img) => !img.complete).map((img) => img.src);
-  const next = () => {
-    const src = srcs.shift();
-    if (!src) return;
+// Warm only the first preview of a folder the visitor is about to open.
+// Native lazy loading handles the rest once that window becomes visible.
+document.querySelectorAll('[data-preview-view]').forEach(button => {
+  const warmPreview = () => {
+    const conn = navigator.connection;
+    if (conn?.saveData || /(^|-)(2g|3g)$/.test(conn?.effectiveType || '')) return;
+    if (!conn && window.matchMedia('(pointer: coarse)').matches) return;
+    const preview = cards[button.dataset.previewView]?.querySelector('img[loading="lazy"]');
+    if (!preview || preview.complete) return;
     const img = new Image();
     img.fetchPriority = 'low';
-    img.onload = img.onerror = () => setTimeout(next, 100);
-    img.src = src;
+    img.src = preview.src;
   };
-  next();
-}
+  button.addEventListener('pointerenter', warmPreview, { once: true });
+  button.addEventListener('focus', warmPreview, { once: true });
+});
 
 // Function to animate the dock "Water Drop" entry
 function animateDockEntry(onComplete) {
@@ -179,7 +176,7 @@ cards.home.addEventListener('animationend', event => {
 
 window.visualViewport?.addEventListener('resize', () => {
   // CSS handles the software keyboard on phones; desktop zoom can change bounds.
-  if (!mobileLayout.matches) constrainAllWindows();
+  if (!mobileLayout.matches) scheduleWorkspaceResize();
 });
 
 function cancelWindowMotion(card) {
@@ -217,13 +214,13 @@ function workspaceBounds() {
   return { rect, left: 20, right: rect.width - 20, top, bottom: rect.height - reserve };
 }
 
-function positionWindow(card, depth = 0) {
+function positionWindow(card, depth = 0, bounds = null) {
   scheduleWindowEffects();
   if (mobileLayout.matches) {
     card.style.left = card.style.top = card.style.transform = '';
     return;
   }
-  const bounds = workspaceBounds();
+  bounds ??= workspaceBounds();
   const center = windowPositions.get(card) || {
     x: bounds.rect.width / 2, y: (bounds.top + bounds.bottom) / 2
   };
@@ -292,10 +289,22 @@ function checkTabsOverflow() {
 if (tabsContainer) {
   tabsContainer.addEventListener('scroll', checkTabsOverflow);
 }
-window.addEventListener('resize', () => {
-  checkTabsOverflow();
-  constrainAllWindows(); // Resizing browser window constraints open windows
-});
+// Window and visualViewport often report the same change before paint.
+let resizeFrame = null;
+let wasMobile = mobileLayout.matches;
+function scheduleWorkspaceResize() {
+  if (resizeFrame !== null) return;
+  resizeFrame = requestAnimationFrame(() => {
+    resizeFrame = null;
+    const mobile = mobileLayout.matches;
+    // Mobile browser chrome and keyboards change height while reading or typing.
+    // CSS already reflows the stack. Reselecting the card would scroll it to zero.
+    if (!mobile || !wasMobile) constrainAllWindows();
+    wasMobile = mobile;
+    checkTabsOverflow();
+  });
+}
+window.addEventListener('resize', scheduleWorkspaceResize);
 
 // Allow clicking the indicators to scroll
 if (overflowIndicatorRight) {
@@ -529,6 +538,12 @@ function showView(viewName) {
     card.style.transition = '';
   }
 
+  // With no opening transition, synchronize overlap state before the next input.
+  if (windowReducedMotion.matches && !mobileLayout.matches) {
+    cancelAnimationFrame(windowEffectsFrame);
+    updateWindowEffects();
+  }
+
   // Touch devices keep control of when the software keyboard opens.
   if (viewName === 'terminal' && !window.matchMedia('(pointer: coarse)').matches) {
     document.getElementById('termInput')?.focus({ preventScroll: true });
@@ -572,10 +587,11 @@ function bringToFront(winEl) {
  */
 function repositionStack() {
   const visible = openWindows.filter(name => !minimizedWindows.has(name) && !closingWindows.has(name));
+  const bounds = visible.length && !mobileLayout.matches ? workspaceBounds() : null;
   visible.forEach((name, index) => {
     const card = cards[name];
     if (!card || card.style.display === 'none' || windowMotion.has(card)) return;
-    positionWindow(card, visible.length - 1 - index);
+    positionWindow(card, visible.length - 1 - index, bounds);
   });
   scheduleWindowEffects();
 }
@@ -969,7 +985,16 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
 // Rotating Gradient Button Hover Tracking
 const hoverBtns = document.querySelectorAll('.hover-btn');
 hoverBtns.forEach(btn => {
-  btn.addEventListener('mousemove', (e) => {
+  let hoverFrame = null;
+  let latest;
+  btn.addEventListener('mousemove', event => {
+    latest = event;
+    if (hoverFrame === null) hoverFrame = requestAnimationFrame(paintHover);
+  });
+  function paintHover() {
+    hoverFrame = null;
+    const e = latest;
+    latest = null;
     if (btn.closest('.background-window')) return;
     const rect = btn.getBoundingClientRect();
     const x = e.clientX - rect.left;
@@ -977,7 +1002,7 @@ hoverBtns.forEach(btn => {
 
     btn.style.setProperty('--mouseX', `${x}px`);
     btn.style.setProperty('--mouseY', `${y}px`);
-  });
+  }
 });
 
 // --- NEWSFEED LOGIC ---
@@ -1852,9 +1877,16 @@ function updateDesktopClock() {
   if (dateEl.textContent !== dateText) dateEl.textContent = dateText;
 }
 
-// Initialize clock
-updateDesktopClock();
-setInterval(updateDesktopClock, 1000);
+// The widget only shows minutes. Resync immediately after a hidden tab resumes.
+let clockTimer;
+function syncClock() {
+  clearTimeout(clockTimer);
+  if (document.hidden) return;
+  updateDesktopClock();
+  clockTimer = setTimeout(syncClock, 60000 - Date.now() % 60000);
+}
+document.addEventListener('visibilitychange', syncClock);
+syncClock();
 
 
 function makeKeyboardButton(element, label) {

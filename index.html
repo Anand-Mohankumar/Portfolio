@@ -12,9 +12,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fira+Code:wght@400&display=swap"
-    rel="stylesheet">
+    rel="stylesheet" media="print" onload="this.media='all'">
 
   <link rel="stylesheet" href="styles.css?v=c9f90b7851b7">
+  <script defer src="career-bg.js"></script>
+  <script defer src="script.js?v=86951136d7c3"></script>
 </head>
 
 <body>
@@ -480,7 +482,7 @@
             </div>
           </div>
           <div class="card-content">
-            <div class="resource-hero-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="resource-hero-grid" style="--resource-grid-columns: repeat(2, 1fr);">
               <div class="resource-hero-card glass-item"
                 onclick="window.open('https://cyberamo.work/labs-research-and-ctf/Labs/n8nZeroclaw/', '_blank')">
                 <div class="res-icon">🤖</div>
@@ -529,7 +531,7 @@
             </div>
           </div>
           <div class="card-content">
-            <div class="resource-hero-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="resource-hero-grid" style="--resource-grid-columns: repeat(2, 1fr);">
               <div class="resource-hero-card glass-item" onclick="glassDialog({ title: 'Coming Soon', message: 'n8n workflows are under construction. Check back soon!' })">
                 <div class="res-icon">🤖</div>
                 <div class="res-title">N8N Workflows</div>
@@ -589,8 +591,8 @@
               ℹ️ Select a category to view the prompts inside.
             </div>
 
-            <div class="resource-hero-grid" style="grid-template-columns: repeat(1, 1fr);">
-              <div class="resource-hero-card glass-item" onclick="showView('aiImageGenPrompts')">
+            <div class="resource-hero-grid" style="--resource-grid-columns: repeat(1, 1fr);">
+              <div class="resource-hero-card glass-item" data-preview-view="aiImageGenPrompts" onclick="showView('aiImageGenPrompts')">
                 <div class="res-icon">🖼️</div>
                 <div class="res-title">Image Generation Prompts</div>
               </div>
@@ -666,7 +668,7 @@
               ℹ️ Select a folder to view the infographics inside.
             </div>
 
-            <div class="resource-hero-grid" style="grid-template-columns: repeat(1, 1fr);">
+            <div class="resource-hero-grid" style="--resource-grid-columns: repeat(1, 1fr);">
               <div class="resource-hero-card glass-item" onclick="showView('aiInfographics')">
                 <div class="res-icon">📂</div>
                 <div class="res-title">AI</div>
@@ -719,8 +721,8 @@
               ℹ️ Select a folder to view the infographics inside.
             </div>
 
-            <div class="resource-hero-grid" style="grid-template-columns: repeat(3, 1fr);">
-              <div class="resource-hero-card glass-item" onclick="showView('aiFundamentals')">
+            <div class="resource-hero-grid" style="--resource-grid-columns: repeat(3, 1fr);">
+              <div class="resource-hero-card glass-item" data-preview-view="aiFundamentals" onclick="showView('aiFundamentals')">
                 <div class="res-icon">📂</div>
                 <div class="res-title">AI Fundamentals</div>
                 <div class="res-desc">
@@ -728,7 +730,7 @@
                 </div>
               </div>
 
-              <div class="resource-hero-card glass-item" onclick="showView('aiAdvanced')">
+              <div class="resource-hero-card glass-item" data-preview-view="aiAdvanced" onclick="showView('aiAdvanced')">
                 <div class="res-icon">📂</div>
                 <div class="res-title">AI Advanced</div>
                 <div class="res-desc">
@@ -736,7 +738,7 @@
                 </div>
               </div>
 
-              <div class="resource-hero-card glass-item" onclick="showView('aiClaude')">
+              <div class="resource-hero-card glass-item" data-preview-view="aiClaude" onclick="showView('aiClaude')">
                 <div class="res-icon">📂</div>
                 <div class="res-title">Claude</div>
                 <div class="res-desc">
@@ -1252,8 +1254,6 @@
     </div>
   </div>
 
-  <script src="career-bg.js"></script>
-  <script src="script.js?v=933fcc281cb6"></script>
 </body>
 
 </html>
