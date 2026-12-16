@@ -1,6 +1,310 @@
 {
-  "updatedAt": "2026-12-16T01:12:55.535640+00:00",
+  "updatedAt": "2026-12-16T12:26:55.909769+00:00",
   "articles": [
+    {
+      "id": "at_51496865847",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we...",
+      "source": "Mia Sato via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/soHSjo-vzqrJyQAdGVIjM7aXyzKs3oNCiafXuZD3pJO0,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMi9BSS1TSE9QUElORy5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
+    },
+    {
+      "id": "at_51493699218",
+      "title": "Compressing the World (17 minute read)",
+      "url": "https://xinmingtu.cn/blog/2026/compressing-the-world/?utm_source=tldrai",
+      "summary": "Models can learn far more than language.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sjnEgiMN5-5EwCcuMHv6JLKnWs9YMKQFSR5VsNHk_NjA,q80,480x400,pf,b64/aHR0cHM6Ly94aW5taW5ndHUuY24vYXNzZXRzL2ltZy9jb21wcmVzc2luZy10aGUtd29ybGQvc29jaWFsX2NhcmQucG5n"
+    },
+    {
+      "id": "at_51493699220",
+      "title": "A Model Router for Claude Enterprise (3 minute read)",
+      "url": "https://claude.com/resources/articles/auto-model-router?utm_source=tldrai",
+      "summary": "Claude Enterprise admins can now turn on Auto, a model router in beta that picks Haiku, Sonnet, or Opus and an effort level from each chat's first message.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sc2hD04Z77GkO731b820NUgKlVAUgBVROFPoI64SVb8o,q80,480x400,pf,b64/aHR0cHM6Ly9jbGF1ZGUuY29tL3Jlc291cmNlcy9hcnRpY2xlcy9hdXRvLW1vZGVsLXJvdXRlci9vcGVuZ3JhcGgtaW1hZ2Uvb2c"
+    },
+    {
+      "id": "at_51493699221",
+      "title": "Enforce your AI policy at runtime, on every agent action (Sponsor)",
+      "url": "https://tldr-tech-git-content-delinea-ai-policy-runtime-tldr.vercel.app/blog/ai-policy-runtime-authorization",
+      "summary": "Nearly every company has an AI data-access policy, yet 87% of IT leaders report an agent overreached. Delinea extends identity security controls from the point of access to the moment of action. Find out how",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s3sqpc6LL4e2jsXul_0kfAHzmbxGQmTjpMzdMSqmE6aQ,q80,480x400,pf,b64/aHR0cHM6Ly90bGRyLXRlY2gtZ2l0LWNvbnRlbnQtZGVsaW5lYS1haS1wb2xpY3ktcnVudGltZS10bGRyLnZlcmNlbC5hcHAvdGxkci1zaGFyZS5qcGc"
+    },
+    {
+      "id": "at_51493699222",
+      "title": "Your agent built the app. Now help it launch. (Sponsor)",
+      "url": "https://developer.godaddy.com/en/docs/api-users?utm_source=tldrai&amp;utm_medium=newsletter&amp;utm_campaign=explore&amp;utm_id=quicklinks",
+      "summary": "Bring hosting, domains, and professional email into your AI agent's workflow with GoDaddy's APIs.→ Explore the developer guides",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s4Mw8Cku4-6SC6GTSpSkFdwNTOgv0PBeVFv6NJdcVyP4,q80,480x400,pf,b64/aHR0cHM6Ly9kZXZlbG9wZXIuZ29kYWRkeS5jb20vb2cvZG9jcy9hcGktdXNlcnMvaW1hZ2UucG5n"
+    },
+    {
+      "id": "at_51493699224",
+      "title": "GPT-6.3 Astra Is a Beast at Video Creation (6 minute read)",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/?utm_source=tldrai",
+      "summary": "GPT-6.3 Astra makes animated videos without a video model by writing code around a few generated images. For one 30-second clip, it wrote a custom animation engine in C++, plus code for narration, music, and captions. In Blender, its 3D parrot looked great but moved awkwardly.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699225",
+      "title": "The Shrinking Half-Life of an Inference Advantage (9 minute read)",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage?utm_source=tldrai",
+      "summary": "AI agents are commoditizing inference performance by making it dramatically cheaper to catch up to a known performance target. The agents that make it cheaper to optimize make it cheaper for everyone else to catch up. The more general an optimization, the faster it gets commoditized. The industry has historically been willing to sacrifice some hardware...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sTGoI1u0ww8VN4Nlc2CgOmKM4xOMqzpo48R25qbzWsCk,q80,480x400,pf,b64/aHR0cHM6Ly9lZHdpbmdhby5jb20vcG9zdHMvc2hyaW5raW5nLWhhbGYtbGlmZS1vZi1hbi1pbmZlcmVuY2UtYWR2YW50YWdlL29wZW5ncmFwaC1pbWFnZT81YzA2YzRiYTg4YjgwMTU2"
+    },
+    {
+      "id": "at_51493699227",
+      "title": "DeepSeek-V4.1-Flash-1214 (Hugging Face Repo)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214?utm_source=tldrai",
+      "summary": "The DeepSeek-V4.1-Flash-1214 update systematically addresses key limitations from earlier versions. The model achieves overall performance on par with open-source models several times its size. It still trails leading proprietary models.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/srB4VlSYYHbwEhEKryEYCOHVS2uQ9SbALR-x1qZxVShQ,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4tdGh1bWJuYWlscy5odWdnaW5nZmFjZS5jby9zb2NpYWwtdGh1bWJuYWlscy9tb2RlbHMvZGVlcHNlZWstYWkvRGVlcFNlZWstVjQuMS1GbGFzaC0xMjE0LnBuZw"
+    },
+    {
+      "id": "at_51493699228",
+      "title": "Code Proof For Everybody (13 minute read)",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody?utm_source=tldrai",
+      "summary": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sh1WzmVcPzlDqOU4fC9ASip5O7rww3na8ixJGvOCjO7k,q80,480x400,pf,b64/aHR0cHM6Ly9yZXNlYXJjaC5tZXRhLmFpL2FydGljbGVzL2NvZGUtcHJvb2YtZm9yLWV2ZXJ5Ym9keS9zb2NpYWwvY29kZS1wcm9vZi1zb2NpYWwtdjEud2VicA"
+    },
+    {
+      "id": "at_51493699229",
+      "title": "Live session today! Build AI access control like OpenAI and Anthropic (Sponsor)",
+      "url": "https://withpersona.com/events/preventing-ai-misuse?utm_source=tldr&amp;utm_medium=ppc&amp;utm_audience=&amp;utm_campaign=acq_ds_ai-misuse-tldr-ai-1215",
+      "summary": "Hear how Persona's identity experts help AI companies implement the same solutions that power trusted access programs for frontier models. See how to screen users and businesses against sanctions and ownership risk without slowing down legitimate applicants, and fight novel threats such as identity mules and fraud rings. Join live or watch on-demand",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sFwGrcGA5IDlVAGKJQJl2_vFOpOnz2uD3EWl2LKk0ajo,q80,480x400,pf,b64/aHR0cHM6Ly93aXRocGVyc29uYS1tYXJrZXRpbmcuY29tL19hc3Ryby9PcGVuR3JhcGhfUGVyc29uYS1kZWZhdWx0LmhWTXJTR1plLnBuZw"
+    },
+    {
+      "id": "at_51493699230",
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents (57 minute read)",
+      "url": "https://sakana.ai/sakana-code-release/?utm_source=tldrai",
+      "summary": "Sakana Code is a high-performance, extensible coding agent built for transparency and deep customization. Fugu Max v2 is an orchestration model. Together, they push the Pareto frontier for cost-efficiency and agentic performance. Sakana Code is now available via a desktop application for macOS or a CLI for macOS and Linux, with Fugu Max v2 configured...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699231",
+      "title": "Collaboration beats routing (23 minute read)",
+      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing?utm_source=tldrai",
+      "summary": "Collaborative multi-agent systems outperform traditional whole-task routing by delegating subtasks to appropriate models, providing a cost-effective solution for complex tasks. Experiments with Gemini 4 Neon and DeepSeek-V4.1-Flash demonstrate a 53.1% success rate at a reduced cost compared to hosted routers. Key factors for successful collaboration...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s1v9oNIrP2KQP3NDmQWGsKI1V_5Ko0ScHPYpEwsj21Vg,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4uc2FuaXR5LmlvL2ltYWdlcy9hcW82NHZmci9wcm9kdWN0aW9uLzZiOTEzMWU0NTljNDA0ODBmYmJhMmJhNTM4ODY1YjRhMDY5MzNjZWMtMzIwMHgxNjAwLnBuZz9yZWN0PTc2LDAsMzA0OCwxNjAwJnc9MTIwMCZoPTYzMCZmbT1qcGcmcT04MCZmaXQ9Y3JvcA"
+    },
+    {
+      "id": "at_51493699232",
+      "title": "GPT-6.3 Astra's System Card (12 minute read)",
+      "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/?utm_source=tldrai",
+      "summary": "GPT-6.3 Astra demonstrates stronger jailbreak resistance and greater persistence when encountering obstacles. This post examines declining chain-of-thought monitorability, increased reasoning controllability on difficult math tasks, and gaps in OpenAI's safety disclosures, including missing external evaluation results and sycophancy measurements.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sWqeHngh4Nz2kVzqo9f42yvDL0FNmS8c7fIo0SCTRLtY,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfIVZsaW4hLHdfMTQ1NixjX2xpbWl0LGZfYXV0byxxX2F1dG86Z29vZCxmbF9wcm9ncmVzc2l2ZTpzdGVlcC9odHRwcyUzQSUyRiUyRnN1YnN0YWNrLXBvc3QtbWVkaWEuczMuYW1hem9uYXdzLmNvbSUyRnB1YmxpYyUyRmltYWdlcyUyRmVkZDQ3NGRhLTIxNTItNDE2ZS1iNmI1LTA4YzViNThlYTAwNF8xNjcyeDk0MS5wbmc"
+    },
+    {
+      "id": "at_51493699233",
+      "title": "OpenAI's Skydive (6 minute read)",
+      "url": "https://openai.com/index/meet-skydive/?utm_source=tldrai",
+      "summary": "OpenAI launched Skydive, a ChatGPT feature that sees a Mac's screen and operates its apps in real time from spoken or typed requests. It works over 10 times faster than ChatGPT's existing computer use feature and is rolling out to Pro and Business Premium users.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699234",
+      "title": "Muse to get Meeting bot, Games, and video editing features (3 minute read)",
+      "url": "https://www.testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features/?utm_source=tldrai",
+      "summary": "Meta plans to update Muse with a meeting bot, multiplayer games, and video editing capabilities.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/skwATFUc4P7ZIesgMGdtxWFqGPrzdXwNlUZ6jujUr4_0,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdob3N0LmlvL2MvMmEvMWIvMmExYjE3ODItODUwNi00ZDdkLWJmNTMtYWQzZmI1MmUyYTBmL2NvbnRlbnQvaW1hZ2VzL3NpemUvdzEyMDAvMjAyNi8xMi9TY3JlZW5zaG90LTIwMjYtMTItMTItYXQtMjIuMzEuMTAtMS5wbmc"
+    },
+    {
+      "id": "at_51493699235",
+      "title": "Claude Can Now Make Phone Widgets (2 minute read)",
+      "url": "https://claude.com/resources/articles/make-widgets?utm_source=tldrai",
+      "summary": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android from a plain description, pulling in data from a connected app.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699236",
+      "title": "Multitasking making your head spin? (Sponsor)",
+      "url": "https://ad.doubleclick.net/ddm/trackclk/N572608.5847589TLDRMEDIALLC/B37008924.457979384;dc_trk_aid=652216013;dc_trk_cid=266015082;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+      "summary": "It's never been harder to focus on one thing. You've got one tab open for logs, another for metrics. Half a dozen cloud services to monitor. Eight terminal windows open for your AI agents. And somewhere in there is the code you're actually trying to ship...Burnout is real. Distraction kills job satisfaction. Simplify your stack. Microsoft Azure brings...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699237",
+      "title": "The New Gemini Agent (6 minute read)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/?utm_source=tldrai",
+      "summary": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia, and South Korea.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sShKlcFDE76khzJpGkpcAIheYvXU0RJ4kaOo6ALIgD60,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL3RodW1ibmFpbF8yNzg0eDE1NjZfZ2VtaW5pLTQtYWNjZWxlcmF0aW5nLXNjaS53aWR0aC0xMzAwLnBuZw"
+    },
+    {
+      "id": "at_51493699241",
+      "title": "A Statement from Cryptography Researchers (10 minute read)",
+      "url": "https://cryptography-letter.ai/?utm_source=tldrai",
+      "summary": "After Anthropic and OpenAI restricted their models' use in cryptography research, a group of cryptography researchers published a statement asking both companies to reverse course and give the field access under narrow safeguards.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699245",
+      "title": "Get AWS & Atlassian's 90-day AI expansion playbook (Sponsor)",
+      "url": "https://www.atlassian.com/whitepapers/90-day-ai-expansion-playbook?utm_source=tldr&amp;utm_medium=email&amp;utm_campaign=P:twc*O:gdc*C:gated-pdf*H:fy27q2*I:tldr-aws-ai-ql-dec14*&amp;utm_sfdc-campaign_id=701QB00001FW2gSYAT",
+      "summary": "AI adoption is a done deal... in technical teams. But how do you get HR, Marketing, and everyone else to catch up? Start with this blueprint.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699248",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act (7 minute read)",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants?utm_source=tldrai",
+      "summary": "The TRACE Act will require platforms to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries. Currently, anyone can download advanced cyber tools anonymously. Chinese state-backed hackers are already using free, open-source AI tools to automate attacks on American targets. Knowing...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699252",
+      "title": "OpenAI Presents a Proposed Proof of the ABC Conjecture (120 minute read)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf?utm_source=tldrai",
+      "summary": "OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, with an explicit bound where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+ε), and for rational ε the least such multiple can be computed. The paper gives a second, independent proof and extends the result to every...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699255",
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI (6 minute read)",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/?utm_source=tldrai",
+      "summary": "The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than Clef at the same price. The model can take up to 32 images per request, up from 4 for Clef. It doesn't accept audio or video.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sm5W4YkTZ97LgPgky4HWFlwkyMs1tXBwwk17phA9Apb0,q80,480x400,pf,b64/aHR0cHM6Ly9kZXZlbG9wZXJzLmNsb3VkZmxhcmUuY29tL2NoYW5nZWxvZy9wb3N0LzIwMjYtMTItMTEtY2xlZi0yLXdvcmtlcnMtYWkvb2cucG5nP3Y9ZjJhOTgzMTA3YmQ2YTU4Mg"
+    },
+    {
+      "id": "at_51493699258",
+      "title": "RetoolOS, the operating system for enterprise AI, launches soon (Sponsor)",
+      "url": "https://fandf.co/3Vo60Zb",
+      "summary": "Every employee gets a personal agent that works in your business systems with their own permissions. IT manages rules and spend centrally. Rules are enforced outside the model, so no prompt can get around them. Get RetoolOS first →",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s6Sm-9irgf7pDufjgLYYZexzyZeFZ1IMZl2jtqqBlBFU,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4uc2FuaXR5LmlvL2ltYWdlcy9iY2xmNTJzdy9wcm9kdWN0aW9uL2IwYmRlMGM3ZDIxOGMyZmExYmVmOWJkMDc0NGY5YThkYjNlMDcyNTAtMTgwMHg5NDUuanBn"
+    },
+    {
+      "id": "at_51493699260",
+      "title": "Introducing Phonon Nano (11 minute read)",
+      "url": "https://www.fermionresearch.com/research/phonon-nano/?utm_source=tldrai",
+      "summary": "Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. It beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. The model emits nothing on digital silence. It can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/srWeh_BywupVY8M0EPgx-blxAKrWjsZF1PJo6fZzsuNg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuZmVybWlvbnJlc2VhcmNoLmNvbS9pbWFnZXMvb2cvcGhvbm9uLW5hbm8tMTIwMHg2MzAuanBn"
+    },
+    {
+      "id": "at_51493699261",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse (4 minute read)",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai",
+      "summary": "Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes the agent write a spec, a plan and tests before it codes. Solve rates fell on the strong models, Sol from 65.5% to 54.8% and Terra from 56.0% to 53.6%, and rose only on the weakest, Luna from 27.4% to 34.5%, while Sol's median cost per issue went...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699264",
+      "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons (36 minute read)",
+      "url": "https://research.meta.ai/blog/psival?utm_source=tldrai",
+      "summary": "Meta Superintelligence Labs built PSIVal, a benchmark that scores personal agents on multi-week goals like buying a home, caring for a parent or changing careers, with simulated relatives, doctors' offices, and insurers that only know what they can see. On its 37 scenarios, the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout,...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s-zW4aaOEQ7zUqi2LF6ViBXwoaY74s8mjkFCwwlvNj4g,q80,480x400,pf,b64/aHR0cHM6Ly9yZXNlYXJjaC5tZXRhLmFpL2FydGljbGVzL3BzaXZhbC9oZXJvL2Jsb2ctaGVhZGVyLWxpZ2h0LXYyLndlYnA"
+    },
+    {
+      "id": "at_51493699267",
+      "title": "Can You Recover a Base Model From Its Chat Model? (15 minute read)",
+      "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model?utm_source=tldrai",
+      "summary": "Sid Black fine-tuned OLMo 3 7B Instruct on plain text to see whether the base model comes back, and found it mostly does not: the run closed only 60-70% of the loss gap and reversed less than 0.1% of the post-training weight changes after 20 million tokens. Even an oracle trained against the base model's own predictions recovered 83% after 250 million...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699269",
+      "title": "Inkling 2 Mini Base (7 minute read)",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/?utm_source=tldrai",
+      "summary": "Inkling 2 Mini Base is the base checkpoint from which Inkling 2 Mini was post-trained. It has now been released to facilitate open research into model character and alignment. The model provides a small but capable base that allows for cost-effective experimentation and post-training. It has been released with open weights and is available on Hugging...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/stTXiVWppy07D3vgRU9vsmoWbnlGUvYqMqCoHYU5XVy4,q80,480x400,pf,b64/aHR0cHM6Ly90aGlua2luZ21hY2hpbmVzLmFpL25ld3MvaW5rbGluZy0yLW1pbmktYmFzZS9pbWFnZXMvY292ZXItc29jaWFsLnBuZw"
+    },
+    {
+      "id": "at_51493699270",
+      "title": "LLM Citations: The API Guarantees the Pointer, Not the Claim (5 minute read)",
+      "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim?utm_source=tldrai",
+      "summary": "Native citation APIs guarantee that a quoted passage exists, not that it supports the sentence next to it, and uncited prose can still carry unsupported claims.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sQ4MWcW7E9UkGZYONhGqnSkrCYYkFeCvjV0PW6WKd2W4,q80,480x400,pf,b64/aHR0cHM6Ly9kYW5ob2xsb3Jhbi5tZS9pbWFnZXMvcG9zdHMvbGxtLWNpdGF0aW9ucy10aGUtYXBpLWd1YXJhbnRlZXMtdGhlLXBvaW50ZXItbm90LXRoZS1jbGFpbS5qcGc"
+    },
+    {
+      "id": "at_51493699272",
+      "title": "Beyond tokens per second: Qwen4-35B-A3B on a GB10 (13 minute read)",
+      "url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/?utm_source=tldrai",
+      "summary": "A GB10 owner put Qwen4-35B-A3B, a 35B MoE with about 3B active parameters, to work next to Qwen3.8-27B on long coding jobs buried in a 128K-token prompt and on everyday agent tasks.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s80s2ZuTTwmC2Du8JBr57WjWqKXst6P9nd7Jfh6sIsuA,q80,480x400,pf,b64/aHR0cHM6Ly9ydW50aW1lbm90ZXMuY29tL29nL2JleW9uZC10b2tlbnMtcGVyLXNlY29uZC1xd2VuNC0zNWItYTNiLW9uLWEtZ2IxMC5qcGc_dj0xNA"
+    },
+    {
+      "id": "at_51493699274",
+      "title": "OpenFace (Website)",
+      "url": "https://openface.co/?utm_source=tldrai",
+      "summary": "OpenFace preserves open models and data sets across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sbVU5sm3HEy3540JHv7HjWkVZPqCGgM6cflydOV_zH00,q80,480x400,pf,b64/aHR0cHM6Ly9vcGVuZmFjZS5jby9vZy1jYXJkLnBuZz92PTM"
+    },
+    {
+      "id": "at_51493699276",
+      "title": "Big Dumb Networks (23 minute read)",
+      "url": "https://ispcol.potaroo.net/2026-12/bdn.html?utm_source=tldrai",
+      "summary": "Building on top of the internet, an incredibly complex big dumb network, may require rethinking the basic networking model.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s7DZ_3evz-Z4nzhGT24jeCjEUPzjdYsPDGWqZRAy6e7o,q80,480x400,pf,b64/aHR0cHM6Ly9pc3Bjb2wucG90YXJvby5uZXQvMjAyNi0xMi9iZG4tZmlnMS5wbmc"
+    },
+    {
+      "id": "at_51493699277",
+      "title": "The AI Security Start Pack (Sponsor)",
+      "url": "https://www.wiz.io/lp/ai-security-starter-pack?utm_source=tldr-ai&amp;utm_medium=paid-email&amp;utm_campaign=FY27Q2_INB_FORM_AI-Security-Starter-Kit&amp;sfcid=701Vh00000cn7aRIAQ&amp;utm_term=FY27Q4-tldr-ai-primary-december&amp;utm_content=AI-Security-Bundle",
+      "summary": "Unlock 7 of the most widely used AI security resources - bundled into one kit. This bundle is designed for both security leaders and practitioners - anyone who needs practical, implementation-ready resources to secure AI adoption, models, and agents across their environments. Apply real-world checklists, templates, and best...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s_Jru5DrXZfmfyVXijZ_YYaPU4qnOZLue1aqF8FwR8QA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cud2l6LmlvL3ZjLWFwLTZjNWNlMC9fbmV4dC9zdGF0aWMvaW1tdXRhYmxlL21lZGlhL3NvY2lhbF9zaGFyZV9pbWFnZS4wbGFha3B4Y3Y3a3l1LmpwZw"
+    },
+    {
+      "id": "at_51493699278",
+      "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs (37 minute read)",
+      "url": "https://unemploymentlabs.com/checkpoint-forensics-2?utm_source=tldrai",
+      "summary": "A forensic analysis found the fingerprint of Nvidia's export-controlled Blackwell GPUs in new models from Tencent and Alibaba.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s7ZSjMbraBYj0OiXqLmQ1l9gvTej3QK3RJ2dVhMDsmaY,q80,480x400,pf,b64/aHR0cHM6Ly91bmVtcGxveW1lbnRsYWJzLmNvbS9jaGVja3BvaW50LWZvcmVuc2ljcy0yL2ltZy9wb3N0MV9tYXBfdjMucG5nP3Y9Mg"
+    },
+    {
+      "id": "at_51493699279",
+      "title": "Introducing GPT-6.3 Astra (10 minute read)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrai",
+      "summary": "GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon at $4.40 per task versus $49.98 for Fable. It is the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51493699280",
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point (11 minute read)",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrai",
+      "summary": "Search smuggling is when an AI guesses an answer, then searches for websites that support that guess. It shows up when you ask LLMs to gather data to form a conclusion. It gathers the data, but searches harder for data that matches its guess. Even if the citations check out, the search was rigged.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51492965625",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "source": "Jagmeet Singh via AI | TechCrunch",
+      "image": ""
+    },
     {
       "id": "at_51491608818",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -53,7 +357,7 @@
       "id": "at_51490366458",
       "title": "A new kind of cyberattack is targeting coding agents",
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "source": "Russell Brandom via AI | TechCrunch",
       "image": "https://www.inoreader.com/camo/sQ7HcC_YiNa1VJ0yXDECqyQTwL4nzV_7bkNiWuy8_STE,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMC8wMi92aXJ1cy1zaWduLmpwZz9yZXNpemU9MTYwMCwxMTg1"
     },
@@ -1296,310 +1600,6 @@
       "summary": "Anthropic is also releasing a curated page of public artifacts.",
       "source": "Ivan Mehta via AI | TechCrunch",
       "image": "https://www.inoreader.com/camo/s-aVD4SpfoM4Na5BSaHiswq0hhTHljlK_Wilsl_z2O4M,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9DbGF1ZGUtRXhwbG9yZS1mbG9hdGluZy5qcGVnP3Jlc2l6ZT0xNjAwLDkwMA"
-    },
-    {
-      "id": "at_51430135755",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously....",
-      "source": "Terrence O’Brien via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sS9dLmy30c1BXdmx8ulzT_6ATKo6NSukuPE2Ecc4Q2sw,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8wNS9TVEs0MjhfQ1JZUFRPX0QuanBnP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51429883662",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sr3Z44_Wkpr6gR5m9CkAPYv27VUYRjA7baW5zgbmnALU,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wMi9HZXR0eUltYWdlcy0yMjMzMDA3MDI0LmpwZz9yZXNpemU9MTYwMCwxMDY3"
-    },
-    {
-      "id": "at_51429883669",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "source": "Aisha Malik via AI | TechCrunch",
-      "image": ""
-    },
-    {
-      "id": "at_51429753119",
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore...",
-      "source": "Robert Hart via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sJe-0_t4Z12-_8NtoPx3QMIg3GQNHZnbLlwh4KCEbPj4,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvY2hvcnVzL3VwbG9hZHMvY2hvcnVzX2Fzc2V0L2ZpbGUvMjUyOTkxOTgvU1RLNDUzX1ByaXZhY3lfQV9DVmlyZ2luaWEuanBnP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51429514877",
-      "title": "Epic Games CEO Tim Sweeney with a strong response to Anthropic cutting Claude off from code-breaking...",
-      "url": "https://x.com/TheRundownAI/status/2130691360202039340",
-      "summary": "Epic Games CEO Tim Sweeney with a strong response to Anthropic cutting Claude off from code-breaking research:In a reply to Anthropic co-founder Sam McCandlish: “Thank you for protecting composite numbers from being inappropriately factored by mathematicians.”And in a separate post: “No field of mathematics should be blocked or stymied by AI tools serving...",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": "https://www.inoreader.com/camo/s69pDeiQQqp_9gmJ-FBpK9rGTzr1o6KLHmXO-JWfV4Sg,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0haRzhmXzRXQUFBWlI5dS5qcGc"
-    },
-    {
-      "id": "at_51429489096",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "source": "Jagmeet Singh via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sKIw3iRmJJWKP9lN2YxPukW0LkW_1z-pSZNINV4JtlZE,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9oZXJjdWxlcy1mb3VuZGVycy5qcGc_cmVzaXplPTE2MDAsMTA2Nw"
-    },
-    {
-      "id": "at_51429157647",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-      "source": "Rebecca Bellan via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/ssutkjSCtits3SR0UXpq5_RWT2MZU4jihfxskfUXp1DM,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9HZXR0eUltYWdlcy0xMDIyMzE2OTAyLmpwZz9yZXNpemU9MTYwMCw5MDA"
-    },
-    {
-      "id": "at_51428361937",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": ""
-    },
-    {
-      "id": "at_51428168440",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
-      "source": "Lucas Ropek via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sFgxiIMsGxMfCcFxlDgMVz-J2WzdzJ6FiCf1tTHG_-r0,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9TY3JlZW5zaG90LTIwMjYtMTItMDgtYXQtNC4wOS4yNi1QTS5wbmc_cmVzaXplPTE2MDAsMTAwMw"
-    },
-    {
-      "id": "at_51427920427",
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning...",
-      "source": "Jay Peters via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sBhb3wgPqdtWx3BUAyKdNz5ViJwNtrD1rhs4WxTEc-5c,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wNC9TVEsyNTVfR29vZ2xlX0dlbWluaV9CXzQ3NDE5OC5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
-    },
-    {
-      "id": "at_51427709460",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "source": "Amanda Silberling via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/swMew5kxore3XmnlVcs7i2OceCSd1atNcN5bBsES-tdc,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9hbWF6b24tYmVlLmpwZWc_cmVzaXplPTE2MDAsOTAw"
-    },
-    {
-      "id": "at_51426800085",
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-      "source": "Tim Fernholz via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sc2wC9fihJe3OXRN5YYsIwvqZU41sw-B7LX_LT0HJHhY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9SZWZsZWN0aW9uLVJvYm90aWNzLUZvdW5kZXJzLTEuanBnP3Jlc2l6ZT0xNjAwLDExNjU"
-    },
-    {
-      "id": "at_51426731860",
-      "title": "Read more: https://t.co/fzsqlPopt7",
-      "url": "https://x.com/TheRundownAI/status/2130626085037502608",
-      "summary": "Read more: therundownai.beehiiv.com/p/google-new-b…💬0🔄0❤️0👀1038⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": ""
-    },
-    {
-      "id": "at_51426731862",
-      "title": "Top stories in AI today: - Google’s next Banana brings editing to the forefront - Math’s ‘most sig...",
-      "url": "https://x.com/TheRundownAI/status/2130626080272761023",
-      "summary": "Top stories in AI today: - Google’s next Banana brings editing to the forefront- Math’s ‘most significant day’ arrives again with Claude- Get organized for tax time with AI- Microsoft lobbies Washington for a stop button on AI💬14🔄0❤️12👀3042📊13⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": "https://www.inoreader.com/camo/swXuC7te_Y_Glof5Dq_hurd0RVpeDw7QQtSrnJY3Xw-U,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0haR0JJRnFXa0FFUXFwcS5qcGc"
-    },
-    {
-      "id": "at_51426537829",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "summary": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge,...",
-      "source": "Robert Hart via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sZJBHOkFYkN3zZY4yhfyEvZFWCG_PvZGQvHilcL2VxUs,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMi9nZXR0eWltYWdlcy0yMzA1MDcxNzQ3LmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51421447420",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-      "source": "Tim Fernholz, Kirsten Korosec via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/swTcAAQCvUyfb9YZFx3EAS2GQjCrunBNz9Xj336VbBpo,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMC9zcGFjZXgtc3Rhcm1hbi10ZXNsYS5qcGc_cmVzaXplPTE2MDAsOTAw"
-    },
-    {
-      "id": "at_51421203155",
-      "title": "Live Imitation: Robot Learning in Minutes (12 minute read)",
-      "url": "https://aneeshers.github.io/live-imitation/?utm_source=tldrai",
-      "summary": "Live imitation learns from scratch, with no offline stages, and can quickly learn from interventions.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sQT220l_j7GlXbFUSbJ9bg6WCkkv_8Vi2Ep5tdgAxqEg,q80,480x400,pf,b64/aHR0cHM6Ly9hbmVlc2hlcnMuZ2l0aHViLmlvL2xpdmUtaW1pdGF0aW9uL2Fzc2V0cy9vZ19pbWFnZS5qcGc"
-    },
-    {
-      "id": "at_51421203156",
-      "title": "You moved to AWS. Your scheduler didn't. (Sponsor)",
-      "url": "https://runmyjobs.redwood.com/lp/aws-orchestration?utm_source=tldr&amp;utm_medium=listing&amp;utm_campaign=ai_quicklink&amp;sp=CbDxG1chorySaAzZMkvWwTRY",
-      "summary": "Legacy schedulers keep polling on an always-on clock, and your AWS bill shows it. RunMyJobs by Redwood replaces them with event-driven triggers via EventBridge, SQS, Lambda and more. Get a demo",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/s_vusFRmJo14GPwnmWPcIrDOrgsARlxTdF9QiYwBKxGE,q80,480x400,pf,b64/aHR0cHM6Ly92LmZhc3RjZG4uY28vY2RuLWNnaS9pbWFnZS9mPWF1dG8scT1oaWdoLGZpdD1zY2FsZS1kb3duLGhlaWdodD0zNjAvdS9hOGM1M2U0OC82NjA0NzYwNi0wLUZpZ3VyZS0xLU1hZ2ljLVF1YWRyLnBuZw"
-    },
-    {
-      "id": "at_51421203157",
-      "title": "Grok 4.8 teaser hints at December 9 release date (4 minute read)",
-      "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/?utm_source=tldrai",
-      "summary": "Elon Musk described Grok 4.8 as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sRLL-G8DeiLXKS9Fto990rQyTsBBzFsT3Ca4ogSO_87A,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdob3N0LmlvL2MvMmEvMWIvMmExYjE3ODItODUwNi00ZDdkLWJmNTMtYWQzZmI1MmUyYTBmL2NvbnRlbnQvaW1hZ2VzL3NpemUvdzEyMDAvMjAyNi8xMi9iYW5uZXItMTUud2VicA"
-    },
-    {
-      "id": "at_51421203158",
-      "title": "Why I worry about superhuman AI persuasion (28 minute read)",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion?utm_source=tldrai",
-      "summary": "AI manipulation and social influence are reasonably likely to significantly exceed peak human levels in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to an AI takeover. It could also be bad for many other reasons. For example, it could lead people to believe false things. We should take...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sb8tsCBoQUa5F049puXalLLaIw_LERto2zTkjGGJpXwc,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfIVdNclchLHdfMTIwMCxoXzY3NSxjX2ZpbGwsZl9qcGcscV9hdXRvOmdvb2QsZmxfcHJvZ3Jlc3NpdmU6c3RlZXAsZ19hdXRvL2h0dHBzJTNBJTJGJTJGc3Vic3RhY2stcG9zdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tJTJGcHVibGljJTJGaW1hZ2VzJTJGODI1Y2M4ZDItYjA4YS00OTQxLTlhOGQtNDhjNzNkNTZkNWJkXzEyMDB4NjMwLnBuZw"
-    },
-    {
-      "id": "at_51421203159",
-      "title": "AI Security RFP Template: Align Stakeholders and Build a Business Case (Sponsor)",
-      "url": "https://www.wiz.io/lp/ai-security-rfp-template?utm_source=tldr-ai&amp;utm_medium=paid-email&amp;utm_campaign=FY27Q3_INB_FORM_AI-Security-RFP-Template&amp;sfcid=701Vh00000l6WyIIAU&amp;utm_term=FY27Q4-tldr-ai-quicklinks-december&amp;utm_content=AI-Security-RFP-Template",
-      "summary": "Rate vendors across 33 criteria, compare against benchmark answers, align cross-functional teams with pre-RFP readiness checklists, and apply six YES AND principles for engineering buy-in. Get the template",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sfIvaXjt0CY4DLhPSmELzQfROaOeL1fUXFRCjGjKxZRs,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuZGF0b2Ntcy1hc3NldHMuY29tLzc1MjMxLzE3OTUyMTA1NjktYWktcmZwLXNlY3VyaXR5LXRlbXBsYXRlLnBuZw"
-    },
-    {
-      "id": "at_51421203161",
-      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB (19 minute read)",
-      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu?utm_source=tldrai",
-      "summary": "vLLM, in partnership with NVIDIA and Alibaba Cloud, optimizes GPU memory usage by reducing the retained memory during sleep from 16,730 MiB to 3 MiB. This improvement allows trainers to fully utilize GPU resources for training, significantly speeding up wake times compared to restarts.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sUpA3zlNbFMP6qu-VTZJePCmPATF_7OuY-xIuXyi3NdA,q80,480x400,pf,b64/aHR0cHM6Ly92bGxtLmFpL2Jsb2ctYXNzZXRzL2ZpZ3VyZXMvMjAyNi0xMi0wNy1zbGVlcC13aG9sZS1ncHUvaGVyby5wbmc"
-    },
-    {
-      "id": "at_51421203162",
-      "title": "Interoperable Context (4 minute read)",
-      "url": "https://interoperable-context.org/letter?utm_source=tldrai",
-      "summary": "Interoperable context gives customers the freedom to share their information across the AI tools they choose. It benefits everyone and promotes greater choice across the AI ecosystem. Interoperable context can be made available to different agents through common formats and protocols. The growing adoption of standards such as MCP, AGENTS.md, Agent Skills,...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/s-ku-bLLTYTi0D3lRKz72xWLzrKI-Rw5ZHCaFyR7JFDQ,q80,480x400,pf,b64/aHR0cHM6Ly9pbnRlcm9wZXJhYmxlLWNvbnRleHQub3JnL29wZW5ncmFwaC1pbWFnZS5wbmc"
-    },
-    {
-      "id": "at_51421203163",
-      "title": "Copilot Fusion: #1 Among Coding Agents (9 minute read)",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=tldrai",
-      "summary": "GitHub's Copilot Fusion picks the models, workflow, and reasoning effort for every turn of a coding task. Its Max setting ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Opus 5.5.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sx5Xsyid23YHVTNBPR2GCpb0rzysJglIAUmAfv0dV_Js,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nLmdpdGh1Yi5jb20vbWVkaWEvYmxvZy9jb3BpbG90LWZ1c2lvbi0xLWFtb25nLWNvZGluZy1hZ2VudHMtYXQtb25lLXRoaXJkLXRoZS1jb3N0L2hlYWRlci5wbmc"
-    },
-    {
-      "id": "at_51421203164",
-      "title": "Meta's Mini-Frontier-Lab (GitHub Repo)",
-      "url": "https://github.com/facebookresearch/Mini-Frontier-Lab?utm_source=tldrai",
-      "summary": "Mini-Frontier-Lab is a Meta benchmark that tests whether AI agents can do the work of training language models. It has 29 tasks that cover building a model, from training to serving.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51421203165",
-      "title": "Nine strange things Qwen4 did on one rented GPU (14 minute read)",
-      "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did?utm_source=tldrai",
-      "summary": "Qwen4 demonstrates inconsistency and counting issues in LLM runs despite using the same input at temperature 0, notably failing to provide consistent summaries or accurate article counts. Sparse attention and block order changes starting from token 2,052 lead to different model responses due to floating-point addition errors affecting expert paths....",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sdcy4sGjASvXZ0qCFaL_9Qw7GZImaS__ph4W1qarVHN4,q80,480x400,pf,b64/aHR0cHM6Ly9zaWRkaGFudGtoYXJlLmNvbS9hcGkvb2c_dGl0bGU9TmluZStzdHJhbmdlK3RoaW5ncytRd2VuNCtkaWQrb24rb25lK3JlbnRlZCtHUFUmZGVzY3JpcHRpb249T25lK3JlbnRlZCtSVFgrUFJPKzYwMDArYW5kKyUyNDIyLitBdCt0ZW1wZXJhdHVyZSswJTJDK1F3ZW40K2dhdmUrZml2ZStkaWZmZXJlbnQrYW5zd2Vycyt0byt0aGUrc2FtZStwcm9tcHQuK0l0K2Fsc28rY291bGQrbm90K2NvdW50K3doYXQraXQrcmVhZCUyQythbmQrdG9sZCtpdHNlbGYrdG8rd2FpdCsyODErdGltZXMlMkMrdGhlbitjaGVja2VkK2FueXdheS4mdGFncz1haSUyQ2xsbSUyQ2luZmVyZW5jZSUyQ2FnZW50cyUyQ21peHR1cmUtb2YtZXhwZXJ0cyUyQ3ZsbG0mZGF0ZT0yMDI2LTEyLTA3VDIyJTNBMDAlM0EwMCUyQjA1JTNBMzAmcmVhZGluZ1RpbWU9MTA"
-    },
-    {
-      "id": "at_51421203166",
-      "title": "Your team built the app. Who gets the API key? (Sponsor)",
-      "url": "https://workos.com/atlas?utm_source=tldrai&amp;utm_medium=newsletter&amp;utm_campaign=q42026",
-      "summary": "Ops built a renewals tracker in Cursor. Now it needs real company data for Monday's review. With WorkOS Atlas, an admin can approve the connection without handing the builder an API key. The tracker is private by default. Admins choose who can open it, and coworkers sign in with company SSO. Request early access to WorkOS Atlas.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sac5o74YuqMgsESgxUGoRmOe1TM6w8leFYL0CYcawWig,q80,480x400,pf,b64/aHR0cHM6Ly9kb3Rjb20ud29ya29zLmNvbS9hdGxhcy9vcGVuZ3JhcGgtaW1hZ2UtMXlkYzh0LmpwZz9vcGVuZ3JhcGgtaW1hZ2UuMWZid3hoM2steHV5Ny5qcGc_ZHBsPWU0N2JkYzNkZTU1MTE3M2NhNzAzZTE5YzMzODRmNGIxMjE1ZjVkMGQ"
-    },
-    {
-      "id": "at_51421203167",
-      "title": "“Unverifiable” tasks won't stop AI progress (26 minute read)",
-      "url": "https://benjamintodd.org/p/verifiable-tasks?utm_source=tldrai",
-      "summary": "There is rapid progress across the board in many tasks people think of as unverifiable. A few kinds of tasks may be improving more slowly than others, but probably still fast. Verifiability is just a matter of degree - the standard techniques still work, they just take longer. Four more years of existing trends would likely create superhuman AI at many...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/seUHftevJRxx-2IH60iKaffn83ZD0y5W_PjNRdBsY5nI,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfIWRkdHEhLHdfMTIwMCxoXzY3NSxjX2ZpbGwsZl9qcGcscV9hdXRvOmdvb2QsZmxfcHJvZ3Jlc3NpdmU6c3RlZXAsZ19hdXRvL2h0dHBzJTNBJTJGJTJGc3Vic3RhY2stcG9zdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tJTJGcHVibGljJTJGaW1hZ2VzJTJGNmZmYmEwYzUtM2M1MC00YWM4LTg5Y2YtNzUwYzdmMTVjY2VmXzE4Nzh4OTYyLnBuZw"
-    },
-    {
-      "id": "at_51421203169",
-      "title": "Grok Build Launches Multiplayer Agents (2 minute read)",
-      "url": "https://cursor.com/changelog/multiplayer-slack?utm_source=tldrai",
-      "summary": "Grok Build, formerly Cursor, made its Cloud Agents multiplayer by default. Anyone can mention @Build in tools such as Slack, GitHub, and Jira, and teammates can add context or steer the agent while it works.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51421203170",
-      "title": "Cohere Transcribe 2 (6 minute read)",
-      "url": "https://cohere.com/blog/transcribe-2?utm_source=tldrai",
-      "summary": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under Apache 2.0. Transcribe 2 has the lowest English word error rate of any open-weight model as of December, according to Cohere.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sbyS_Yfpi6CSfIMVM7UT4AkeCqen75M107V-RGW3fwKM,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4uc2FuaXR5LmlvL2ltYWdlcy9yanRxbXdmdS93ZWIzLXByb2QvMzdiMzliNGRiYzYwMmE3Y2Y0ZGIyZDUwMzQ0MzlmZWM2MzYyOTc4Ny0zODQweDIxNjAucG5nP3JlY3Q9MCw3MiwzODQwLDIwMTYmdz0xMjAwJmg9NjMwJnE9ODAmZml0PWNyb3AmYXV0bz1mb3JtYXQ"
-    },
-    {
-      "id": "at_51421203171",
-      "title": "Formally Verified ZDR AI Inference (18 minute read)",
-      "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference?utm_source=tldrai",
-      "summary": "Providers such as OpenAI, Anthropic, Fireworks AI, and MiniMax offer 'zero data retention', but users still have no evidence that the software handling their requests enforces the policy.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/spuljedWXfXF7rTcr9r_TRvjL2_ftc54uqxjPRcXyiMo,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfIWdGNkQhLHdfMTIwMCxoXzY3NSxjX2ZpbGwsZl9qcGcscV9hdXRvOmdvb2QsZmxfcHJvZ3Jlc3NpdmU6c3RlZXAsZ19hdXRvL2h0dHBzJTNBJTJGJTJGc3Vic3RhY2stcG9zdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tJTJGcHVibGljJTJGaW1hZ2VzJTJGOTk3YTI0OTEtZmQ0Ni00YTU2LWJjOTctYmNhMDgwMGI3MzYwXzE4OTB4NTc2LnBuZw"
-    },
-    {
-      "id": "at_51421203172",
-      "title": "HappyWan (Website)",
-      "url": "https://www.happywan.com/?utm_source=tldrai",
-      "summary": "HappyWan is a video generator that creates 45-second, 1080p videos in 21:9.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51421203173",
-      "title": "OpenAI routes some Codex users to GPT 6.3 Astra (3 minute read)",
-      "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/?utm_source=tldrai",
-      "summary": "OpenAI is routing some Codex users to an unannounced model, referred to as \"Astra Next,\" which is faster and more token-efficient than GPT-6.2 Astra. Testing shows Astra Next completes tasks 30-50% faster, attributed mainly to token efficiency.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sDIsyTmjHSkpJ9J4sJs8T7kO5zF-2Jxatkk9MpfwPLjI,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdob3N0LmlvL2MvMmEvMWIvMmExYjE3ODItODUwNi00ZDdkLWJmNTMtYWQzZmI1MmUyYTBmL2NvbnRlbnQvaW1hZ2VzL3NpemUvdzEyMDAvMjAyNi8xMi9vcGVuYWlfY2hhdGdwdF82X2FzdHJhXzE5MjBweC5wbmc"
-    },
-    {
-      "id": "at_51421203175",
-      "title": "Close your AI governance gap with this field guide from SANS's Chris Cochran (Sponsor)",
-      "url": "https://www.sans.org/go/2026-ai-govern-field-guide?utm_medium=Sponsored_Content&amp;utm_source=TLDR&amp;utm_content=AIGovernFieldGuide_12.8.26&amp;utm_campaign=AI_Security_Maturity_Model_eBook_2026&amp;utm_rdetail=Global&amp;utm_goal=Leads&amp;utm_type=Global_Campaign",
-      "summary": "Governance sets the ceiling on your entire AI security program. In the SANS AI Security Maturity Model, overall maturity can't rise more than one stage above your Govern score.The Govern Field Guide, by Chris Cochran, SANS Field CISO and VP of AI Security, breaks Govern into five scored capabilities, each with one specific move you can act on this week.Download...",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51421175842",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "source": "Julie Bort via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sx6adOqN5Ctrz3l5XpIQfj7qbUQtSSM3cfNtJvHpngFY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8wNy9nZXR0eWltYWdlcy02NDQwMTc0NjIuanBnP3Jlc2l6ZT0xNjAwLDEyMDk"
-    },
-    {
-      "id": "at_51420594722",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude...",
-      "source": "Emma Roth via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sSJ1orKm28EA_NsRgQFoaDp6XUEHR_tf5nwq0d_FS2CE,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wMS9TVEsyNjlfQU5USFJPUElDXzJfRC5qcGc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
-    },
-    {
-      "id": "at_51420110842",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "source": "Russell Brandom via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sgL0jX75ZL_o_Wt_UzALmUftGxKwbe1qFzQ3CQ8th1Aw,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9jb25jZXB0LXRlYW0uanBnP3Jlc2l6ZT0xNjAwLDEwNjc"
-    },
-    {
-      "id": "at_51419968778",
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "source": "Julie Bort via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sZliUTtlav8zHWoTEwz71jsJOSvJcOvx9J45TqlSzUcA,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9KZW5zZW5fSHVhbmdfU3RhbmZvcmRfMjAyNi0wNC0zMF8wMTBfY3JvcHBlZC5qcGc_cmVzaXplPTE2MDAsMjEzMQ"
     }
   ]
 }
