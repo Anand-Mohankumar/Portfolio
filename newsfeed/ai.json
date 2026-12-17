@@ -1,11 +1,43 @@
 {
-  "updatedAt": "2026-12-16T21:45:21.489721+00:00",
+  "updatedAt": "2026-12-17T02:26:41.251138+00:00",
   "articles": [
+    {
+      "id": "at_51503724076",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "Lucas Ropek via AI | TechCrunch",
+      "image": ""
+    },
+    {
+      "id": "at_51503403396",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "Rebecca Bellan via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/scm4ONUkM0FPgpvm7HYo_Jv50Paj2QIETG-RMGTyMhdU,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOC9zYW0tYWx0bWFuLWRhcmlvLWFtb2RlaS1zcGxpdC1zY3JlZW4uanBlZz93PTEwMjE"
+    },
+    {
+      "id": "at_51502875212",
+      "title": "LAUNCHED: Meta introduced Muse Video 2 and Muse Image 2, upgraded creative models rolling out in its...",
+      "url": "https://x.com/TheRundownAI/status/2133328254111265260",
+      "summary": "LAUNCHED: Meta introduced Muse Video 2 and Muse Image 2, upgraded creative models rolling out in its Muse agent, via API, and inside Instagram and WhatsApp.Your browser does not support the video tag.🔗 View on Twitter💬3🔄0❤️11👀2821📊5⚡ Powered by xgo.ing",
+      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
+      "image": ""
+    },
+    {
+      "id": "at_51502300233",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "source": "Lucas Ropek via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/s75fOqwng0I9E7ltnuUJoYtLi_E5Ddl8G-pZV0PnqBn8,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNi9nZW1pbmktYXBwLUdldHR5SW1hZ2VzLTIyNzYyMDQ0NzIuanBnP3c9MTAyNA"
+    },
     {
       "id": "at_51501885585",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "source": "Rebecca Bellan via AI | TechCrunch",
       "image": "https://www.inoreader.com/camo/s__R_8JG7HgBCSEwf5PPz2EYv99M6TT7w3Iq5h2heeiY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9wcmF0ZWVrLWthdHlhbC1fWXpHUXZBU2VNay11bnNwbGFzaC5qcGc_cmVzaXplPTE2MDAsOTIz"
     },
@@ -1568,38 +1600,6 @@
       "summary": "Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and...",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/shrPc6ayDG_7eUizgmWwDQaeI_g3iCBC-zbErEWSjFTk,q80,480x400,pf,b64/aHR0cHM6Ly9jbGF1ZGUuY29tL3Jlc291cmNlcy9hcnRpY2xlcy93b3JrbG9hZC1hdXRob3JpemF0aW9uLWdyYW50L29wZW5ncmFwaC1pbWFnZS9vZw"
-    },
-    {
-      "id": "at_51433468307",
-      "title": "Harness Adapters for All, Now! (26 minute read)",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all?utm_source=tldrai",
-      "summary": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sUtZUpLe1uU21eE_ao2GvtsHqKets2DPsi4kIs8HkkwQ,q80,480x400,pf,b64/aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9ibG9nL2Fzc2V0cy9oYXJuZXNzLWFkYXB0ZXJzLWZvci1hbGwvdGh1bWJuYWlsLnBuZw"
-    },
-    {
-      "id": "at_51433468309",
-      "title": "Nano Banana 3 (4 minute read)",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrai",
-      "summary": "Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51433468312",
-      "title": "Framer AI workflows: put Framer's Agent to work (Sponsor)",
-      "url": "https://framer.link/07J0w5S",
-      "summary": "Framer's Agent can now work on its own. With Automations, give it a task to run on a schedule, after a site deploy, or when someone submits a form. Connectors link it to tools like Notion and Slack, and the Slack Agent lets you ask about your site, make changes and publish right from Slack.Try Framer AI workflows",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sDJdZk6tM91gmky2d5f6u7FXvzlFP0fmjY0Rv7jD3Gi0,q80,480x400,pf,b64/aHR0cHM6Ly9mcmFtZXJ1c2VyY29udGVudC5jb20vYXNzZXRzL2c5WTlyMm5UcDVPNHdsOUZ2WEdPNFJEcy5wbmc"
-    },
-    {
-      "id": "at_51433468314",
-      "title": "Unhobbling agent harnesses (14 minute read)",
-      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/?utm_source=tldrai",
-      "summary": "Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sVCEcUcW-yCCmISKuOyQjpecJ3gLmiKPBOk1PwtLwvBg,q80,480x400,pf,b64/aHR0cHM6Ly9jbGF1ZGUuZGV2L2Jsb2cvdW5ob2JibGluZy1hZ2VudC1oYXJuZXNzZXMvb2cucG5n"
     }
   ]
 }

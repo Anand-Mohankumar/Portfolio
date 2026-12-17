@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-16T21:45:21.745067+00:00",
+  "updatedAt": "2026-12-17T02:26:41.294098+00:00",
   "articles": [
+    {
+      "id": "at_51503603088",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/soB6c6FPw6b6DS88RJDSRoMGw19AdQmJRT8hFq5T-5gE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjQvMDEvMTgvZG9qLWhlYWRlci5qcGc"
+    },
+    {
+      "id": "at_51502517446",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s_RNdArjDz9Zc-ZhQw7QTiQqyPFRyqkxYz2bTYahgmlo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTYvb21lZ2EuanBn"
+    },
+    {
+      "id": "at_51502293546",
+      "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+      "url": "https://securityaffairs.com/205755/uncategorized/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+      "summary": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8). According to a Forbes...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
     {
       "id": "at_51502131895",
       "title": "Trend Micro confirms data breach after NemesIIS flaw exploitation",
@@ -1576,30 +1600,6 @@
       "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is...",
       "source": "[email protected] (The Hacker News) via The Hacker News",
       "image": "https://www.inoreader.com/camo/s_WNu35hNMCaZV8tEqpqObQZUsNEhUJP836WzPcOK8bA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUEhOTi15YVBpMlN1MXRiSUNJa2VxLW9tbUMxR3hfVXoxUFZObVpZT0dmeDlOcmo0VDFfcnN4Wk0ta2xxMVdGZ1NpZldTa2hTV3Z3R1FucTNHT0JHTFcxYk8tX3lWUURvdGhXbjhRdGlUZGVDanFMZ0ZFWHB4QnJ5djZqbml6UTZLcFdTd0pOcThqb040eWNuZkREVENTZlBLZGQ1QWREYVY2RGQzSHlFTk4zMHhYXzF4V25uei1nVGhNdTA0L3MxNjAwL2dtYWlsLXNwb29mLmpwZw"
-    },
-    {
-      "id": "at_51477358171",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sz_EketXe8CFdYoR0TgwV1qbGnuoOEE3LxnBLcpM69kE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpeV9VdEprVFFvUEhkcXlfUUYyUU9heGQzQkxsRElMMWtFcGh5cGhlbmh5cGhlbkJWUVViYlZfNFNUZEZOX1RoSXdMNDduUXRrV0dkWWNQM21rN1hJTWl6SUpRY2ZpUnNQdV83VFVGZWlZMkRoU1ZIQk5CdUpaR3JvNXpoM2Nic0NEN21Vb0lTVUNhSjI1SzJEWlVRTE1PVXlodnRjb3A2WHhWaGcxay1RMVo2WWFIclFQcldPcFE3aVY3b29jZ01FTUJRTDZVcS9zMTYwMC9ha2lyYS1yYW5zb213YXJlLmpwZw"
-    },
-    {
-      "id": "at_51477358191",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box....",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sbnXuyEXr-jNJAvFe8oVe8eSCCVBl18ozYbxosoGxoAE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0Voa3ZORktFbTNqTm9tbXBBdGQtTEdIcDYwQS1aUkFZWWxnT0hwaEY3aF9MM1BIYUl0V3dOMHg4WHZ5YlFXR2V3T1ZXMGZpNnFadEdrT2d0T3V6cXNMc3BrOGpzcFpmakJ4ZnNrTlBKVUVUNGRHOTVZNFNxQUo3SWRGcFJvSjRScFd2Uk9XcU5rOTBYZmRZQXQ3ZklBcm9VNnNSd0FMZE9ReTNQWGNDbWlOc3lQT19NZFNRMG9TSWQwS2tGT2hyL3MxNjAwL3JlY2FwLW1vbmRheS5qcGc"
-    },
-    {
-      "id": "at_51477211768",
-      "title": "AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days",
-      "url": "https://cybersecuritynews.com/ai-cyberattack-warning/",
-      "summary": "Hackers are using AI-powered security testing tools to steal large volumes of data and move on before investigators can fully trace the systems behind the attacks. In a December 14 report, Japan’s JPCERT/CC said some attack servers appeared to go inactive within two to three days. Several victims detected the intrusions within one or two days,...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s2KDtTL4y5wshqnwef2bSZNhyfGjpu5GnvltQfpE_mzI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0Voa1BPeElidGpXMGFlY1k1YWpfTXBEN3VZTXl2blBhX1JoVldSYWE2LWl4VEVvWEF0MkJPbTFnSXhaTU90RHlNR2hYU2I3UGx4RUUwbk5zOGIwenFXY1A5dlNybGlMbXUwdjBzMnFvbGRwZEJOeG1tb1loeERWN1hHSndGSnpqeXlobjMzWGExYlJWRWh4dXZyX2l6b0lKa2xQWUNIR3NPV2NfYWt1M0ZDd3ZaUFpFcV81YWtTajlLM0d6UWMvczE2MDAvQW50aWNpcGF0ZWQlMjBjaGFsbGVuZ2VzJTIwaW4lMjB0aGUlMjBlYXJseSUyMHN0YWdlcyUyMG9mJTIwcmVzcG9uZGluZyUyMHRvJTIwdGhlJTIwc2VyaWVzJTIwb2YlMjBpbmNpZGVudHMlMjAoU291cmNlJTIwLSUyMEpQQ2VydCkud2VicA"
     }
   ]
 }
