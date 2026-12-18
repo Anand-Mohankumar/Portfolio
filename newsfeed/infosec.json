@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-18T18:56:08.929505+00:00",
+  "updatedAt": "2026-12-18T22:48:50.719098+00:00",
   "articles": [
+    {
+      "id": "at_51524315504",
+      "title": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
+      "url": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
+      "summary": "Govee fixes a flaw that could let hackers control Christmas lights, smart home devices and access users’ home addresses. Christmas is the time when many people decorate their homes with colorful lights, including smart lights from Govee. But a security flaw in the company’s app could have put millions of connected devices at risk. A...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/s-l_NlQZ6j5lRJw_ipjWX_IjlRKWhPqiW-MjHx3sgUFo,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTI5LnBuZw"
+    },
+    {
+      "id": "at_51524088291",
+      "title": "How to plan for the day an AI agent goes rogue",
+      "url": "https://www.scworld.com/perspective/how-to-plan-for-the-day-an-ai-agent-goes-rogue",
+      "summary": "Here’s how to set the boundaries for safer AI.",
+      "source": "James Wright via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sJZPGg2UAVYqQh2VVjw6Q8wTwTYn1oMEs7Gx5cd8SPkM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTAvMTAyMzI1X2FpX2FnZW50cy5qcGc"
+    },
+    {
+      "id": "at_51523960081",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sqHIKcK1fZBh1Vfo8KMhAHuA3fl2y5gDibrqtSFdPLqM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgvZnJlc2hib29rcy1yZWQtaGVhZGVyLmpwZw"
+    },
+    {
+      "id": "at_51523520970",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s3aTz9YCeihJ4F44TLF09i8WGdCG4c-4WirXjYDsy7ho,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgvZW5lcmd5LmpwZw"
+    },
+    {
+      "id": "at_51523448337",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/snob5aZLPU4t5uVZ0riX95qKsdBEYWHp8Qg7LoNrNlHQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgvMXBhc3N3b3JkLmpwZw"
+    },
+    {
+      "id": "at_51523248080",
+      "title": "Help, I've been hacked! When to call a ransomware negotiator",
+      "url": "https://www.scworld.com/resource/help-ive-been-hacked-when-to-call-a-ransomware-negotiator",
+      "summary": "A ransomware negotiator can help your organization make the right decisions in tough circumstances.",
+      "source": "Paul Wagenseil via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sZH3Vz9jqiggq1Yj1yZUR-Hl3rnPGzBn2f1soaxVAi0M,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTAvQWRvYmVTdG9ja18xNzEwMDA2NTAuanBn"
+    },
     {
       "id": "at_51522735350",
       "title": "CISA adds three critical vulnerabilities to its known exploited vulnerabilities catalog",
@@ -1552,54 +1600,6 @@
       "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/sKbT3M_YoA2E-sXF8Xhzb6mMsgGRTdRpGqIT4vr4CMlk,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTYvbWFsaWNpb3VzLWNoZWNrZHNrLmpwZw"
-    },
-    {
-      "id": "at_51499502392",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sVpOWyqt8sFtQZJA0lCiTDa_fcDfXRGhkMXmqHAH0I0c,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqLThhR2FkbmhORjh0Wms2eDBxRjIxVDVxaVdjbDg4WTV2MG5ibFNPT0xXdUM1THpDSjRyMk1wVk9temVDQXd3V1FPNUdhSkhrbUxwOGZWcGh2enljeTVGemFPcHExcWUtMUJxeHRZZXoxQVlubWFWSVQ4bl9SZTd0eVVfQzRjSm1PaUZ4ZDBNMllKc3R6OG96d2JuajNGZzZnTHp4S0dxOEFteWlITU1GUFIzTFA5bGo5ZHlhVndLOGZiWXN0L3MxNjAwL3J1c3QtbWFsd2FyZS5qcGc"
-    },
-    {
-      "id": "at_51499486985",
-      "title": "Legacy vulnerabilities remain primary targets for cyberattacks",
-      "url": "https://www.scworld.com/brief/legacy-vulnerabilities-remain-primary-targets-for-cyberattacks",
-      "summary": "Legacy vulnerabilities continue to pose significant risks to organizations, as 13 of the 20 most widely probed flaws in the third quarter of 2026 were disclosed before 2024, as first reported by Infosecurity Magazine.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s5F-zJ0QZGKYvCZzhF1u2ln03RVE7CkU_2d_B2-PmcNQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvMDgxNDI2X2hhY2tpbmdfY29kZS5qcGc"
-    },
-    {
-      "id": "at_51499486988",
-      "title": "Security researcher demonstrates keystroke tracking via MacBook motion sensors",
-      "url": "https://www.scworld.com/brief/security-researcher-demonstrates-keystroke-tracking-via-macbook-motion-sensors",
-      "summary": "The Register reports that Apple silicon MacBooks contain sensors that can be exploited to infer keystrokes through physical vibrations.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s3shpwLqcG_pRtPELXVRNoA26dzlW3eXkoqu-k7jwwqQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgva2V5Ym9hcmQtdGhlLW1heHRyaXgtY29kZS5qcGc"
-    },
-    {
-      "id": "at_51499486989",
-      "title": "New Rust backdoor identified in targeted European cyberattacks",
-      "url": "https://www.scworld.com/brief/new-rust-backdoor-identified-in-targeted-european-cyberattacks",
-      "summary": "A new Rust-based backdoor known as Pendlock has been identified in recent intrusions targeting organizations in the United Kingdom and Italy, with further coverage provided by Infosecurity Magazine.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sDKMHlj4Cg4AMsOkhmoZ_ERvQ39GxOX30stbCvXFxn2E,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDkvTWF0dFJvc2VDb2wtZTE2OTYwMTM4OTUxMzMuanBn"
-    },
-    {
-      "id": "at_51499486990",
-      "title": "A managed service's backup is a provider feature and your recovery assumption",
-      "url": "https://www.scworld.com/buyers-guide/a-managed-services-backup-is-a-provider-feature-and-your-recovery-assumption",
-      "summary": "",
-      "source": "SC Media Editorial Intelligence, reviewed by Linsey Gallo via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/snMXCdRuw36xNoqL0uCwIHoAxXtIZgWU1iSazC6koozE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvQnV5ZXJzLUd1aWRlX0Nsb3VkLXNlY3VyaXR5LmpwZw"
-    },
-    {
-      "id": "at_51499486992",
-      "title": "UK parliament narrows scope of cyber resilience bill",
-      "url": "https://www.scworld.com/brief/uk-parliament-narrows-scope-of-cyber-resilience-bill",
-      "summary": "As noted by Biometric Update, the UK Parliament has agreed to a narrower review of the nation’s cyber resilience framework than originally proposed by the House of Lords.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sPl9ic7O2q4mxXr2e6X41BSvhx-HnOJxYw2vbikMvGF8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvMDgxMF9nYXZlbC5qcGc"
     }
   ]
 }
