@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-17T21:14:27.191948+00:00",
+  "updatedAt": "2026-12-18T00:41:14.000825+00:00",
   "articles": [
+    {
+      "id": "at_51514377424",
+      "title": "Justice Department confirms cyberattack amid NemesIIS exploit wave",
+      "url": "https://www.scworld.com/news/justice-department-confirms-cyberattack-amid-nemesiis-exploit-wave",
+      "summary": "The DOJ confirms an attack on a legacy communications system amid AI-assisted NemesIIS exploitation.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/scE2sHuDMcfRMgcoIWDaWfGPRAQEma9Zl0pk99I_HMb8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDUvMDUxN19kb2ouanBn"
+    },
+    {
+      "id": "at_51514377434",
+      "title": "The rise of open-weight artificial intelligence models",
+      "url": "https://www.scworld.com/brief/the-rise-of-open-weight-artificial-intelligence-models",
+      "summary": "As reported by IT Pro, open-weight artificial intelligence models are emerging as a significant alternative to proprietary systems offered by major technology companies.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/seC5Czh3CgRgbSuw1EqmCT0glV_MntGPJaZh7C3nXynM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMDk1MTIzMjM0LTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51514330778",
+      "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-133146 Ping Identity...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51513191674",
+      "title": "Stop and verify: Five questions you need to ask yourself about AI agent security",
+      "url": "https://www.scworld.com/resource/stop-and-verify-five-questions-you-need-to-ask-yourself-about-ai-agent-security",
+      "summary": "A practical self-assessment to be carried out before expanding your agentic AI workload.",
+      "source": "Paul Wagenseil via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sP0c5vSA6DrXtGawRTuBKAI5XtAO4_tDyyrzq5sk4-po,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvYWdlbnRpY19haV9idXNpbmVzc193b3JrZmxvd3NfMTZ4OV8xNTBrYi5qcGc"
+    },
     {
       "id": "at_51513120769",
       "title": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design",
@@ -1568,38 +1600,6 @@
       "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
       "source": "Bill Toulas via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/sXPDg_u_3htPoviGhQdTBOH-SQKXWB_zAEwY3GT3-zkQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTUvZGV1dHouanBn"
-    },
-    {
-      "id": "at_51489256940",
-      "title": "Exposed 122GB ARTEX Backup Reveals Hidden AI Hacking Campaign Targeting Digital Asset",
-      "url": "https://cybersecuritynews.com/exposed-122gb-artex-backup/",
-      "summary": "An exposed directory held a 122GB backup of a customized ARTEX installation that investigators linked to the theft of gift card codes and unauthorized access to paid AI models. The compressed archive preserved more than the software: it contained task histories, compiled builds, and a database that showed what the operator wanted the framework...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sCAWBoHNgrP0Y5AIUas2KiuBmXVhf4UX0iCV9fEj9STs,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpSzh1M21aQmlnblNnWDRycHNGX3R5SURhamxTZmVmQm1kX0JZVVplclIyVE52TG9kVUdubmQ5N2tJelNuSXBLUzBHT3hNNlRId0ItMW9LRjNiZHBlYlpTUTF3c3ZuYW56dTd5TkxFaHVGMEk0ekhqdWZVaGVMcVlvX2lEMXhTdE01aWNpa0FxeS14YmlwUm1BVzZVYmtnRjYzdHpCUm1Fa0UzWkVWREVCX0ZOOHQ3TnUyaWNTTU5PM0JGenMvczE2MDAvQ2Ftb3VmbGFnZSUyMGdhdGV3YXlzJTIwKFNvdXJjZSUyMC0lMjBOb3JGb3JnZSkud2VicA"
-    },
-    {
-      "id": "at_51489167764",
-      "title": "19 Rogue Firefox Add-ons Masquerade as Bank Support Tools to Steal Logins",
-      "url": "https://cybersecuritynews.com/firefox-add-ons/",
-      "summary": "Nineteen malicious Firefox add-ons targeted Banco do Brasil’s corporate banking customers by posing as tools for diagnosing login problems. The extensions appeared on Mozilla’s official Firefox Add-ons marketplace, where ordinary names and bank-like branding helped them look legitimate. Depending on the version installed, they could...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s87b5L8Lzs_M4DQcl5KIHYY2pw4VVai4WE_kJ9kSZs1c,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoWkk3Y0F4MG9WbG0tcThZdDh0REpobnZhQTVKR0U1R0pGNTVGRkFGS09obktsUHJmMmVTU3lVVDZ3M0tqcnNQTmNIUzZ3ZHdFTjJFb3BDWHE0eFVpRkdtRjVHT2pVbm9iSWYxUG1URWE1RXNEQlpJSWZIbURKWkVqbUg4bl9hVkNqYXFvY0wtN2stdFRBV0RORVlJUGEtcmhGQ1R2cFlRTGREYUx1RjZwWTNpeUJQWVo2eVV3OU1ETjFKb1EvczE2MDAvVGhpcyUyMHJlY29uc3RydWN0aW9uJTIwb2YlMjB0aGUlMjBmYWtlJTIwYWNjb3VudC1wYXNzd29yZCUyMGRpYWxvZyUyMChTb3VyY2UlMjAtJTIwU29ja2V0LmRldikud2VicA"
-    },
-    {
-      "id": "at_51488961962",
-      "title": "What OT security actually controls",
-      "url": "https://www.scworld.com/tech-explainer/what-ot-security-actually-controls",
-      "summary": "",
-      "source": "SC Media Editorial Intelligence, reviewed by Eric Rupp via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sxm4ff2BXiWmxb8Su8gJOYG9HZV9gpKPpXQ_sAT1o6fY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvVGVjaC1FeHBsYWluZXJfQ3JpdGljYWwtaW5mcmFzdHJ1Y3R1cmUtc2VjdXJpdHkuanBn"
-    },
-    {
-      "id": "at_51488811604",
-      "title": "Hackers Create 171 Fake GitHub Repositories to Spread ClickFix Password-Stealing Malware",
-      "url": "https://cybersecuritynews.com/171-fake-github-repositories/",
-      "summary": "Hackers created 171 fake GitHub repositories advertising game cheats, Roblox scripting tools, cracked software, and portable AI apps to spread a Windows password stealer. The repositories did not contain the software they promised. Instead, their download links sent visitors to fake GitHub release pages hosted on compromised websites. The pages...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sI09f97K0TrWusaDVevTeIkcbVF05YziCwQjeEUo4RQo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpdDFTajFmNDd5aFI0NGRpZDhPOG1GUFZlSEhoTmw0djZpS2E3Q3NFakhRSE5JdndkN09RQnFlLVdvWTcwQ1ZOVmU3eW5MTl80OXpJNUxRSDhuVUEyY1hjUUJYRXFOQWNjbklHcktCMy12Mk5pcW9VY2swVUllaUFuYlUxMHZuMkdBT3BKYngwUVRVQ0sxOVo4S2tnd1BtYXZpajIzN1QxQkhibGlUX2J6SjdqU19HdEdxa0E3blFIMWNCLTQvczE2MDAvQXR0YWNrJTIwY2hhaW4lMjAoU291cmNlJTIwLSUyMFNhZmUlMjBEZXApLndlYnA"
     }
   ]
 }
