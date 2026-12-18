@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-18T00:41:14.000825+00:00",
+  "updatedAt": "2026-12-18T06:36:38.663677+00:00",
   "articles": [
+    {
+      "id": "at_51516172821",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/syCfZmF_9nfgVFiDPKWdKO3iJfvB-K_vSit1k0x1lQEE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnY0o4eXBPWWVvNmxBQ0U2blBtbEpnLVk0Q0k1MW8zRnNDVW5LTnBwVWNvTE9JRXZCeGpDTmtQaTZjY0d5YndSaTB0VDI2bG90cEhyMVFGYnFtNzR3dHNZYzdVZUZmQlFGay0wOFBnR0tHdGhQT2swcEJLRm5iVDBUOEFBY2ZLcEcwS0Jpc3VlRXJGY3U1VHdLalpRb1oxY042eTAxWVlGWkdxNU9KRGxiR2x4VFNYVTd0cE5wUjRONjQtSXBQL3MxNjAwL3NlcnZpY2Vub3ctYWkuanBn"
+    },
+    {
+      "id": "at_51516172838",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sNiq2r91cXPWLmYyQdmF3lCun68B81iNYPJx2JFk1fIM,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoY3FIWDFQMDlWZXZMcVdLSU9OQ2tkSndjM0JmLVRxbEVBdk9rTGxGUWRpNEVGZzFxbDluRVpjS3RvVHdTcnJNTE81clZSVkUyQnV1OUdYN0R6eElXOUM3SEhwSU95Rm4zUHNVTXdYX3pLdHpBUjZLclNRNTRNNW92MWotcHI4aXcwV19RLXEzUGI2U2Q3c09DZGRjN3E1OXNlNU5MRmtpLUlOMFBuNWs0UXZnc29wVnlMRmdTSzN6UHF0LXgxL3MxNjAwL3Nvbmljd2FsbC1mbGF3cy5wbmc"
+    },
+    {
+      "id": "at_51516172842",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sRkJtOMlqwklpBpTXQzByGPphbpdAu2QG3ZgBGmRUCOI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnMG0wT18zdlpiRy1CdE9UR1JpYkFuV2hrVFdzM09sSVhrY1kzbjZyVmhWekRHZ0hZeGtsdmItYnE4ZmhaOGoySDYweUw1bkFpYkc0Ykt3dTJIRDFIVkdKbzZGb3NjYi1PX0RsOTV3alVvSjZJbmVUSkFUUW9jVnBlaHlwaGVuaHlwaGVudXlpYkM1ZEM0QVdSbTNhTG5wTlFMSy1qX24zWEVlVVh5M2puUG1hN1hwMURZNGZZeHlPdDlTbE9wYWZma0lCODZvbi9zMTYwMC92bXdhcmUtZmxhd3MucG5n"
+    },
+    {
+      "id": "at_51515883997",
+      "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+      "url": "https://cybersecuritynews.com/1password-breach/",
+      "summary": "A fake LinkedIn job interview gave an attacker a way into 1Password’s development systems, leading to the theft of names, email addresses, and account details from some customers in its U.S. environment. In its December 17 investigation update, 1Password said it found no evidence that the attacker accessed or downloaded customer vaults. Stored...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sYmjDzzvdzODGef3G4ybBYWKBHhLly3efrVseyfPOGnU,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMVBhc3N3b3JkLUJyZWFjaC53ZWJw"
+    },
+    {
+      "id": "at_51515720589",
+      "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
+      "url": "https://cybersecuritynews.com/critical-drupal-flaw-expose/",
+      "summary": "A critical Drupal core vulnerability allows unauthenticated access to certain private website data, with the Drupal Security Team confirming active exploitation in its December 16, 2026, advisory and urging immediate updates. The flaw, tracked as CVE-2026-154269, affects Drupal sites with the core JSON: API module installed. Sites without the...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s2XfhzCSIQgRIho_701eYXdofWdpsCkxCKb0lionKazA,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1FeHBsb2l0LUNyaXRpY2FsLURydXBhbC1GbGF3LXRvLUV4cG9zZS1Qcml2YXRlLVdlYnNpdGUtRGF0YS1XaXRob3V0LUxvZ2luLndlYnA"
+    },
+    {
+      "id": "at_51515601054",
+      "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+      "url": "https://cybersecuritynews.com/vmware-kubernetes-flaw/",
+      "summary": "Broadcom has disclosed a critical Kubernetes vulnerability that could let an attacker with limited permissions access sensitive data across an affected VMware cluster and the Kubernetes clusters it manages. Tracked as CVE-2026-126533, the issue has a maximum CVSS severity score of 9.9 out of 10. Broadcom’s December 17 advisory, VMSA-2026-0013,...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sHrxvhxKdka97qt7X6aEcz-LguPk2Qpes4hpd9DNH_AY,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVk13YXJlLUt1YmVybmV0ZXMtRmxhdy53ZWJw"
+    },
+    {
+      "id": "at_51515343980",
+      "title": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks",
+      "url": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/",
+      "summary": "The Node.js project has disclosed a critical memory corruption vulnerability in JSON.parse() that can let an unauthenticated attacker crash a server or, under certain conditions, run code remotely. Tracked as CVE-2026-143945, the vulnerability affects every Node.js 26 release through 26.15.0. The official Node.js advisory urges teams running...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sU1PRctH0LvjU_GUX9D6u4CVDpJQF2mdcyh-dVakEJwc,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTm9kZS5qcy1tZW1vcnktY29ycnVwdGlvbi12dWxuZXJhYmlsaXR5LndlYnA"
+    },
     {
       "id": "at_51514377424",
       "title": "Justice Department confirms cyberattack amid NemesIIS exploit wave",
@@ -1544,62 +1600,6 @@
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned that attackers are exploiting a critical VMware vCenter Server vulnerability that lets them bypass login checks without valid credentials. CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities (KEV) catalog on December 15, 2026, and set a December 18 deadline...",
       "source": "Guru Baran via Cyber Security News",
       "image": "https://www.inoreader.com/camo/s0WtH0lvz_RQsuK-y9RfLKPPGj2ZiAR_yLYUll6LHFTY,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVk13YXJlLXZDZW50ZXItdnVsbmVyYWJpbGl0eS1DVkUtMjAyNi0xMjM5MDMud2VicA"
-    },
-    {
-      "id": "at_51491472966",
-      "title": "NemesIIS AutoHunt worm targets servers in more than 100-plus countries",
-      "url": "https://www.scworld.com/news/nemesiis-autohunt-worm-targets-servers-in-more-than-100-plus-countries",
-      "summary": "The self-spreading AutoHunt worm exploits the critical NemesIIS flaw to target servers worldwide.",
-      "source": "Steve Zurier via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sfDjCeHa2RAC6CkHNVPwQMzEn3WpKn4-RKJ1XPciIslA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDYvMDYyMzI1X21pY3Jvc29mdC5qcGc"
-    },
-    {
-      "id": "at_51491290583",
-      "title": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
-      "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
-      "summary": "Trend Micro confirms a NemesIIS attack leaked partner portal data, including names, emails and passwords. Passwords are reset, and no misuse is confirmed. Trend Micro has confirmed that the attacks exploiting the Microsoft IIS flaw known as NemesIIS reached its own systems. The company says some customer information has leaked. A security vendor...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sjQC8rTxG-cP26R8PD35_uhxjMeCLoyCim7x83fQej3M,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL3RyZW5kLW1pY3JvLWxvZ28uanBn"
-    },
-    {
-      "id": "at_51491066638",
-      "title": "As AI reshapes the data center, cyber recovery must change too",
-      "url": "https://www.scworld.com/resource/as-ai-reshapes-the-data-center-cyber-recovery-must-change-too",
-      "summary": "Here's how to keep backup solutions viable as they compete with AI for data-center space.",
-      "source": "Paul Wagenseil via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sOBK7717fWLwRMp-iG451Y3Ep6xCK3bPcxq3UPpQh6C4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvMDIwOTI2X2RhdGFfY2VudGVyLmpwZw"
-    },
-    {
-      "id": "at_51491055968",
-      "title": "Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response",
-      "url": "https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response",
-      "summary": "AI has not created new classes of attack. It has shortened the clock on the old ones, and enterprise patching and incident response were built for a slower clock. In 2025, nearly 29% of newly exploited vulnerabilities were attacked on or before the day they were published, attackers took 34 minutes on average to move laterally (4 at the fastest), the...",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51490403946",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sLf6SlZKnLJqFgv8JxYPk4-T5r3NqtR7RI8xPIhBoueQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTUvY3JlZGl0LWNhcmRzLmpwZw"
-    },
-    {
-      "id": "at_51490152766",
-      "title": "What NSA’s announcement on post-quantum cryptography really means",
-      "url": "https://www.scworld.com/perspective/what-nsas-annoucement-on-post-quantum-cryptography-really-means",
-      "summary": "Stay focused on what’s fact and what’s still a. rumor – and use these three steps to migrate towards PQC.",
-      "source": "William A. Arbaugh via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sWfMxetOOqWpH1lYgmbKoRDn28YDU_LJcBvCx9E4XA9k,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvbnNhLW5hdGlvbmEtc2VjdXJpdHktYWdlbmN5LmpwZw"
-    },
-    {
-      "id": "at_51490021735",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sXPDg_u_3htPoviGhQdTBOH-SQKXWB_zAEwY3GT3-zkQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTUvZGV1dHouanBn"
     }
   ]
 }
