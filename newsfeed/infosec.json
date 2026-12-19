@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-19T07:56:00.362797+00:00",
+  "updatedAt": "2026-12-19T14:12:00.023556+00:00",
   "articles": [
+    {
+      "id": "at_51528954750",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/s0Lc5Nq6rQY40LyN25_NF610HV1kehpew3ZOJNOaEujM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNy9BY3JvbmlzLmpwZWc"
+    },
+    {
+      "id": "at_51528724330",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sdMRQdSdKa1O5VwaUnjyFA_DE6JoWnHNGqox82OxGhfc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMy9oYWNrZXItc2VudGVuY2VkLXByaXNvbi5qcGVn"
+    },
+    {
+      "id": "at_51528645666",
+      "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51528281683",
+      "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
+      "url": "https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html",
+      "summary": "Hunt.io shows how defenders can track AI-powered attack tools by hunting exposed infrastructure, agent logs and behavioral clues, not just names. ARTEX, CyberStrikeAI, PentAGI, HexStrike AI and other AI-powered tools are changing how attackers operate. In 2026, AI has moved beyond writing phishing emails and can now help carry out entire cyberattacks....",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sYSTN3YNmZKaOUOJ2S3v6CdJTduCytamXsk7FPYLI67Q,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS0zMC5wbmc_dz0xODAwJnNzbD0x"
+    },
+    {
+      "id": "at_51527159168",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s4J9gQAruOkAZbd7y_HRMKNudS8ToejskI2s1McnRIGY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnMS1mOGpXQWxwZ08yeU5YZXZvVDQ4QVpwUHBnN2JpOFRpNG1yTXBhMkpCX2FtZjJvSEtxUG5YeHJJcXZsTEZlXzVEdExXaFRNS0dKNUJHQ3NQeWp2RmNwYXgyMUlwRmY1WWs0bDNzQTNhaGN1N3VvMUFHYXBQam9WRG1nMmZwaTFiZy1fc2Z1aTd4cVZzeWplMnJHTFp2M01XMEpkYVhXcWJWVFVYYlkxMTZiX0owdUpHZmpyOHdmZDRGNmMvczE2MDAvbGludXgtdGNwJTIwJTI4MSUyOS5wbmc"
+    },
     {
       "id": "at_51526954234",
       "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -1560,46 +1600,6 @@
       "summary": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8). According to a Forbes...",
       "source": "Pierluigi Paganini via Security Affairs",
       "image": ""
-    },
-    {
-      "id": "at_51502131895",
-      "title": "Trend Micro confirms data breach after NemesIIS flaw exploitation",
-      "url": "https://www.scworld.com/news/trend-micro-confirms-data-breach-after-nemesiis-flaw-exploitation",
-      "summary": "NemesIIS exploitation exposed Trend Micro partner portal credentials and customer data.",
-      "source": "Steve Zurier via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sAu5Y4gM1FEciQIDRPavmrEM-3_J2G5ZTWH5O5xWFytk,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNjI2X2RhdGFfYnJlYWNoX2xhcHRvcC5qcGc"
-    },
-    {
-      "id": "at_51502115014",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/seXQHZcQFBj057PzkftQOAshtluNC6AZJFgAzCRBflhA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTYvaG9zdGVsd29ybGQuanBn"
-    },
-    {
-      "id": "at_51501722396",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "source": "Mayank Parmar via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sjcCs8taEotTN5AjnIDJodu5VxNmf0V0gcFwif_66rG4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvcG9zdHMvMjAyNi8xMi8xNi9SZXN5LWFwcC1vdXRhZ2UuanBn"
-    },
-    {
-      "id": "at_51501722406",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s7SbtxUlZuc7dE_K8RY-5-3c15gvqOg1nDjX5LTuMHvg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjMvMDMvMTMvRm9ydGluZXQuanBn"
-    },
-    {
-      "id": "at_51501409113",
-      "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
-      "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
-      "summary": "Germany disrupts Keenadu’s control servers and alerts infected Android tablet owners. Only a clean firmware update can remove the malware. Germany’s BSI cut Keenadu’s control servers and now warns owners of infected Android tablets with a pop-up. The experts warn that only a clean firmware update removes the malware. “The Federal Office...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/siRKnvp93Xqg2nEMRzb4F5yzihhvqEmazIs7PjwE9v2U,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS0yNi5wbmc_cmVzaXplPTIwNDglMkMxMTM5JnNzbD0x"
     }
   ]
 }
