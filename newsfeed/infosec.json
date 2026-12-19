@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-19T14:12:00.023556+00:00",
+  "updatedAt": "2026-12-19T18:27:34.434727+00:00",
   "articles": [
+    {
+      "id": "at_51530469642",
+      "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+      "url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
+      "summary": "US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme. A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51530302511",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "Ax Sharma via Bleeping Computer",
+      "image": ""
+    },
+    {
+      "id": "at_51529753490",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "Ax Sharma via Bleeping Computer",
+      "image": ""
+    },
+    {
+      "id": "at_51529753493",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s27q8ELBoLwAJ31SEiWACYwUmOUswUwmkjlcYFo0Qmg4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgva29uYW1pLmpwZw"
+    },
     {
       "id": "at_51528954750",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -1568,38 +1600,6 @@
       "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, December 17, 2026, between 14:00 and 14:30 UTC (7:30 to 8:00 p.m. IST). In its December 16 security notice, the team said the updates are part of its...",
       "source": "Guru Baran via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sFQnCfJuGxcakh2BE8QE1Tu9rjDXQvxNGwFzWiyP1-t4,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtUEhQLVNlY3VyaXR5LVZ1bG5lcmFiaWxpdGllcy53ZWJw"
-    },
-    {
-      "id": "at_51504100504",
-      "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
-      "url": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
-      "summary": "A threat actor used two compromised Redis engineer accounts to target the GitHub systems that build and release Redis software. One account pushed workflows designed to collect credentials across nine repositories, including RediSearch, RedisJSON and RedisTimeSeries. The second created and deleted branches in the Redis Cloud Terraform provider...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/spora581x0SmBgmdRZCDQvPIg8QnAUgNKgNtCMc4Y7FU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqcHJwaWNSOXVGQmxqREtVOTd1VVJtWHBtQXlDVjM5dElGRGhqZTdqQ1NiZFFOcXBvcDhNQTViSk9mdF9RWHVfUUZ2X19ORXVudEVCNHhpT0lUSG41SE5QQnNnT0NJRnpCZG1Bck5KdHNHUjMtVi12WENleUxBNXJLamJlSzc4U3ExRTd3WGNUWUFjZE9oMDM4NlFZakZRa3FnWk1aU3c2T1ZLbTRQYWNZSlhZZ3FfaU53VjdxZi1ERUVzbGcvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTItMTYlMjAxNjUwMjElMjAlMjgxJTI5LndlYnA"
-    },
-    {
-      "id": "at_51503603088",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/soB6c6FPw6b6DS88RJDSRoMGw19AdQmJRT8hFq5T-5gE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjQvMDEvMTgvZG9qLWhlYWRlci5qcGc"
-    },
-    {
-      "id": "at_51502517446",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s_RNdArjDz9Zc-ZhQw7QTiQqyPFRyqkxYz2bTYahgmlo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTYvb21lZ2EuanBn"
-    },
-    {
-      "id": "at_51502293546",
-      "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
-      "url": "https://securityaffairs.com/205755/uncategorized/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
-      "summary": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8). According to a Forbes...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": ""
     }
   ]
 }
