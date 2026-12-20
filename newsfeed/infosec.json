@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-20T13:20:39.919417+00:00",
+  "updatedAt": "2026-12-20T18:23:47.230696+00:00",
   "articles": [
+    {
+      "id": "at_51537522605",
+      "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+      "url": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+      "summary": "Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials. The project published its Wireshark 5.0.1 release notes alongside security advisories dated December 16, 2026....",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/suGVTuXPAQ8W16TSVdx92sAv4qWgU8Q7BT-VOet6usis,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvV2lyZXNoYXJrLTUuMC4xLUFkZHJlc3Nlcy0xNy1WdWxuZXJhYmlsaXRpZXMud2VicA"
+    },
+    {
+      "id": "at_51537387203",
+      "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+      "url": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+      "summary": "Acronis says hackers have exploited two high-severity flaws in its Backup plugin for cPanel & WHM on Linux. The flaws, tracked as CVE-2026-152070 and CVE-2026-152079, could let attackers with limited access to a vulnerable server gain higher permissions. Acronis described the attacks as limited and targeted. However, they did not say how...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sFlfmApD63AwhBb6dF0NPyjX0LyBzCicGSH4Eq2J6Kow,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvVHdvLUFjcm9uaXMtQmFja3VwLUZsYXdzLVVuZGVyLUF0dGFjay1Db3VsZC1MZXQtSGFja2Vycy1HYWluLUhpZ2hlci1BY2Nlc3MtdG8tY1BhbmVsLVNlcnZlcnMud2VicA"
+    },
+    {
+      "id": "at_51537327460",
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 13",
+      "url": "https://securityaffairs.com/206045/ai/security-affairs-ai-cybersecurity-newsletter-round-13.html",
+      "summary": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can automate tasks, analyze large amounts of data,...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51537086736",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/svEc0drXaa5gbDuQseo-7o-Qktg4l8HFFoKDgo7xCZpA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMDgvSGFja2VyX3ByaXNvbi5qcGc"
+    },
+    {
+      "id": "at_51536973904",
+      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127",
+      "url": "https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html",
+      "summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing Exploitation of CVE-2026-140097 Delivers Steganographic Rust Shellcode Loader Hidden in Embedded Chemistry...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
     {
       "id": "at_51536267509",
       "title": "Security Affairs newsletter Round 609 by Pierluigi Paganini – INTERNATIONAL EDITION",
@@ -31,7 +71,7 @@
       "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
       "summary": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The December 18 announcement, written by co-founder and Responsible Scaling Officer Sam McCandlish, targets pretraining, the first stage of building a...",
       "source": "Guru Baran via Cyber Security News",
-      "image": ""
+      "image": "https://www.inoreader.com/camo/sl4PjxGDOPI6paDST1frI3Bo8BrcZpWN7Iyci1KI2eVY,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQW50aHJvcGljLVJlc3RyaWN0cy1DbGF1ZGUtQUktUmVzZWFyY2gud2VicA"
     },
     {
       "id": "at_51533976903",
@@ -1560,46 +1600,6 @@
       "summary": "Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the internet. The company announced the results on December 16, 2026, and said all findings were going...",
       "source": "Abinaya via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sEKHbDD-9qS25UawpCK-IdiBFMzQT6KWaXmaVBTcyyLk,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpME1fT1FNVVNsZFZuZXl1dmktbVhOSGpBMnExQzhsamRUS1lhRkc0N2ltcVYtNVVQZkdlX1U4aGtsaC1hbUVXdWMzYkZ6MWNXNjhoX3BRakZkeV9BRVBOWkFEYzZ1bFhOX1RHQkhhNTJMT2MwdEJ6VDRhVnZjWlc4ZGItOEVlT0dfT2VmenFKWU9MNEdINzFOWHdxTFI2SnVXODhYbWNvS09abFVuOFpIeXNtRTNUWXN2MlJWWVNNbzF6RFUvczE2MDAvU2NyZWVuc2hvdCUyMDIwMjYtMTItMTclMjAxMTM0MTUlMjAlMjgxJTI5LndlYnA"
-    },
-    {
-      "id": "at_51506080181",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s1PMuhjJon27plXUWZvpwIc4qBAPQ8kceIXkeWsRszE0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoRW5uRTNWdkg0WXQ3LVdDaklBVnF3WjZUM0ljd3QyWXRBX1VUbUxwLVNTUVpHQnkyZThicGdwaFFOanZBdmtLRDJJTFYxZGxrMlRFcHRoQjI0T05kMXViRlZUaGhiX0drZTJQVjVFWUh0MFFOMF9Oam9OVmY3WVJ3LWNxNzVKYU51Q0EtbDVxaTJ2bFoyQ1pPVEN2Q2Z1MTJYZjFTTTBsRGtoMHo4TGhoWnoyUml6SGk5dHFQWi1hUEhEY1UvczE2MDAvdXNkZXB0LmpwZw"
-    },
-    {
-      "id": "at_51506050546",
-      "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
-      "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
-      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2022-0342 Zyxel Multiple Firewalls...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": ""
-    },
-    {
-      "id": "at_51505865288",
-      "title": "Hackers Use ARTEX AI to Hunt for Security Flaws in Corporate Networks",
-      "url": "https://cybersecuritynews.com/hackers-use-artex-ai-2/",
-      "summary": "Hackers used ARTEX, an AI-powered security testing framework, to map a victim’s internet-facing infrastructure in an incident tied to the Inception extortion operation. The December 15 disclosure links the tool to a group better known for phone-based phishing and fake corporate login pages. Investigators confirmed reconnaissance, the...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/ssAvWn2CGY-_Z0bz5OKl0TIN1lyt396PwBlVMkF2sdiY,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1Vc2UtQVJURVgtQUktdG8tSHVudC1mb3ItU2VjdXJpdHktRmxhd3MtaW4tQ29ycG9yYXRlLU5ldHdvcmtzLndlYnA"
-    },
-    {
-      "id": "at_51505678693",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and,...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sO8PD9O-7kF--51P3LAIPasVOsfM334qcAdzq6RDMB4E,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnZTh0bzh6WGVHb0tkZnJISExXSWlvU1J1WHlZNkRrZ25GSXp6WmxYWmF0bnNWcUZlY045YXJYZVRuMDNBV0ZFaG45ZEhZNjBZOVA4ejk2cTRzdEs1Q2ViN21lV3dmNjgtNDRtUmJYb1FQa3dSb1J4MGV6Q1NTakRPMFNUaWFJSjY2T1ctaDNFdXh4ZGRFczJfT3lkbTlQQnpJclIyTElsY0ZtOWw1N2ZnaEtMVTlvWWx5WFNob2xWbnh3cjgvczE2MDAvZHJ1cGFsLWFwaS5qcGc"
-    },
-    {
-      "id": "at_51505566813",
-      "title": "10 Leading Open-Source SOAR Tools for 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/10-leading-open-source-soar-tools-for-2027-power-rankings/",
-      "summary": "Commercial SOAR is powerful and, often, expensive. For teams that have the engineering talent and would rather own their automation than rent it, open-source SOAR is a genuine alternative you get transparency, control, no license fees, and the freedom to build response logic exactly as your environment demands. The 2027 open-source landscape...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/scCyQXpVztYuoTCuxl4RCWByQ9l9ZEqZJ2WSm-pvqau4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnalJJZUFUbDgwWEEzdG5tUlhGaFRSeW8xZERrOUZPTzRCcGFqaUJ0d1Ric0tqN05ac1NyQTcxeTk4Wm5RVTRZZ1MwSE1FSWRqT2c2TklQeXlfbDRydmNzeWEzU3FIZlFuNWNmNWU5Qi15c18zMl9UODZ0Y20xS1VpcG9QQTJoSmpTODFPNS1uMU5ZZENxTUEtalFJZWQyaVdhdVV3czZXOS16N0VsNmVsUzhMMU5KUHlzbDh6UFZETEl6S2MvczE2MDAvc2h1ZmZsZSUyMC53ZWJw"
     }
   ]
 }
