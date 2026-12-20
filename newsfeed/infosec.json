@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T00:58:55.367857+00:00",
+  "updatedAt": "2026-12-20T06:21:28.445121+00:00",
   "articles": [
+    {
+      "id": "at_51533976903",
+      "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
+      "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+      "summary": "A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed three attack-kit versions within seven hours. The malware hid in the Vite development server and searched for AI coding tool logins and other secrets....",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sy7OB7cvrJ1ICYw3bCzq8qDM6w5Pqfzdnlt9y0hw9JtM,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtVml0ZS1GbGF3LUV4cGxvaXRlZC10by1TdGVhbC1DbGF1ZGUtQ29kZS1Db2RleC1hbmQtQ2xvdWQtQ3JlZGVudGlhbHMud2VicA"
+    },
     {
       "id": "at_51530469642",
       "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
@@ -1592,14 +1600,6 @@
       "summary": "A Linux kernel vulnerability called Dirty Wrap lets an unprivileged user gain root access on affected systems by changing a protected file in memory without touching the copy on disk. Disclosed on December 16, 2026, CVE-2026-145930 traces back to Linux 4.20, released in 2018. Researcher Juan Agustin Niccolini reported gaining root in less than...",
       "source": "Guru Baran via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sptK6KsWKdltpHxMw8Su37uxOJCcr0rnPKa2qmQji-9Q,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvRGlydHktV3JhcC1MaW51eC1LZXJuZWwtRmxhdy53ZWJw"
-    },
-    {
-      "id": "at_51504201329",
-      "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions",
-      "url": "https://cybersecuritynews.com/critical-php-security-vulnerabilities/",
-      "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, December 17, 2026, between 14:00 and 14:30 UTC (7:30 to 8:00 p.m. IST). In its December 16 security notice, the team said the updates are part of its...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sFQnCfJuGxcakh2BE8QE1Tu9rjDXQvxNGwFzWiyP1-t4,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQ3JpdGljYWwtUEhQLVNlY3VyaXR5LVZ1bG5lcmFiaWxpdGllcy53ZWJw"
     }
   ]
 }
