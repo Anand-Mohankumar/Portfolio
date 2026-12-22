@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-22T16:47:53.028757+00:00",
+  "updatedAt": "2026-12-22T21:58:36.333783+00:00",
   "articles": [
+    {
+      "id": "at_51559488604",
+      "title": "Yazio Data Breach Impacts 26.5 Million Users",
+      "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
+      "summary": "A breach at German app Yazio exposed personal and health data of 26.5 million users, including weight, height, dietary goals and contact details. Yazio, the German company behind a calorie-counting, nutrition and intermittent fasting app, has told users that hackers broke into one of its internal data analytics systems. The attackers used stolen...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/syfgiINAqBPjt8YsUv54dcUyeTco52FxRjJDt-jEbwhI,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQwLnBuZw"
+    },
+    {
+      "id": "at_51559455866",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s0CTAhTpj-asKXVjyXeHuWyjh9uHP0a56waCWrQpOeX4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjIvRGlja2VyRGF0YS5qcGc"
+    },
+    {
+      "id": "at_51559096375",
+      "title": "Ivanti takes ITSM cloud offline following AI-assisted cyberattack",
+      "url": "https://www.scworld.com/news/ivanti-suspends-itsm-help-desk-cloud-service-after-suspicious-activity",
+      "summary": "Ivanti takes its ITSM cloud offline to contain an AI-assisted credential abuse campaign.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sToQOjU17pdVpMmaQByxBWXgdk2yUdzvNDacc_lUIqaQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDIvQWRvYmVTdG9ja18xODQxNjI3NjExX0VkaXRvcmlhbF9Vc2VfT25seS1zY2FsZWQuanBlZw"
+    },
+    {
+      "id": "at_51558674523",
+      "title": "ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns",
+      "url": "https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html",
+      "summary": "US prosecutors charge two alleged ShinyHunters members with data theft, extortion and running BreachForums, a major hacking forum. On December 21, US prosecutors put names to two members of ShinyHunters, one of the best-known hacking groups of the past few years. A grand jury indictment unsealed in the US District Court for the Western District...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51558444967",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sLWZn2Bul7ti_8ehfx7MLkMqiI2Gnbi9Fk4hgdELKdVE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjIvcm9ib3QuanBn"
+    },
+    {
+      "id": "at_51558296242",
+      "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
+      "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+      "summary": "Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between individual statistics often reveal more than the numbers themselves. Here are three ways to look beyond the headline figures, identify emerging risks,...",
+      "source": "Balaji N via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sRzGYEqmwg7TnBdtKpWikit0Vk6GHj2BBisgqMU_6sbw,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTk5ODE1MDc5YzItNC0yMDQ4eDEzNTAtMi53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51558244197",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/spgtjOPHxZFZcZZWJ1puihY-_MkkrtlC9FlwCb69KDAo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoWXNuVWFmYXpsZG5tMEt2QUNkWWExajFka0R0T21FN0VndURSaXpRVW1CS0Y0UDJyMERqYXBKdDVUQjdyR05KdUFqTi1kb1JCckJmcUVUVlhxLXhxT0hBWDZBMW9YamhZdXQ4M1Zlb2EzSU5ELVZWamJLTTNTRjdRSjJ1RlpWS3dMLVlqd2dzUTZNMW1uRzExeWRlbUNaVWdEaDBkUGR2MVRRUnNhRHBQRWRzckQ2eUVoRkFaU3RONWEtVU0vczE2MDAvd3d3LmpwZw"
+    },
+    {
+      "id": "at_51558244214",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026,...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sGWFdWxNNeh9IuLwTcF1Ln3LmSmg0QoQqLAxCDPzoAxQ,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnaG1ONDlmdWt6V1JFdlVudll5TWwybUlQSnVfM0tPOHo2MWNLWWJoZWxXOF9sNE5YM2FvZWctUTYwV0tqMElfQkRWYlkwTkJld2ZpM0hZN0xmVDZFVk5wMnRLbjF0c09OQlB6RWRnX0xnWTZTSDAzalduc19tXzZOd1o4OU8tekZkOUVNeldVSEtWcER3NFkyVlFhM2tDS281Um5UampXU3Z3a1k2d3Nvck4ySXlZSTdDQzZleVVDWEZsTGxNL3MxNjAwL21zMzY1LWRlYW1vbi5qcGc"
+    },
+    {
+      "id": "at_51558202158",
+      "title": "Energy Queensland shuts down online portals due to cyber risks",
+      "url": "https://www.scworld.com/brief/energy-queensland-shuts-down-online-portals-due-to-cyber-risks",
+      "summary": "Per PV Magazine, Queensland government-owned electricity distributors Energex and Ergon Energy Network have temporarily disabled their online portals in response to elevated global cybersecurity threats.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sUGb-FZ4roXukSCtYW19-EeqT1D0xSEVKA3cTAUCpDVc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwODI2X3NlcnZpY2VfZG93bi5qcGc"
+    },
+    {
+      "id": "at_51558202161",
+      "title": "Guitar Center discloses data breach affecting over 4 million customers",
+      "url": "https://www.scworld.com/brief/guitar-center-discloses-data-breach-affecting-over-4-million-customers",
+      "summary": "Guitar Center has disclosed a significant data breach impacting 4,372,397 individuals, resulting in the exposure of sensitive payment card and financial account information, with further coverage provided by HackRead.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sHOGmWcyMV0gNC1V65P0EI5DgVBwhOW06eXvc4Kq6xlA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxODI2X2RhdGFfYnJlYWNoLmpwZw"
+    },
+    {
+      "id": "at_51558202162",
+      "title": "US prosecutors indict alleged members of shinyhunters hacking group",
+      "url": "https://www.scworld.com/brief/us-prosecutors-indict-alleged-members-of-shinyhunters-hacking-group",
+      "summary": "Coverage from The Register indicates that two French nationals have been indicted by a U.S. grand jury for their alleged roles in the ShinyHunters cybercrime syndicate.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sAQxDb00SYaBSelZwKq3vEqxuPsM3LUTNRCTkNrAHPhI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvQWRvYmVTdG9ja18xMzYyMjQ0MjkwLXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51558202163",
+      "title": "Yazio data breach exposes information of 26 million users",
+      "url": "https://www.scworld.com/brief/yazio-data-breach-exposes-information-of-26-million-users",
+      "summary": "Yazio, a popular calorie-tracking application, recently confirmed a data breach within its internal analytics environment that exposed the personal information of more than 26 million users, as first reported by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/so9t2Cha8WQe65fBrUExG3Aja0NPbTWILy8xU0P02RPQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNzI2X2RhdGFfYnJlYWNoLmpwZw"
+    },
+    {
+      "id": "at_51558202164",
+      "title": "New research examines vulnerabilities and threat modeling in cyber-physical systems",
+      "url": "https://www.scworld.com/brief/new-research-examines-vulnerabilities-and-threat-modeling-in-cyber-physical-systems",
+      "summary": "The University of Pegaso’s Cybersecurity Observatory has released a comprehensive study analyzing the security of internet of things and operational technology systems across Europe and Italy, based on information published by Security Affairs.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/snh9N9aVMDXKdjLmyvFFQaJoqxQl-Bf9xlvHf9gVIxUY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDUvMDUwMTI0X2ludGVybmV0X29mX3RoaW5ncy5qcGc"
+    },
+    {
+      "id": "at_51557794710",
+      "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
+      "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
+      "summary": "Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named LeaderboardCoup by JFrog Security Research, pushed fake add-ons straight to the top of the directory’s...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sStf1wVSQlYwvRP6JenQtIIYRWz8o3nhMvaGVNMCiwOM,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTYyYjJjYjZjZTMtbWFsaWNpb3VzLUFJLWNvZGluZy1za2lsbHMud2VicC9GZWF0dXJlZGltYWdl"
+    },
     {
       "id": "at_51557363051",
       "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
@@ -1488,118 +1600,6 @@
       "summary": "TechCrunch reports that AdvancedMD, a cloud-based healthcare software provider, is currently managing a multi-day technical outage that has disrupted critical services for medical practitioners across the United States.",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/s7LwHUp_5WkRJSl-1aGPYgeQsuyZZm4HcJfA4MznyJXU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvMDMwNTI1X3N0ZXRob3Njb3BlLmpwZw"
-    },
-    {
-      "id": "at_51525408734",
-      "title": "APCOA UK data breach exposes personal information of Blue Badge holders",
-      "url": "https://www.scworld.com/brief/apcoa-uk-data-breach-exposes-personal-information-of-blue-badge-holders",
-      "summary": "Parking operator APCOA UK has notified customers that personal data belonging to Blue Badge holders was compromised following a cyberattack on a third-party technology supplier, as first reported by The Register.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sPiGo11J7rKlHwEEoDJQpT9gHTCNDAM0EPSjij09yv80,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvMDMyNjI1X2RhdGFfbGVhay5qcGc"
-    },
-    {
-      "id": "at_51525408736",
-      "title": "Cambridgeshire councils face service disruptions following Microsoft security incident",
-      "url": "https://www.scworld.com/brief/cambridgeshire-councils-face-service-disruptions-following-microsoft-security-incident",
-      "summary": "Three neighboring Cambridgeshire councils have experienced significant online service disruptions for over a week after taking systems offline to address a Microsoft cybersecurity incident, according to a recent report by The Register.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s6aFYKpAo_Ql_DuHLlviqA_p7Z2RCAuWHsZreRRuDC_4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTAvMTAwOTI1X3VrX2ZsYWcuanBn"
-    },
-    {
-      "id": "at_51525137722",
-      "title": "Cyberattacks on major insurers highlight growing AI threats",
-      "url": "https://www.scworld.com/news/cyberattacks-on-major-insurers-highlight-growing-ai-threats",
-      "summary": "Cyberattacks on major insurers highlight how AI is amplifying existing security weaknesses.",
-      "source": "Steve Zurier via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sFnjXfB2DewW-7d8VkA_2UFbHsllHgbXbrgUU-yaOMOE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxODI2X2luc3VyYW5jZS0xLmpwZw"
-    },
-    {
-      "id": "at_51524541476",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sBW4zaxrCLOEtnjjDFyatOuA0oyfa6mXBD6D892DgtbA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMjMvcXVlc3QuanBn"
-    },
-    {
-      "id": "at_51524315504",
-      "title": "Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers",
-      "url": "https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
-      "summary": "Govee fixes a flaw that could let hackers control Christmas lights, smart home devices and access users’ home addresses. Christmas is the time when many people decorate their homes with colorful lights, including smart lights from Govee. But a security flaw in the company’s app could have put millions of connected devices at risk. A...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/s-l_NlQZ6j5lRJw_ipjWX_IjlRKWhPqiW-MjHx3sgUFo,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTI5LnBuZw"
-    },
-    {
-      "id": "at_51524088291",
-      "title": "How to plan for the day an AI agent goes rogue",
-      "url": "https://www.scworld.com/perspective/how-to-plan-for-the-day-an-ai-agent-goes-rogue",
-      "summary": "Here’s how to set the boundaries for safer AI.",
-      "source": "James Wright via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sJZPGg2UAVYqQh2VVjw6Q8wTwTYn1oMEs7Gx5cd8SPkM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTAvMTAyMzI1X2FpX2FnZW50cy5qcGc"
-    },
-    {
-      "id": "at_51523960081",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sqHIKcK1fZBh1Vfo8KMhAHuA3fl2y5gDibrqtSFdPLqM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgvZnJlc2hib29rcy1yZWQtaGVhZGVyLmpwZw"
-    },
-    {
-      "id": "at_51523520970",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s3aTz9YCeihJ4F44TLF09i8WGdCG4c-4WirXjYDsy7ho,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgvZW5lcmd5LmpwZw"
-    },
-    {
-      "id": "at_51523448337",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/snob5aZLPU4t5uVZ0riX95qKsdBEYWHp8Qg7LoNrNlHQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTgvMXBhc3N3b3JkLmpwZw"
-    },
-    {
-      "id": "at_51523248080",
-      "title": "Help, I've been hacked! When to call a ransomware negotiator",
-      "url": "https://www.scworld.com/resource/help-ive-been-hacked-when-to-call-a-ransomware-negotiator",
-      "summary": "A ransomware negotiator can help your organization make the right decisions in tough circumstances.",
-      "source": "Paul Wagenseil via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sZH3Vz9jqiggq1Yj1yZUR-Hl3rnPGzBn2f1soaxVAi0M,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTAvQWRvYmVTdG9ja18xNzEwMDA2NTAuanBn"
-    },
-    {
-      "id": "at_51522735350",
-      "title": "CISA adds three critical vulnerabilities to its known exploited vulnerabilities catalog",
-      "url": "https://www.scworld.com/brief/cisa-adds-three-critical-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog",
-      "summary": "The Cybersecurity and Infrastructure Security Agency has added three significant security flaws affecting Ping Identity, Barracuda and Drupal to its Known Exploited Vulnerabilities catalog, based on information published by Security Affairs.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s6Oz15gW6jDqUTtPbJFiYg1QbfaXvdhaBJH7nSUIkZZg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvQ0lTQS1MYXB0b3AuanBn"
-    },
-    {
-      "id": "at_51522735352",
-      "title": "British shoppers report missing funds following gift card cyberattacks",
-      "url": "https://www.scworld.com/brief/british-shoppers-report-missing-funds-following-gift-card-cyberattacks",
-      "summary": "British shoppers are reporting missing money from gift cards following a significant cybersecurity incident involving Runa, a digital voucher provider, based on information published by Tech Radar.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/stj65btRERR2LN1p5DiG_8dO7alrCaec4OhSxLJP1YcI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTAvQWRvYmVTdG9ja18yNTYzODgzOTUuanBn"
-    },
-    {
-      "id": "at_51522735353",
-      "title": "Liverpool FC and Wimbledon among entities impacted by Yotpo data breach",
-      "url": "https://www.scworld.com/brief/liverpool-fc-and-wimbledon-among-entities-impacted-by-yotpo-data-breach",
-      "summary": "Liverpool FC fans and Wimbledon shoppers are among the thousands of customers affected by a significant data breach involving the e-commerce platform Yotpo, as first reported by The Register.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/snzL2f6sXY0bdOqkEJ6WjP8YKKtXVRk-sqO1vXibCKUM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvMTIxMDI1X29ubGluZV9zaG9wcGluZy5qcGc"
-    },
-    {
-      "id": "at_51522547101",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/spLAZY79M3IqX_SO6q1YSfpVk32eZQ7fccDZh1jZhsjs,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUDRvblB2UEtiVm43NUx5djl4QXlvUnFveVV5S0U2eGRMSDRMeDBpSzZKVXpLYlFQelo3OG91ZUN0eE1KMnl2bHl5ODQyRDkwOGtJdUUwclBtRDJTTGFFNERMS2tEdFRXdk5MR1ZTRzlaX3poa1g1dGVRcTEwMFJHbGduUmplanc4Q0hDVHU3N2phN1BMdFVSVTNJVFdkVjhfR3hMTnhzbmdpeVk0Tnd4UE9rbThGNUlhTzRjMElqbXMyLTllL3MxNjAwL2NsaWNrLmpwZw"
     }
   ]
 }
