@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T21:58:36.333783+00:00",
+  "updatedAt": "2026-12-23T02:21:58.412383+00:00",
   "articles": [
+    {
+      "id": "at_51559913077",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sJV5M1dneviWMQlm5VFNDo7HWAptZ7OF8Txksc-Shv-8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjIvc29tcG8uanBn"
+    },
+    {
+      "id": "at_51559840848",
+      "title": "Five mistaken assumptions IT managers have about system restoration and recovery",
+      "url": "https://www.scworld.com/resource/five-mistaken-assumptions-it-managers-have-about-system-restoration-and-recovery",
+      "summary": "Cyber resilience requires ditching old assumptions and folding AI infrastructure into recovery plans.",
+      "source": "Paul Wagenseil via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s4x46viSA3TS-AinwpSKkU9HzZVEK7cVzTyLPpSKAwp0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDcvMDcyMjI0X2RhdGFfY2VudGVyLmpwZw"
+    },
     {
       "id": "at_51559488604",
       "title": "Yazio Data Breach Impacts 26.5 Million Users",
@@ -15,7 +31,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s0CTAhTpj-asKXVjyXeHuWyjh9uHP0a56waCWrQpOeX4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjIvRGlja2VyRGF0YS5qcGc"
+      "image": ""
     },
     {
       "id": "at_51559096375",
@@ -111,7 +127,7 @@
       "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
       "summary": "Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named LeaderboardCoup by JFrog Security Research, pushed fake add-ons straight to the top of the directory’s...",
       "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sStf1wVSQlYwvRP6JenQtIIYRWz8o3nhMvaGVNMCiwOM,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTYyYjJjYjZjZTMtbWFsaWNpb3VzLUFJLWNvZGluZy1za2lsbHMud2VicC9GZWF0dXJlZGltYWdl"
+      "image": "https://www.inoreader.com/camo/sMKU6cNH3zB7BDH0lsjxunzmf5cSpxiZ22sBmxgRbhyU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIzLWFjMGFmNzQ4MzYtVmVyY2VsLWF0dGFjay1jaGFpbi53ZWJwL0ZlYXR1cmVkaW1hZ2U"
     },
     {
       "id": "at_51557363051",
@@ -1584,22 +1600,6 @@
       "summary": "Bleeping Computer reports that Deloitte, a major accounting and consulting firm, recently confirmed a data breach involving the payroll information of nearly 390,000 employees.",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/syEXBltZhl4CA9VdlxWXVU7NBNWkm1eQGyORAAYab7WQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTIvQWRvYmVTdG9ja181MjQ3Mzk3MTlfRWRpdG9yaWFsX1VzZV9Pbmx5LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51525682431",
-      "title": "Barracuda releases patches for actively exploited email security gateway vulnerability",
-      "url": "https://www.scworld.com/brief/barracuda-releases-patches-for-actively-exploited-email-security-gateway-vulnerability",
-      "summary": "Barracuda Networks has issued security updates to address a critical command injection vulnerability in its Email Security Gateway, which is currently being leveraged by threat actors in targeted attacks, with further coverage provided by Bleeping Computer.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/skYWIpvw1ao57GxnjQIAL-U5KPqD6NRFLYMEkWTI5mjY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDMvMDMwNTI0X3BhdGNoLmpwZw"
-    },
-    {
-      "id": "at_51525682432",
-      "title": "AdvancedMD experiences widespread system outage amid rising cyberattacks",
-      "url": "https://www.scworld.com/brief/advancedmd-experiences-widespread-system-outage-amid-rising-cyberattacks",
-      "summary": "TechCrunch reports that AdvancedMD, a cloud-based healthcare software provider, is currently managing a multi-day technical outage that has disrupted critical services for medical practitioners across the United States.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s7LwHUp_5WkRJSl-1aGPYgeQsuyZZm4HcJfA4MznyJXU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDMvMDMwNTI1X3N0ZXRob3Njb3BlLmpwZw"
     }
   ]
 }
