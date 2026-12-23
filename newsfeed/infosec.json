@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-23T17:18:25.446622+00:00",
+  "updatedAt": "2026-12-23T22:57:29.271582+00:00",
   "articles": [
+    {
+      "id": "at_51569877069",
+      "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
+      "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
+      "summary": "Anthropic says its AI scanner helped open-source maintainers fix 21,337 vulnerabilities in two months, while human review remains essential. Anthropic says maintainers patched 21,337 vulnerabilities its OSS Scanner reported in about two months. The company launched the free, opt-in tool in October to find flaws in open-source projects and suggest...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/stk2jcorlHzBQTqf6uxK6Q1N226E2x3Ir_sURzEOQ1BE,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS00My5wbmc_dz0xNDQwJnNzbD0x"
+    },
+    {
+      "id": "at_51569613535",
+      "title": "Stop worrying about rogue AI agents: Your 'bots' already have the keys",
+      "url": "https://www.scworld.com/perspective/stop-worrying-about-rogue-ai-agents-your-bots-already-have-the-keys",
+      "summary": "Three ways to rein in AI agents and other non-human identities with excessive access.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sBo1BKgSDxJ6V78LR6Y3iXDEGh-eIpjvSyv_7G97BOzE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvMDcyNDI2X2FpX2FnZW50X2FnZW50aWMuanBn"
+    },
+    {
+      "id": "at_51569320276",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/smYjn7vFX6owgAb2YSbtNaao3b7sGs3UQx1JZjn604Cs,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjMvY2FzaW8uanBn"
+    },
+    {
+      "id": "at_51569254763",
+      "title": "Critical ServiceNow bug added to CISA list of exploited vulnerabilities",
+      "url": "https://www.scworld.com/news/critical-servicenow-bug-added-to-cisa-list-of-exploited-vulnerabilities",
+      "summary": "CISA adds a critical ServiceNow AI Platform sandbox escape flaw to its exploited vulnerabilities list.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sU4efnNyNVHILGF3D_zitr-NWbUZbCEaKwfJ0vWnrEPo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvMDcyMDI2X3NlcnZpY2Vub3cuanBn"
+    },
+    {
+      "id": "at_51569254764",
+      "title": "3 ways to prevent identity-based attacks",
+      "url": "https://www.scworld.com/perspective/3-ways-to-prevent-identity-based-attacks",
+      "summary": "Attacker don't break in anymore, they log in.",
+      "source": "Andrew McKay via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sB6A8woKBNJgnrot6z2YdQbCSfuKzVu8V8gRzVX6QxBM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjczOTk0NDg2LXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51569230972",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sCMztXdAKn_kJg5gQdtFvHsIF1njOf3EkFjn8pPqBjmo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqdVp2X1Z3OFdzVTIxWExSVEFYbnQ4R0xkRGIzajlsbjlRczVHQ1BQdUxSMndRV2JlUnhob3lNaDlyQmhxWXo2NU1kX2dQVkh1Y2dWZWVDZ2stem15VjJmM2FXWGQ2Y2QyWGJBTFBJZTV4YS1DVGJkTXNCZlZ3akFlYmtVX3g0bDQ1MVh3bTAzQ2VPTkdQelVZMjRPa05xZGtEZzJ6cHh5Q0xtLTZlLXYxaF9OQzlXZG9sS3NtdkFpRE4zbC1BL3MxNjAwL29zcy1zY2FubmVyLmpwZw"
+    },
+    {
+      "id": "at_51569160350",
+      "title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+      "url": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
+      "summary": "Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited the flaws before the company released a fix. This week, the Canadian Centre for Cyber...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sY_tvrPLUk0D3eFHuFiTo-9u3KWeJnEU101AFOFbk4es,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzA1L2ltYWdlLTUucG5n"
+    },
+    {
+      "id": "at_51569084019",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s1k2meDynIEMaxdq34XlpMRFe1PMGr8H1fd1Pbn-li-c,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjMvQVVTLmpwZw"
+    },
+    {
+      "id": "at_51568394401",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sgGjaNj11ck6BzQtPoP7qq-9zbAWWYsdfBx4zvhiy5gw,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjMvdzNjLmpwZw"
+    },
+    {
+      "id": "at_51568361045",
+      "title": "Make yourself small before the holidays",
+      "url": "https://www.sophos.com/en-us/blog/make-yourself-small-before-the-holidays",
+      "summary": "What NSPM-19 means for security teams outside the federal perimeter, and what to do today, over the break, and in January",
+      "source": "via Naked Security",
+      "image": "https://www.inoreader.com/camo/saFS61OWYKDQQpPc1Ed3S8Guygay0u_hjtuVY85LwpNQ,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGU4ZTczZjJiMjA2N2UwMDQvNmIyYzExMzkxODQ2NzA3M2NlMzFiMGQ4L05TUE0xOTI2MTItR2V0dHkyMzA5ODc0MTk4LmpwZw"
+    },
+    {
+      "id": "at_51568205592",
+      "title": "Where Cyber Risks Are Rising Across 6 Industries and How SOCs Can Reduce Them",
+      "url": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
+      "summary": "Financial fraud detections more than tripled in banking and finance in 2026. Surveillance became the leading attack objective in government in the fourth quarter. In technology, ransom-related detections jumped nearly 79% in a single month. ANY.RUN’s 2026 Threat Report draws on 5.9 million sandbox analyses to show how cyber threats changed across...",
+      "source": "Balaji N via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sZ4NIMnLZSZTpjOeJzN0npnxQCSuP0GQD5Npn0qA8ITc,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIzLWVkOTg0ODdlNjctMV9iYW5rLTE1MzZ4MTI5NS5wbmcud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51567997555",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sLf6SlZKnLJqFgv8JxYPk4-T5r3NqtR7RI8xPIhBoueQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMTUvY3JlZGl0LWNhcmRzLmpwZw"
+    },
+    {
+      "id": "at_51567807243",
+      "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+      "url": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/",
+      "summary": "The Linux kernel CVE announcement list carried 552 notices on December 22 and 23, 2026, according to the supplied archive tally. Of those, 548 were listed on December 22 and four on December 23. The first day’s notices covered networking, file systems, security modules, and device drivers. The second day’s supplied entries focused on memory...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sI5iV_14_YXZOLhBC8bSgQuLbaIgXkzMmi2ydNIN5S0s,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIzLWRkZmNkOTcwNzQtNTUyLUxpbnV4LUtlcm5lbC1WdWxuZXJhYmlsaXRpZXMud2VicC9GZWF0dXJlZGltYWdl"
+    },
     {
       "id": "at_51567544524",
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -1496,110 +1600,6 @@
       "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download....",
       "source": "[email protected] (The Hacker News) via The Hacker News",
       "image": "https://www.inoreader.com/camo/sOTY9yAapNewojIcEHvQaliMIOdkGNOGW-aof7hLDOdc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoM0hXU2sxV1JRRTFTX3VhT0p5TFBZTkI2cjR6akE2UUVUeGpDYnRpUzgwOWJHOEZ5cnFqa1ZGRXRLZnVCLW12UkUzVWx2bnJRQ1V2eXVnNkZGVVlTMC12SkNGV2d1MnY3NWNFUEw1Q0U0VVVIc185ZHpPWHlHa0R2Nmo3b3lVWWRNY1k1Nm9WN3JVVVpjTWJYMlR0MGdMaFNnQXQtaUxrSlBhcVZNaXIxV3ZQbm42Ui1fV1F0T0tlV1RESW8vczE2MDAva2V5LmpwZw"
-    },
-    {
-      "id": "at_51544884613",
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-      "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sZ6PFpBRyaKX9oC5HmI8Um7vISudNWTWNGJQ2v3plUhg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8xMi9BcGFjaGUtZXhwbG9pdC1zY2FsZWQtZTE3MjQ4MzU1ODM5MTAuanBlZw"
-    },
-    {
-      "id": "at_51544810349",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": ""
-    },
-    {
-      "id": "at_51544749211",
-      "title": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
-      "url": "https://cybersecuritynews.com/frontmcp-flaw/",
-      "summary": "A high-severity flaw in FrontMCP could let someone use a valid access token issued for another application to reach protected AI tools and data. The vulnerability, tracked as CVE-2026-67532, affects FrontMCP deployments that use transparent authentication mode to verify tokens from an external identity provider. The maintainers fixed the issue...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sHJUg0a6Jd5iglazEu2BymOCWT3s6IzGcNvq32UHwwe8,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIxLTQ3OWNkYWJiNDctRnJvbnRNQ1AtRmxhdy1Db3VsZC1MZXQtSGFja2Vycy1SZXVzZS1Mb2dpbi1Ub2tlbnMtdG8tQWNjZXNzLVByb3RlY3RlZC1BSS1TZXJ2ZXJzLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51544749215",
-      "title": "Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers",
-      "url": "https://cybersecuritynews.com/mac-malware/",
-      "summary": "A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser that is already signed in, and capture webcam images or microphone audio where macOS permissions allow. It also steals passwords and wallet...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sljjia-LrS0HYcJoibzUqu9hju2qH-cREyQupDDjrCZA,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIxLWIxNDAxMjU3YWQtVHJhZGluZ1ZpZXdfX19zLW9mZmljaWFsLXNpdGUtX1NvdXJjZS0tLU1vb25sb2NrXy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51544422060",
-      "title": "Hackers Can Hide WordPress Admin Accounts to Regain Control Even After Malware Removal",
-      "url": "https://cybersecuritynews.com/wordpress-admin-accounts/",
-      "summary": "A WordPress site can pass a malware scan and still give an attacker a way back in. An unauthorized administrator account lives in the database, so removing infected files does not remove the account. If the attacker still has working credentials, they can log in again and use the same tools as a legitimate site administrator. The dashboard...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sDr6pxZZQV14gLn0_PXwEwq61AyzX7ZqPmccVaOu0y4w,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIxLTZhY2Y1MjgxOGItSGFja2Vycy1DYW4tSGlkZS1Xb3JkUHJlc3MtQWRtaW4tQWNjb3VudHMtdG8tUmVnYWluLUNvbnRyb2wtRXZlbi1BZnRlci1NYWx3YXJlLVJlbW92YWwud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51544419060",
-      "title": "IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats",
-      "url": "https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html",
-      "summary": "A new study by the University of Pegaso’s Cybersecurity Observatory examines exposed industrial devices, known vulnerabilities, threat actors and the growing role of AI in attacks against cyber-physical systems. The University of Pegaso’s Cybersecurity Observatory has published a new study examining the security of IoT and Operational Technology...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sMBJ5JgF1ZqBQWXeKzzMbZ3ApApVWOv4nwXxUgfWlNFg,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE1LzAyL0JhZFVTQi1JbmR1c3RyaWFsLVByb2Nlc3MtQ29udHJvbC5qcGc"
-    },
-    {
-      "id": "at_51544349952",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sqVTDP8GTMhjk0apiDZ5VQ7yTEHJgRwKtY0bEBuQSopY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqdHRCMm1lLUw4c3NYNHFtODl2UEZYRVE5Q19DSzZOcHJjcXVsT1JUZGNXTnB5UUg2S3JwRUUxR2FpSGpMNnI4bzh3TXJidjA3RWlDVFNrU1JQSHlET0FRaGg0NXhPbWJxUWhJVnVBdy1kYVFaak4wQWRpaF9XbTZDTGZlOS15czhnYjdyTXZJX1BhVWlYenNHMzRBRDBfU3BYODFmOVNvVkVieGVSZWZVQmI2dW9oeHlrOVIyam1jV1JNWXNzL3MxNjAwL2FuZHJvaWQtaW9zLmpwZw"
-    },
-    {
-      "id": "at_51544349969",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sgHq_BKd3qBHdmjyhhQADGWNBLJQzua4cTAHEy_t-Fl4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqRFZxT0FUeUgtVkJqUnByeTlpZ2sxU1NUNXNpRi10czVVTFZHTW1aRjYyV2trWTVralVGT1JwcU9wOFlyLWRLUjFpRWJJRkc2X0RNdE1laUZoQjVyc0x0aXNIcGh1SUJDZHJVUnV3cUotNmt4ZndRdkg4NWVCdDQ2UDJRdVh0cjg3MHctdFhqUGNYRTUyd1JNTzF0cDUxWG4tcmNZcVc4VE9ybGFBNTlmWmNCZndmVGxiV3dUejRMZlBicGMvczE2MDAvcG9zdC10b2tlbi5qcGc"
-    },
-    {
-      "id": "at_51544095651",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/skzl_50nZ83GEoGZHsWP656s6PXbp_ezKYcKf7SQ42jg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjEvRXVyb3N0YXItaGVyby5qcGc"
-    },
-    {
-      "id": "at_51544059322",
-      "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
-      "url": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
-      "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post on X, he said a simple message could set a persistent attacker in motion. His warning was about a lower barrier to sophisticated attacks, not...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sXnFQyVpVWqcsJPTBg7T-hgjRbymoCAQi5ik1z32hBx8,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIxLWJhNzc0OGU1ZDYtTWljcm9zb2Z0LUNFTy1BSS1Qb3dlcmVkLUN5YmVyYXR0YWNrcy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51543989520",
-      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-      "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sxus2s0lVdyfmqdRzAyjE6lo-CD0q1VZ3gFR31Wfe4NI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOC9yb2d1ZS1BSS1hcnRpZmljaWFsLWludGVsbGlnZW5jZS5qcGVn"
-    },
-    {
-      "id": "at_51543984813",
-      "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
-      "url": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/",
-      "summary": "A Quantum CatDV Server zero-day was exploited to create unauthorized administrator accounts and access a customer’s media management system. Quantum confirmed the incident involved a customer running CatDV Server 10.8.0. The fix is version 10.8.1 or later, but customers also need to check whether anyone created administrator accounts before the...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sfc2Rl7iY3TtI4MUUhQpZLu1mbm-T_iTB27Kvo12ilPs,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvSGFja2Vycy1FeHBsb2l0LVF1YW50dW0tQ2F0RFYtWmVyby1EYXktdG8tQ3JlYXRlLVNlY3JldC1BZG1pbmlzdHJhdG9yLUFjY291bnRzLndlYnA"
-    },
-    {
-      "id": "at_51543984818",
-      "title": "Microsoft Warns Untested Drivers Are Reaching Windows PCs, Tightens Security Rules",
-      "url": "https://cybersecuritynews.com/microsoft-untested-drivers-reaching-windows/",
-      "summary": "Microsoft says Windows drivers that skipped its certification tests are reaching consumer PCs through channels outside Windows Update. In its December 18 announcement, the company said new drivers intended for retail Windows devices must pass Hardware Lab Kit (HLK) tests and be signed through the Windows Hardware Compatibility Program (WHCP)...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s9-u-ilxu0MpQJEfpWzs0eh1iqZPAhtO9MwkjfUL-Ubs,q80,480x400,pf,b64/aHR0cHM6Ly9jeWJlcnNlY3VyaXR5bmV3cy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvTWljcm9zb2Z0LVdhcm5zLVVudGVzdGVkLURyaXZlcnMtQXJlLVJlYWNoaW5nLVdpbmRvd3MtUENzLVRpZ2h0ZW5zLVNlY3VyaXR5LVJ1bGVzLndlYnA"
     }
   ]
 }

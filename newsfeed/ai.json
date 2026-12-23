@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-23T17:18:25.566228+00:00",
+  "updatedAt": "2026-12-23T22:57:28.992908+00:00",
   "articles": [
+    {
+      "id": "at_51569847357",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "source": "Amanda Silberling via AI | TechCrunch",
+      "image": ""
+    },
+    {
+      "id": "at_51568761445",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source": "Tim Fernholz via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sWlpjXlXqB60f8K-og0JvqMfPPiXPCiPlKYH5n2XKoGc,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8wOS81MzIwMjA3MDk0MF9lYTU3MzEyYjFhX2suanBnP3Jlc2l6ZT0xNjAwLDEwNjc"
+    },
+    {
+      "id": "at_51568548709",
+      "title": "Hardening neural networks for space (5 minute read)",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/?utm_source=tldrai",
+      "summary": "Two Berkeley astronomers describe what happens to models where the hardware is hard to protect: a high-energy particle flips bits in memory and silently changes a model's weights and behavior.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sbQV1bCfwvoQYPmFJYXVAeLfeYiJyfBWN7tBgif67hnU,q80,480x400,pf,b64/aHR0cHM6Ly9iYWlyLmJlcmtlbGV5LmVkdS9zdGF0aWMvYmxvZy9oYXJkZW5pbmctaW50ZWxsaWdlbmNlL2NhcmQuanBn"
+    },
+    {
+      "id": "at_51568548714",
+      "title": "Fireworks makes Flex and Spot inference generally available (4 minute read)",
+      "url": "https://fireworks.ai/blog/flex-spot-generally-available?utm_source=tldrai",
+      "summary": "Fireworks Flex and Spot, two inference modes for background and always-on agents, feature cost cuts of up to 75% and free cached input on DeepSeek V4.1 Flash 1214 Flex.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s1DHKPxkebSiTcprK51ussTmNrd2sQjQ07SLUqSzfLzQ,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4uc2FuaXR5LmlvL2ltYWdlcy9wdjM3aTB5bi9ob3Jpem9uLzZiNTQwMjhmM2U4MDM4MDhhZWRjYzNiN2U1YTFhMDAzMzM1NTRkMzgtMTIwMHg2NzUucG5nP3Y9MjAyNi0xMi0yMlQyMSUzQTE0JTNBMjFa"
+    },
+    {
+      "id": "at_51568548717",
+      "title": "Vercel AI Gateway adds batch processing in beta (2 minute read)",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway?utm_source=tldrai",
+      "summary": "AI Gateway now handles batch processing in beta for asynchronous text jobs such as evaluations, classification, and bulk extraction.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/su7LUL1EhSFU-3o2UDtNmKg_9snmNIgXDwAO1H9af1b0,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMudmVyY2VsLmNvbS9pbWFnZS91cGxvYWQvY29udGVudGZ1bC9pbWFnZS9lNTM4MmhjdDc0c2kvY2ExNTUzYTUzOTJiMGM0MTJlOTMyNTQxL2E0YzIzOWViNzIxMmQ1NWY4ODU2NGM5ZjQwZTE1MWMyL2JhdGNoLXByb2Nlc3Npbmctb2cucG5n"
+    },
+    {
+      "id": "at_51568548721",
+      "title": "Mistral Discovery (7 minute read)",
+      "url": "https://mistral.ai/news/mistral-discovery/?utm_source=tldrai",
+      "summary": "Mistral Discovery is a research team that uses open models to tackle hard problems in physics, math, and materials science.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sW94NGs_YxBcMZnPJWN1lp4Y7ZoSd7xmXJYoM4_Eq7UI,q80,480x400,pf,b64/aHR0cHM6Ly9taXN0cmFsLmFpL2Ntcy1tZWRpYS9hcGkvbWVkaWEvZmlsZS9Tb2NpYWwlMjBwb3N0LnBuZw"
+    },
+    {
+      "id": "at_51568548725",
+      "title": "Cognition brings Devin to the iPhone and iPad (3 minute read)",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/?utm_source=tldrai",
+      "summary": "A developer can now start a coding session from a phone, get pinged when Devin needs attention, then review and merge the pull request without opening a computer.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s3ZI3PXF6axvhhpY0W_imicZP0qeNxaGMRsDVBdlotHg,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNS9TY290dC13dS1oZWFkc2hvdC1lMTc4MDA3MDIzODM0Mi5wbmc_cmVzaXplPTE2MDAsMTMzOQ"
+    },
+    {
+      "id": "at_51568548731",
+      "title": "An update on OpenAI's approach to safety cases (12 minute read)",
+      "url": "https://openai.com/index/openai-safety-cases-update?utm_source=tldrai",
+      "summary": "OpenAI has started requiring safety cases for novel research workloads since the Hugging Face incident. Every research job that involves inference must be covered by an approved safety case before it can run. The company uses a system to track model workloads across its research infrastructure that automatically enforces the requirement. Rolling out...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/shbuvCYBcPoaB6ZUJdenpBlUgIGHwu_LS0Yln-UXDvhc,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9rZnR6d2R5YXV3dDkvN3YwbW9HeDdrQnlvOFlwN0h1d21ibS8zN2IxZTk1MWQyOTAwYTJmNGVlODY1ZDBlOTdjMjMyNS9vcGVuYWktc2FmZXR5LWNhc2VzLXVwZGF0ZS1zb2NpYWwucG5nP3c9MTYwMCZoPTkwMCZmaXQ9ZmlsbA"
+    },
+    {
+      "id": "at_51568548734",
+      "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's (5 minute read)",
+      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks?utm_source=tldrai",
+      "summary": "OpenAI and Anthropic have now both published reports on how AI is changing research. The industry now has real-world data about the length of tasks that AI can accomplish inside OpenAI, Google DeepMind, and Anthropic. The data is remarkably similar between all three companies, and it is very different from traditional METR benchmarks and forecasts....",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sGxGPqR3dYfzD4m-tL3QF_8vyr88LsJD3CbK-86jOHyU,q80,480x400,pf,b64/aHR0cHM6Ly9zdWJzdGFja2Nkbi5jb20vaW1hZ2UvZmV0Y2gvJHNfIXRBb3chLHdfMTIwMCxoXzY3NSxjX2ZpbGwsZl9qcGcscV9hdXRvOmdvb2QsZmxfcHJvZ3Jlc3NpdmU6c3RlZXAsZ19hdXRvL2h0dHBzJTNBJTJGJTJGc3Vic3RhY2stcG9zdC1tZWRpYS5zMy5hbWF6b25hd3MuY29tJTJGcHVibGljJTJGaW1hZ2VzJTJGNGZjMDhlMDktZmYxNC00ZWZhLWFiYzEtZDFmNGY3MDVkNzkyXzM4NDB4MjE2MC5qcGVn"
+    },
+    {
+      "id": "at_51568548737",
+      "title": "OSS Scanner: early results and updates (5 minute read)",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026?utm_source=tldrai",
+      "summary": "Anthropic's free, opt-in OSS Scanner has enrolled 594 open-source projects since October, and maintainers have patched 21,337 issues it reported. Anthropic says models have improved at writing patches worth merging, not only at finding bugs, and points to Claude Mythos Preview as evidence that models can now chain vulnerabilities together. It ties the...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sBB8rnw1Q0t6CiGOEPwzIcLsdUkFva8jMREUv43vC78A,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMuY2xhdWRlLmNvbS9jNWIwMThmNTQyMTAyMzE1MGUwNmY0NTQwYzk0OGRkMzQ5ZGEwZThmLmpwZw"
+    },
+    {
+      "id": "at_51568548742",
+      "title": "How we got Gemini back to the frontier (6 minute read)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/?utm_source=tldrai",
+      "summary": "Google has been shipping new models at a fast clip since October. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. This post features an interview with Melvin Johnson, the VP leading Gemini post-training at Google DeepMind, where he...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sXhV-C7vSPUt9kGZvyuZNx_01l6tboaIw2n6rJkJ7Z1o,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL1Rob3VnaHRfTGVhZGVyc2hpcF9Sb3VuZHRhYmxlX09wdGlvbl8wMl8tX1VwZC53aWR0aC0xMzAwLmpwZw"
+    },
+    {
+      "id": "at_51568548744",
+      "title": "What actually drives your token cost (Sponsor)",
+      "url": "https://www.crusoe.ai/ai-tokenomics?utm_source=newsletter_sponsor&amp;utm_medium=newsletter&amp;utm_campaign=pl_both_aw_tokenomics&amp;utm_content=tldrai_header",
+      "summary": "Agents loop and call tools, so they can burn 10 to 100x more tokens than a chatbot. That makes inference economics hard to measure, especially when the real drivers sit below the surface: energy, infrastructure, software. See how Crusoe and NVIDIA collaborate to optimize every layer for better AI tokenomics. Explore the inference iceberg.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s_0j3WBzTNaVOLSc4kRsFxKecpijpGN-gaZfdhHbeWN8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuY3J1c29lLmFpL2FpLXRva2Vub21pY3Mvb2ctaW1hZ2UucG5n"
+    },
+    {
+      "id": "at_51568548747",
+      "title": "INTELLECT-5-mini: Automating Pretraining Research (12 minute read)",
+      "url": "https://www.primeintellect.ai/pretraining?utm_source=tldrai",
+      "summary": "INTELLECT-5-mini is an 87-billion-parameter language model that Prime Intellect trained from scratch in five and a half days. AI agents ran many of the experiments, and one kept the training cluster running without human help.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s_eqk26DTImHKAmJoeuLtQo4SVQWn86GdSxcFIjf-gPI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cucHJpbWVpbnRlbGxlY3QuYWkvYmxvZy9wcmV0cmFpbmluZy1pbnRlbGxlY3QtNS1taW5pL2NvdmVyLnBuZz92PWM3ODg2MmNiZTIwZA"
+    },
+    {
+      "id": "at_51568548750",
+      "title": "A Language Model Built by Hand (14 minute read)",
+      "url": "https://www.vals.ai/research/hand-built-language-model?utm_source=tldrai",
+      "summary": "A team of 200 AI agents running OpenAI's GPT-Ada wrote a 100-million-parameter language model by hand in 73 hours, with no training. The model predicts Wikipedia text better than common compression programs and aced its arithmetic tests.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sB1epQUKebohqWmiMvd5Su0iIPwmOTYZu44DO4u0ALqo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cudmFscy5haS9ibG9ncy8yMDI2LTEyLTEzLWhhbmQtYnVpbHQtbGFuZ3VhZ2UtbW9kZWwvaGVyby5naWY"
+    },
+    {
+      "id": "at_51568548754",
+      "title": "Laptop-sized open models match frontier 11 months later (2 minute read)",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap?utm_source=tldrai",
+      "summary": "Open models that fit on a 48GB MacBook Pro catch up with leading AI systems in about 11 months on average. They come closest in coding and science reasoning and lag furthest on recalling facts.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sgtTMyCmB8Vnch-9mdvqSTNltAWVDBeu8bfGBkaAgLts,q80,480x400,pf,b64/aHR0cHM6Ly9lcG9jaC5haS9hc3NldHMvaW1hZ2VzL2RhdGEtaW5zaWdodHMvbGFwdG9wLW9wZW4tbW9kZWxzLWVjaS1nYXAvdC1sYXB0b3Atb3Blbi1tb2RlbHMtZWNpLWdhcC5wbmc"
+    },
+    {
+      "id": "at_51568548757",
+      "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips (9 minute read)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI&amp;utm_source=tldrai",
+      "summary": "US export controls are forcing Chinese companies to adapt by doing more with less. The country's edge is in making technology run leaner and work harder. Chinese developers are redesigning models and training systems to run on domestic alternatives. The industry is also betting on products that don't depend on technical breakthroughs or massive training...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51568548761",
+      "title": "DeepMind puts a security agent in front of agent actions (5 minute read)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/?utm_source=tldrai",
+      "summary": "Google DeepMind shared an early assessment of a built-in oversight agent that inspects what an agent is about to do before it runs.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sJiaB42UL3rAYTpM-_4M5Hdfdse70MmolCFq9LNsIB_A,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL3JlYWxfdGltZV9zZWN1cml0eV9vdmVyc2lnaHRfYXNzZXQubWF4LTE0NDB4ODEwLnBuZw"
+    },
+    {
+      "id": "at_51568548764",
+      "title": "Claude projects can now message each other (2 minute read)",
+      "url": "https://claude.com/changelog/projects-can-message-each-other?utm_source=tldrai",
+      "summary": "On Pro, Max and Ultra plans, a Claude project can now message your other projects, a feature in beta across the Claude apps.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sPvcWT08hrMd9-TP7zKYYBkOPIZRUt3NE1eP9M6kfY6Y,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMuY2xhdWRlLmNvbS84NmZiNjczNjk1YzIzOTQ1OTY3YjgzNDQwMGI3NDY0ODI2OWY1OTk2LnBuZz9yZWN0PTAlMkM3MiUyQzM4NDAlMkMyMDE2Jnc9MTYwMCZoPTg0MCZmaXQ9Y3JvcA"
+    },
+    {
+      "id": "at_51568548766",
+      "title": "Security is the #1 blocker to deploying agents into production (Sponsor)",
+      "url": "https://info.langchain.com/guide/state-of-agent-engineering-2027/?utm_source=tldr&amp;utm_medium=paid-email&amp;utm_campaign=q4fy27_state-of-agent-eng-tldr_cv&amp;utm_content=header_security_num_1_blocker&amp;utm_term=2026-12-22_tldr",
+      "summary": "LangChain surveyed 1,100+ agent engineers and executives on how they're prioritizing engineering time and AI investments. It just published the results in the 2027 State of Agent Engineering.Here are the key findings:Security is now the top blocker to production, surpassing agent quality for the first time87% of teams run evaluations, yet only 12% are...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s_Y6bgvRtjuTFHSlXjsoBx1i8UL2YIb3EUZy49Gqtfx0,q80,480x400,pf,b64/aHR0cHM6Ly9pbmZvLmxhbmdjaGFpbi5jb20vb2ctaW1hZ2UucG5n"
+    },
+    {
+      "id": "at_51568548768",
+      "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems (4 hour read)",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/?utm_source=tldrai",
+      "summary": "Anthropic embedded two METR researchers between October 8 and December 11 to assess whether internal agents could get away with serious harm without being stopped by security and oversight measures. The researchers had access to a wide variety of internal data and the ability to inject attack trajectories into Anthropic's production end-to-end monitoring...",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51567851381",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "source": "Sarah Perez via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sdoUa5vA38xY-TOi6jFY-J68tFAYNpoMjP5ousDmbCyQ,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMi8wNi9HZXR0eUltYWdlcy0xMTg2MzY5MTI3LmpwZWc_cmVzaXplPTE2MDAsMTA2Nw"
+    },
     {
       "id": "at_51567114106",
       "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
@@ -1432,174 +1600,6 @@
       "summary": "Read more: therundownai.beehiiv.com/p/four-states-…💬0🔄0❤️0👀1051⚡ Powered by xgo.ing",
       "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
       "image": ""
-    },
-    {
-      "id": "at_51508363827",
-      "title": "Top stories in AI today: - Four states sue AI labs over safety risks - Nate’s Notebook: Who picks ...",
-      "url": "https://x.com/TheRundownAI/status/2133525195465851171",
-      "summary": "Top stories in AI today: - Four states sue AI labs over safety risks- Nate’s Notebook: Who picks your ten minutes?- Get ChatGPT to write emails that sound like you- Google splits AI from Search for schools in $1B deal💬12🔄1❤️7👀3139📊11⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": "https://www.inoreader.com/camo/sAT1m22DeFHyGOldCAFF_NChEL1t53h5EeiG4rj92ypg,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0hadk4yemZXc0FBcDdIVC5qcGc"
-    },
-    {
-      "id": "at_51505091712",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "source": "Kate Park via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sKwaQ5TYUPOyo3xEd5TELL6qe_o_gfjxIFf4fHtGhSqk,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wMS9IaWdnc2ZpZWxkLUFJLWdlbmVyYXRlZC1pbWFnZS1vZi13b21hbi13aXRoLWxpZ2h0ZW5pbmctZXllcy5wbmc_cmVzaXplPTE2MDAsMTAxMw"
-    },
-    {
-      "id": "at_51503724076",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "source": "Lucas Ropek via AI | TechCrunch",
-      "image": ""
-    },
-    {
-      "id": "at_51503403396",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "source": "Rebecca Bellan via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/scm4ONUkM0FPgpvm7HYo_Jv50Paj2QIETG-RMGTyMhdU,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOC9zYW0tYWx0bWFuLWRhcmlvLWFtb2RlaS1zcGxpdC1zY3JlZW4uanBlZz93PTEwMjE"
-    },
-    {
-      "id": "at_51502875212",
-      "title": "LAUNCHED: Meta introduced Muse Video 2 and Muse Image 2, upgraded creative models rolling out in its...",
-      "url": "https://x.com/TheRundownAI/status/2133328254111265260",
-      "summary": "LAUNCHED: Meta introduced Muse Video 2 and Muse Image 2, upgraded creative models rolling out in its Muse agent, via API, and inside Instagram and WhatsApp.Your browser does not support the video tag.🔗 View on Twitter💬3🔄0❤️11👀2821📊5⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": ""
-    },
-    {
-      "id": "at_51502300233",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "source": "Lucas Ropek via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s75fOqwng0I9E7ltnuUJoYtLi_E5Ddl8G-pZV0PnqBn8,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNi9nZW1pbmktYXBwLUdldHR5SW1hZ2VzLTIyNzYyMDQ0NzIuanBnP3c9MTAyNA"
-    },
-    {
-      "id": "at_51501885585",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "source": "Rebecca Bellan via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s__R_8JG7HgBCSEwf5PPz2EYv99M6TT7w3Iq5h2heeiY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9wcmF0ZWVrLWthdHlhbC1fWXpHUXZBU2VNay11bnNwbGFzaC5qcGc_cmVzaXplPTE2MDAsOTIz"
-    },
-    {
-      "id": "at_51501885586",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sWVxYqAd8qNOClsJHxAXf7XhdGCZuZVNycg8-uSgobbM,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS9tYXJrLXp1Y2tlcmJlcmctcmF5LWJhbnMucG5nP3Jlc2l6ZT0xNjAwLDg3MQ"
-    },
-    {
-      "id": "at_51500991367",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "source": "Lucas Ropek via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sNU6lz10ZzX81HrDHNfEiwhrZS_nEYCLB0-ZDJtTBm7Y,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMC9waHAtd2ViLWJ1Zy1wYWRsb2NrLTIzMDA3NDYxNTkuanBnP3Jlc2l6ZT0xNjAwLDEwNjc"
-    },
-    {
-      "id": "at_51500985622",
-      "title": "NEW: Google will pay $1B to settle with the FTC and give schools a Search with no AI Overviews, AI M...",
-      "url": "https://x.com/TheRundownAI/status/2133264523070996821",
-      "summary": "NEW: Google will pay $1B to settle with the FTC and give schools a Search with no AI Overviews, AI Mode or Lens.NYC Mayor Zohran Mamdani and Sen. Richard Blumenthal had accused Google of forcing AI into classrooms.In November, Google told districts to take Search with AI or switch it off for students, because the AI was too \"deeply integrated\" to pull...",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": "https://www.inoreader.com/camo/sYDeNmbRAKC7D3XuMiam_N52CGllv5StM4i5WnQ7AkN8,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0hacmdydEZYa0FFVUI0Sy5qcGc"
-    },
-    {
-      "id": "at_51500612852",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave...",
-      "source": "Stevie Bonifield via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/scmw_glEp6lZurw68Nda73Dtk76GzZ0gzQch8tc_QJ0M,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wNy8yNjg2NDBfUmF5QmFuX01ldGFfR2VuMl9BS3JhbGVzXzAwNTkuanBnP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51500612863",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does...",
-      "source": "Lauren Feiner via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/spTWGTVe9zaoRS8ho3fAK2TlBisCdR56adsU88lZOmro,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8wOS9TVEs0ODNfRURVQ0FUSU9OX0QuanBnP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51500411429",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "source": "Russell Brandom via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sph3A_f7XW7zd2Yjgs5qT9oXs_ABO1F-d09EgRKdiKHk,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9TY3JlZW5zaG90LTIwMjYtMTItMTYtYXQtMTIuMzguMTItUE0uanBnP3Jlc2l6ZT0xNjAwLDEwNzk"
-    },
-    {
-      "id": "at_51500236958",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sH8yzdknzGA2_GV2xzlPgH9HDO4A8zltQiM6k1rA7uqA,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wOC9waG90b3MtbGFwdG9wLWNvbXB1dGVycy1tb2JpbGUtZ3VhcmRpYW4uanBnP3Jlc2l6ZT0xNjAwLDEwNjc"
-    },
-    {
-      "id": "at_51499898904",
-      "title": "LAUNCHED: Google released Gemini Titanium, the company's new security-focused model with top scores ...",
-      "url": "https://x.com/TheRundownAI/status/2133233215653429608",
-      "summary": "LAUNCHED: Google released Gemini Titanium, the company's new security-focused model with top scores across offensive and defensive cybersecurity tests. The model is only open to vetted groups like allied governments, security testing firms and companies that run critical infrastructure.💬4🔄2❤️8👀3067📊5⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": "https://www.inoreader.com/camo/sPAnwa4jX29acBVN95pPHXAgby4UeqAfKT7hl25BJo38,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0hackR4TURXTUFBaVlDWS5wbmc"
-    },
-    {
-      "id": "at_51499529708",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products...",
-      "source": "Hayden Field via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sexN2p9PD2SbtyCMC1Am-2_S_O22qLwjEiqZn32egmn8,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wOS9TVEsxNTVfT1BFTl9BSV9DVmlyZ2luaWFfMl9BLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51499076649",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "source": "Rebecca Bellan via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/skiZmBRxa5GBALuIFyBiKlaZKzXHOZmavhy6Fczq0U14,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9yYW1wLWZvdW5kZXJzLmpwZz9yZXNpemU9MTYwMCwxMTc2"
-    },
-    {
-      "id": "at_51499004980",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control...",
-      "source": "Jess Weatherbed via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/s6U6rryxZF60rhbCuhS8A2Nprhh-_OhzS2XWPY9VRhTU,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMi9HZW5BSV9TZXR0aW5nX0hlcm8ucG5nP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51498886042",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "source": "Ivan Mehta via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/s2MsHDZ5I5sBVMDs56MxrdQ6_rvpTWxxlXj2acwLlVhM,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNS9tZXRhLWFwcHMtR2V0dHlJbWFnZXMtMjE2NDA0MDc5My5qcGc_dz0xMDI0"
-    },
-    {
-      "id": "at_51498001008",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "source": "Ivan Mehta via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sY1qNXmEiJi4wOwRm-ADdhAL5VyHRuH27hFVRaXiqJvM,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9BZG9iZS1HZW4tQUktUHJlZmVyZW5jZS0xMi4xNi5qcGVnP3Jlc2l6ZT0xNjAwLDcwMQ"
-    },
-    {
-      "id": "at_51497555501",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies...",
-      "source": "Robert Hart via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sSNzv7omMOrQY15cmxOqeksm443abvfrQXiRW5slKwoo,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMi9TVEs0NzBfQUlfTEFXX0NWSVJHSU5JQV9DLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
     }
   ]
 }
