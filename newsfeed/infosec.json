@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-24T17:45:24.704497+00:00",
+  "updatedAt": "2026-12-24T22:56:22.212541+00:00",
   "articles": [
+    {
+      "id": "at_51578337155",
+      "title": "CISA adds Quantum CatDV and Movable Type flaws to known exploited vulnerabilities catalog",
+      "url": "https://www.scworld.com/brief/cisa-adds-quantum-catdv-and-movable-type-flaws-to-known-exploited-vulnerabilities-catalog",
+      "summary": "As outlined in Security Affairs, the Cybersecurity and Infrastructure Security Agency has added four critical vulnerabilities to its Known Exploited Vulnerabilities catalog.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sZwWK2fT4cme64zZ5A6heSesRAEFCshgWrmWmMbFLO60,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvQWRvYmVTdG9ja180NDYxODAxNzFfRWRpdG9yaWFsX1VzZV9Pbmx5LTEuanBlZw"
+    },
+    {
+      "id": "at_51578337161",
+      "title": "When it comes to investing in cyber, it pays to know the industry",
+      "url": "https://www.scworld.com/news/when-it-comes-to-investing-in-cyber-it-pays-to-know-the-industry",
+      "summary": "Longtime cybersecurity investor Bob Ackerman welcomes all the new investment in cyber, and cautions that we need to focus more on OT security.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sqSHW0GBuFjtH4J00Q3MBXFoP_M8haTbdD22K74N52OE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNDI2X2N5YmVyc2VjdXJpdHlfb3BlcmF0aW9ucy5qcGc"
+    },
+    {
+      "id": "at_51578219926",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/srzoPnoZFV0Q8uj22BUFglzNTLlwqZDw21QZKgNwjZqo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjIvMDgvMjIvaGVhbHRoY2FyZS1jeWJlci5qcGc"
+    },
+    {
+      "id": "at_51577657086",
+      "title": "How to limit the blast radius of compromised AI agents",
+      "url": "https://www.scworld.com/perspective/how-to-limit-the-blast-radius-of-compromised-ai-agents",
+      "summary": "Here's 6 tips for handling compromised AI agents.",
+      "source": "David Balaban via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sEdHBCcOSqwfBhQOnlcGwGrdUNkjwOZK7hC0MuNu3bis,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvMTAxMjI2X2FpX2FnZW50c19kZXZvcHMuanBn"
+    },
+    {
+      "id": "at_51577657088",
+      "title": "As NemesIIS strains a stretched DFIR market, holiday incident plans need a second path to responders",
+      "url": "https://www.scworld.com/perspective/as-nemesiis-strains-a-stretched-dfir-market-holiday-incident-plans-need-a-second-path-to-responders",
+      "summary": "NemesIIS arrived while incident response firms were already turning away clients, and the holiday calendar widens the gap. Teams can settle the key questions before the break.",
+      "source": "Peter Ortiz via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/spH2_9y8YKUc-S8oR6WllTzw_SCfNkmXV56tDENj2xwY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNDI2X2N5YmVyc2VjdXJpdHlfZXhwbG9pdGF0aW9uLmpwZw"
+    },
+    {
+      "id": "at_51577534284",
+      "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
+      "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
+      "summary": "KFC Japan warns that a data breach at a cloud provider may have exposed personal information of up to 17.45 million app members. KFC Japan has disclosed a data breach involving a cloud-based analytics service run by an external provider. The incident may have exposed personal information belonging to as many as 17.45 million members of the...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sM0bLOU6JF47MIEdiXkf5bMJuL1R_ZQajoojAdZBXL9c,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQ2LXNjYWxlZC5wbmc"
+    },
     {
       "id": "at_51577189572",
       "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
@@ -27,11 +75,11 @@
     },
     {
       "id": "at_51576653966",
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted...",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups...",
       "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sJxELwDX9rli2S-r6fxFyIuZ3LjRT3xOwymdEpb1IdI0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnYk9PMm5BV0F2aEZHNk9ZSkd6WGdqRkpEU2lNZEItcU5lbHE0Mjh0VEJ1dGN5UHFYUHhzRHZqUmk5YUNhVmdKYUxRUVhxajRkeF95Wk12T0lIMV83NlV0X1U2ZExDZDN6S296d0U2XzVPZDloWTlyR2c0cnFXXzl2N2IzaEtZdzBNMDl2MTQ5ZGhDZmhVVXAyS1BoakhzZkVlSXNlMjlpanFzbmwwdFNPUzNmZ0Y1OFRkRDBLNG1GNGRUSWhXL3MxNjAwLzEwMDAxMzIxMzAucG5n"
+      "image": "https://www.inoreader.com/camo/sHhmbBGleRhbqSonw2ME8No_Yy08VwMBCcTIk_E5k66w,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0Vqel93cDZZQktNbVBGQWxjNWVZLUFSQkU4V3FoUVpmRlpiTFBENzlGLUlDd3BsZDN5b0t2ZFFMTlJpUVZpVk5uYWNjLXNweUY5ZGdIdzVTMmlUdU9OQXlEaWZIZmY1U3ZxNktZcmNHcGRvdi1kWDMtSGhhZmRIaGc0NkxwVmh3RVJON2VNUFhIWHFGVkVCdkMybUx1Q1VWMEl3c0FBeUM4QnZhb0IwT1lCSzFBYkU0NjZuQTAzMlg0dGxrYjVPL3MxNjAwL3BhcGVyY3V0LWhhY2tzLmpwZw"
     },
     {
       "id": "at_51576535131",
@@ -1552,54 +1600,6 @@
       "summary": "The U.S. Postal Service is investigating a cyberattack after a group calling itself The Cabal claimed it stole internal databases. The claim appeared on the group’s website on December 19, 2026. USPS said it knows about the incident and moved at once to investigate, contain, and fix the activity. Officials have not confirmed that any data left...",
       "source": "Guru Baran via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sJCrOrVd3voINvi3etluXxxUpNbTvRT9mIJbTiIGXLAU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTljMTg4NDIzOGUtVVNQUy1jeWJlcmF0dGFjay1pbnZlc3RpZ2F0aW9uLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51552973056",
-      "title": "US Indicts Two Alleged ShinyHunters Members and BreachForums Founders Over Cyberattacks",
-      "url": "https://cybersecuritynews.com/us-indicts-two-shinyhunters-and-breachforums-founders/",
-      "summary": "U.S. prosecutors have unsealed an indictment charging two French men with taking part in cyberattacks tied to data theft from more than 60 companies and running a version of BreachForums, an online market for stolen information. The Justice Department announced the charges on December 21, 2026, about a year after a federal grand jury in the Western...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sHLVtjRdffvWxjDJNnu5fJunUNevyKy6yRrlUEyMJdZE,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTY3NjJlZjBmODktVVMtSW5kaWN0cy1Ud28tU2hpbnlIdW50ZXJzLWFuZC1CcmVhY2hGb3J1bXMtRm91bmRlcnMud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51552808687",
-      "title": "Microsoft Adds GPT-6.3 Astra to Enterprise Copilot With New Cybersecurity Safeguards",
-      "url": "https://cybersecuritynews.com/microsoft-adds-gpt-6-3-astra-to-copilot/",
-      "summary": "Microsoft added OpenAI’s GPT-6.3 Astra to Microsoft 365 Copilot on December 17, 2026, after reviewing the model for cybersecurity risks. Eligible users can select Astra in Copilot Cowork, Word, Excel, PowerPoint, and Copilot Studio. Microsoft is rolling it out separately to Copilot Chat through Frontier, its early access program. Availability...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sN2FxpaOHVHAl9US-A-VuUA-4LGBm2TEp01RUhfF_x9Q,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLWFiM2NiY2M1ZjUtTWljcm9zb2Z0LUFkZHMtR1BULTYuMy1Bc3RyYS10by1Db3BpbG90LTEtXzFfLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51552716017",
-      "title": "Google Messages Zero-Click Flaw Could Let Strangers Execute Native Code Through RCS Attachments",
-      "url": "https://cybersecuritynews.com/google-messages-zero-click-flaw/",
-      "summary": "Google Messages Zero-Click Flaw allowed malicious RCS attachments to exploit multiple flaws and execute native code without any action from the recipient. Google fixed the attachment handling flaw and changed how Messages loads parts of its spam protection system, breaking the demonstrated attack chain. The researcher tested the full exploit...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s63U67zUFNxS8RgBuiPmGbR8f_phi_r5kBd2UXfvfp4Y,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTBlMWY4NTVjZTAtR29vZ2xlLU1lc3NhZ2VzLVplcm8tQ2xpY2stRmxhdy0xLV8xXy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51552622531",
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sCnkXJKpRK86L7UwG8QbmiG2isluWOVOFaplX85jg1Zo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpQXk1RGVRcUdVT3BHcklmcmpKd3J4YjRPcGptQl9QbWc2b3dMMnN2c21nanQ2Tm9oN19uMnAwbWVtY3dnVjRXVTVQNjFteERkdzhuck5GMmU1eFJoTzA3aG5PSU1rTDEzUFlIdDlrRGQ1ZFhSczFsUDhiVnBXWm13RkltYzM1Qm9iVDdLQWxRSVM1RWpsSnRWa0ZpYkwwd0RfcUFoN00zNEF1MDRYRzc3TXNSeE83bS1DeUUxSzVjbXF4bG1vL3MxNjAwL3NoaW5lLmpwZw"
-    },
-    {
-      "id": "at_51552571777",
-      "title": "From AI prototype to production: what NIX United discovers when auditing products created with the help of AI",
-      "url": "https://cybersecuritynews.com/from-ai-prototype-to-production-what-nix-united-discovers-when-auditing-products-created-with-the-help-of-ai/",
-      "summary": "You can create an MVP using Lovable, Cursor, or Claude Code today in a few weeks. But a working prototype doesn’t guarantee the product will withstand real load. Is it ready to process customer data, handle payments, and grow the audience? Will there be problems with security or business logic? The good news is that moving to production...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sbzyKWTSunwmJs5Ou_IyHEgekw74EYJEtp1L_H1MLGzI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqTVhXcmhGUHlIaUtuSFExUDVtVnpLRHJTNkotUzBncVN4Y3FwbFNRV3N4cXpQLVhlMENwQ19zdWFneFlBTzB6ckg0NmkteXdsbUstazNoTktOMUpzZ2JpTlgxNUNPbFFsTEsxTmVzTDZGSXZKWklzcUkzR2FRdTVNajVvOS1Vc2ZQMF96VXY2NXRuRl9qMkZzZnhPTnQxSks4bnMxNEpPY3RiZmp3TGpWR2F3VFB5LTdVVmN4YUpaR0JSclEvczE2MDAvaW1hZ2UtYTg5YmVmOWItMTAyNHgzNDMud2VicA"
-    },
-    {
-      "id": "at_51552372015",
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/shBkof4_-kUIhUyU0c-QdSiF8nQIynLtdq_Kgbx0R2Pw,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8xMS9pT1Mtc2VjdXJpdHktdnVsbmVyYWJpbGl0aWVzLmpwZw"
     }
   ]
 }
