@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-25T03:08:14.561327+00:00",
+  "updatedAt": "2026-12-25T10:35:02.133642+00:00",
   "articles": [
+    {
+      "id": "at_51580984797",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s_KDLNwzsECYGjgoTwUARpPTU83sB3gbwqGAPDXsE4uo,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpcEp2ZzlnZ2VZVW8xU1NWRFBLc3dYVVoxV1VYa0ZnaGY0clZpaXgybnhEVkNHT1JEaklPRHpKZURNR1FFWFNyZWtBZ1JYcTY4M1R5MGlFZnBaMWtDNGdZcG1Gd3U0elc4Y0xvRF81aDdaWXgyTVNqYUNYUm5BdTNRVTdORVoxUGVWRldpbnBlNkRpQk1BOGpDN185M0l5emprOHZMbnMwa1ZPdmpQLUc0RXJ4LXdhYlZ1ano3QVdYS1g3MmcvczE2MDAvaXBob25lLWRyb3AuanBn"
+    },
+    {
+      "id": "at_51580744483",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/seoArYnUbkl_tCHvDXAifcbC2M43XzMi5ivpeWGdxYhI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoZkZSSk1FQXJLREh2N2taM2lKalRIcFZqelpZWGFQbktJQUFkYkF1d2h6bHlIMzNZeHpTbndKZ1V0aVJkazZUWXJpb1RJMVlVRzdnRng3VUw3eFB4ZklqTmFxazM1RlJHNlhGU0VfNTZFSUNZOEJ0eDQzSm4xbzB3dzZKVGVQN0F1ZERRQkpKMHQ3dnZ4aTAyUktqMlRDMXdsbXVDSkhHTjNfOWJBVGhVYmVRODJkMWtYWW5idG9wUVF1RDAvczE2MDAvdGVtdXJpbjE3LmpwZw"
+    },
+    {
+      "id": "at_51580744487",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sYk3S18fmW5NIb8643zzRLVj1UYBj6LKzrkBGK63lpRw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqVkswenlZOUdTRHF4MGJpZDAtNE5TUHQyUmdoSndSdk9Nak95S1FET1ZZa0lWMFR4VXZjODZkeWRnN04tNGFqdjBtWTA3RnBZdG9tNmJxUG9NQlpJSkJIV210a2EySFREM1pyeWs4RmtVa1loa0k3cUk0UF9oemhxZ2EtRGJlMDAtelJhOG5ScW85dzgyMlZFRFR1MzM0bkM5djI5UXJGeWZlbjBzMTlWVkdRLUw2aUstWk1xT1BPRDhWakJwL3MxNjAwL2xpbnV4LWJhY2tkb29yLmpwZw"
+    },
+    {
+      "id": "at_51580099567",
+      "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
+      "url": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
+      "summary": "A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the screen. The attack was a lab demonstration. Calif did not report finding it in use against iPhone owners. Apple had already released iOS 27.3.1 on December...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sv9ol9k7e2aFpS_F03m9QdzDtRqyWDQoCxnQTnUx0JpQ,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI1LWE5ZDU4NzM2NWUtemVyby1jbGljay1BaXJEcm9wLWF0dGFjay53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
     {
       "id": "at_51579819565",
       "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
@@ -1568,38 +1600,6 @@
       "summary": "Startups are built on web apps and APIs, and those are exactly what attackers go after so a web application firewall (WAF) belongs on the roadmap sooner than most founders plan for. The startup-grade WAF is cheap or free to start, stands up in front of the apps without a security hire, and climbs as traffic and the product grow. Often the forcing-function...",
       "source": "Kavichselvan via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sjrFKA98YuETW1laAlpWynQbqISBiHY6MvQ0PKEHUavU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqTkdlRjBIeHFXcUE3bHdUc0t2MVgxRHVvNi1obUNScGdENEFsWmlfdnEtNXA0VFBqaXVsTnBIX3F5YTRUVW5wT05VcHA2TVdlUEJVUDdCVzN0Y2R6aDEwSl83N3ZrTl9RVGoxSERXYWNpek1QTVhHNzRUMXp4U0ZCQkZmdVZKckpPT3NHUXdsX0RRWXlFWjlUcjloRTBvMXd4Yk9Mc041akRmTFc3TGxOeWh1bUFPenAzWml1NENYc2lQVlUvczE2MDAvYXdzJTIwd2FmLndlYnA"
-    },
-    {
-      "id": "at_51554252315",
-      "title": "WAF Solutions for Enterprises: 10 Leading Options in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/waf-solutions-for-enterprises/",
-      "summary": "Enterprise web application firewalls protect a vast, distributed estate of web apps and APIs against a relentless stream of application-layer attacks the OWASP Top 10, credential stuffing, sophisticated bots, and API abuse at scale and without adding latency users notice. In 2027 the enterprise WAF has merged with broader web application and...",
-      "source": "Swathi via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sn0eos0hThXCUJGond2Jqx6DZMYoyXpN7jytneluS9yc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoVThEREZJc3dPY1JkLXcyaUpUTkFTdzB4RkE1ZzFyUklPTFJkNzVQQkJGLTREOF9iSjlGQ0xQM2tDZU5ZWHdIV05JSHd2ckxWcEpYODB0cF9IVFp4OU1vOUhtVlRnTXRLdU9acnMxeWhIMnVmTUtqTFRIZE5CWVZQZXZUSkVvd2R4WDBXNFY4eXRQa0ZkYTFUdnZiS1QtR0JaNFF6Sm1ZdnBIUGgyR3FIMUZfWm9lOU15ckZ4c1M5Zy1zMzVDL3MxNjAwL2ltcGVydmElMjBuZXcud2VicA"
-    },
-    {
-      "id": "at_51554252316",
-      "title": "WAF Solutions for Small Businesses: 10 Leading Options in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/waf-solutions-for-small-businesses/",
-      "summary": "A web application firewall (WAF) sits in front of a small business’s websites and APIs, filtering out the SQL injection, cross-site scripting, bot abuse, and application-layer attacks that ordinary network firewalls never see. In 2027, with so much of a small business running on web apps, SaaS, and public APIs, a WAF has moved from enterprise...",
-      "source": "Swathi via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sT9IQN8s0PGvyhEZGxMvclsVhAF1v2KpRWoij0A60Yck,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqZ3AwUi16SF84NTVVYmhNblhSdmNUWTI4dWEzbFFrNy0xN2p5UHlVb09Ed3VUZWpHVkRFUmRZdXJSdDdLWFdOYVBIRDNuVFU2X3IyMEpueG5ONGhtc1lhN01jVHRqQzF1R0xmejZvQmJaNi1QZTB3WFVvUXhSeHJzenBGazdOMWRuOTJscjEwZVc0R2ZBQng3eWl5bl9iOUJJcnRaSEVuWnZEOXg3Yk5yM0hNU0pHODFBejc3Y3B0SHlha1BUL3MxNjAwL2Nsb3VkZmxhcmUlMjB3YWYud2VicA"
-    },
-    {
-      "id": "at_51554249348",
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek.",
-      "source": "Associated Press via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sJi0oQ8mUS561Q3qISy5aXIkS0qlmZLsRWUWAn6orfLc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wOC9BSS1hc3Npc3RhbnQtY2hhdGJvdC1hcnRpZmljaWFsLWludGVsbGlnZW5jZS5qcGc"
-    },
-    {
-      "id": "at_51554159544",
-      "title": "10 Leading Firewall Solutions for Indian Businesses in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/firewall-solutions-for-indian-businesses/",
-      "summary": "Indian businesses buy firewalls under conditions that shape the decision. CERT-In directions expect organisations to log and monitor network activity and report incidents within tight windows; the Digital Personal Data Protection (DPDP) Act influences how data is handled; and the realities of local support, rupee economics, and in-country support...",
-      "source": "Swathi via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sMSKst42XBGAsqKU9-v9Zn6lbsXyXLCC5u9xquNf8QKQ,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqeEVyV1dzNjhvR1BoWURKOXY3Q0RPTkx5Y1JKX3owOTctQ0FQUGd5T2QtNFdaaWxCWWc4c0F6Z3Z4TXd1bGF0ZXc2ZElFRnZNNEZkcjN6TmFoQlpmM2FNckEweVFRRkxtenB5TEczTGFfNGlpeUVMUm56N3R6WmhLNTFlMTUtbVg4RmlLMndua3RBSDVWeGk3bkVHMzZWUDJocFJtTVNPME9NVlA2bDlrLW9FYWZfRGttVGxDS3dXaG5BaVB6L3MxNjAwL2Npc2NvJTIwZmlyZXdhbGwud2VicA"
     }
   ]
 }
