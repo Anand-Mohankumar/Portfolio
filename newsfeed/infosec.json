@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-25T17:47:02.915676+00:00",
+  "updatedAt": "2026-12-25T22:56:35.099264+00:00",
   "articles": [
+    {
+      "id": "at_51585165797",
+      "title": "From the Russian Business Network to Modern Cybercrime Empires",
+      "url": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
+      "summary": "From the Russian Business Network to Modern Cybercrime Empires: Understanding the Organizations Behind Digital Crime The Russian Business Network (RBN) was one of the earliest examples of cybercrime operating as an organized industry. Long before ransomware became a global business, RBN provided infrastructure and services used by criminals...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/s7LHameVb9nOHe1EbkvE896EyZbiKEDy7Y3gODefOTC4,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS00OC5wbmc_dz0xMDI0JnNzbD0x"
+    },
+    {
+      "id": "at_51584900388",
+      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+      "summary": "Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected. Nexi has confirmed that attackers gained unauthorized access to one of its systems and stole payment transaction data, including details linked to payment cards. The Italian payments group says the incident affects...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/szvvFTN-GTKzPGStcdKME1MHJEg0USzBd5vLG-4FcTw0,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQ3LnBuZw"
+    },
+    {
+      "id": "at_51584898520",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\"...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sFqGEOwgABFVkOktPvyH6FFGp3pNeCp2kzGgfqVqaRNs,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnQVhXRmZYUDJyOUNNNFNyZVhLa1h2RnVuQk44RHFibEhyUzN2bnJfUFRQQUUxWFRWdTVLaE5CbU51RjEtczJzelcyMmVqWG05Qko3R3FOaU5sZF82a2lYaVhfSXdLT0ppT25kbFJ6eE94MXZBUTRhZUNUa0JiRFI1RXJKUmQ4TU94c2oyaU5FWjVHMG9tTWZjMWpONVJDM3hKQ0ZWZlBtRGUwemxXX05GUWY0M08xQXhOZWlHNGlQUjg3SVp0L3MxNjAwL3dvcmRwcmVzcy1leHBsb2l0LmpwZw"
+    },
+    {
+      "id": "at_51584683012",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sCOTPUUfO_NRRmJqHzLLqsmWrWLKaqBaHmcK184dtwM8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpbndtM3k4TGZwcUs1eUJkVnJBRGxDdWNsTlc2Q01hUWdfVGhWQmxIbTRlTUJQYkdUdUljUzdSUFpHQVZBM2RHa1dnR25ZVnNmQy11OFluQmdvckVKYVk4ZW5Sa0F1ZGRRODhXMGJkbmVYZWZMVEFfYlhxdGV2RUlNMmlyYTBNd2pTSzg5a3NBRnhPV0pwUlN6S1dRMmZUSkFXdVZtN1RhdjBuMkhUU051WDdlVzBaTXlvUkVZSmhqcVo4V2svczE2MDAvQ09JTkJBU0UuanBn"
+    },
     {
       "id": "at_51584493760",
       "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
@@ -1568,38 +1600,6 @@
       "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.",
       "source": "Eduard Kovacs via SecurityWeek",
       "image": "https://www.inoreader.com/camo/s_Pp6tMIcmyuOOdDFRN2VWHUb8aaY_aEn6Xt3uaUae2Q,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNi9PcGVuQUkuanBlZw"
-    },
-    {
-      "id": "at_51555678392",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek.",
-      "source": "Associated Press via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sDHUQRjxA3b5R5pT4wyD8wFxpZpMuR2-4IvrTeOk3sQo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9BdXN0cmFsaWEuanBlZw"
-    },
-    {
-      "id": "at_51555150925",
-      "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
-      "url": "https://cybersecuritynews.com/fake-muse-apps/",
-      "summary": "Apple removed five fake Muse apps from its App Store after a security researcher found they could hijack Facebook accounts even when users completed two-factor authentication (2FA). The apps borrowed the name and logo of Meta’s Muse AI assistant to appear legitimate. Unlike a phishing page that only looks like Facebook, the sign-in page users...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sBTXqdD_JK3HQpyvuF40gJsQlT0EsAVovvcCTm7CcisA,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTg5NTNkYjNhNDMtRmFrZS1NdXNlLUFwcHMtSGlqYWNrLUZhY2Vib29rLUFjY291bnRzLUV2ZW4tQWZ0ZXItVXNlcnMtQ29tcGxldGUtVHdvLUZhY3Rvci1BdXRoZW50aWNhdGlvbi53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51555150926",
-      "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
-      "url": "https://cybersecuritynews.com/iphone-exploit-kits/",
-      "summary": "Hackers are hiding the Coruna and DarkSword iPhone exploit kits on compromised websites, gambling mirrors, and pages that look like routine verification screens. A December investigation found 871 URLs that matched browser-level signs associated with the kits. Of those, 189 had no detections from the security engines shown in the URL reports....",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sBgFIZR7f0fUZhmv3FmMHNwhjtwylnGAYO0fBzn1b0p8,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTM1MDU3ZTBmZjAtQXR0YWNrLWZsb3ctX1NvdXJjZS0tLVZpcnVzVG90YWxfLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51555139908",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sm47ov8_y8SM01vYCJixQF5bFxUD-hGNhsqpw7T5v7Y8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9OZXN0bGUuanBlZw"
     }
   ]
 }

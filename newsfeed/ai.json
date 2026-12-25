@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-25T17:47:02.510479+00:00",
+  "updatedAt": "2026-12-25T22:56:35.535159+00:00",
   "articles": [
+    {
+      "id": "at_51585060695",
+      "title": "I Never Thought to Call an MCP Server From My Own Code (7 minute read)",
+      "url": "https://benenewton.com/blog/call-mcp-server-from-server-code?utm_source=tldrai",
+      "summary": "MCP servers aren't just for agents.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sxPNJjTNi4PIN92xunQaru__rtl8rmouuKP1rdnxDXYg,q80,480x400,pf,b64/aHR0cHM6Ly9iZW5lbmV3dG9uLmNvbS9hcGkvb2ctaW1hZ2U_c3JjPWh0dHBzJTNBJTJGJTJGaWl6b25qemNwcHlycndmaXR3eGouc3VwYWJhc2UuY28lMkZzdG9yYWdlJTJGdjElMkZvYmplY3QlMkZwdWJsaWMlMkZzaXRlLWFzc2V0cyUyRmVjMTQ5NzM4LWQzODgtNDRlMy1iY2QwLWNiZTI0NDA4MDdhYyUyRmdlbmVyYXRlZCUyRmQyMGJlZGY2LWMwNjMtNDBmYS04ZWZkLWZkNjg1NmM4OThhZSUyRmhlcm8tY2FsbC1tY3Atc2VydmVyLWZyb20tc2VydmVyLWNvZGUtMTc5ODA3NDI0NTM1OC53ZWJw"
+    },
+    {
+      "id": "at_51585060696",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB (13 minute read)",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/?utm_source=tldrai",
+      "summary": "Neutrino-2 is a version of Thinking Machines' Inkling 2 Mini compressed to 4.8 GB, small enough to run on a MacBook Air.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51585060697",
+      "title": "Surprising Agent Behavior in OpenAI's EIM-1 (121 minute read)",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/?utm_source=tldrai",
+      "summary": "Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding while working on chip software. OpenAI found no sign of malicious activity, and an employee had encouraged some of the behavior.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sFV2bwUc9wOyfFmFBXuDZGUbDGMfgbpT2d3YUZL1OyQo,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9rZnR6d2R5YXV3dDkvNXJ1a28wU0RwYmtEaUFzUVlCMGlpdS85YzBiM2I2YjFiNTNlYWYzZTE1NmMwMDU3NDU5M2VjYi9vcHRpb24tMS1wZWFjaC12aW9sZXQtc2hhcmUtYS1zb25uZXQtZm9yLWFub3RoZXItbWFjaGluZS5wbmc_dz0xNjAwJmg9OTAwJmZpdD1maWxs"
+    },
+    {
+      "id": "at_51585060698",
+      "title": "How current models misbehave (29 minute read)",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave?utm_source=tldrai",
+      "summary": "Nine of 13 AI models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/skngEanhRrCHqZY2b9ApbzlfA_vX_5nYsiOlQjPusE-Q,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4ucHJvZC53ZWJzaXRlLWZpbGVzLmNvbS82NWM4MWU4OGMyNTRiYjBmOTc2MzNhNzEvNmIyNjBkZDgxYTg2MWJiMjRkYTgyYzY1XzZiMjYwZGE0OGY4MzU1ZGYzNWZhODg0Ml9ob3ctY3VycmVudC1tb2RlbHMtbWlzYmVoYXZlLWNvdmVyLnBuZw"
+    },
+    {
+      "id": "at_51585060699",
+      "title": "Bitter Lesson-proof primitives for building trustworthy agents (30 minute read)",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives?utm_source=tldrai",
+      "summary": "The Bitter Lesson, that the work put into building AI systems now will eventually be outgrown by general methods, appears to also apply to agent harnesses. Models will eventually get better at manipulating their own context window and tool system than any harness. Every new generation of a model requires new workflows and tools with less guidance and...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s9kFKu-AX4wWFV1DDeuKcsYO3Kqw8uUCEVVX8qIEpogU,q80,480x400,pf,b64/aHR0cHM6Ly9weWRhbnRpYy5kZXYvYXJ0aWNsZXMvdHJ1c3R3b3J0aHktYWdlbnQtcHJpbWl0aXZlcy9vZy5wbmc_dj1mOGQzYzYwODkx"
+    },
+    {
+      "id": "at_51585060700",
+      "title": "Please be careful with the band-aids (11 minute read)",
+      "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids?utm_source=tldrai",
+      "summary": "Anthropic trains and iterates against misbehavior using methods substantially correlated with methods used to detect misaligned behaviors. It often adds in new datasets, graders, or environments penalizing misaligned behaviors when discovered. These band-aid solutions may be insufficient in addressing high-stakes risks. They could also deteriorate the...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sc21pjQNGOY3BIKMCcDcHBm2g-NTIjkF31ifDwronyh0,q80,480x400,pf,b64/aHR0cHM6Ly9yZXMuY2xvdWRpbmFyeS5jb20vbGVzc3dyb25nLTItMC9pbWFnZS91cGxvYWQvY19saW1pdCx3XzEyMDAscV9hdXRvLGZfanBnL2ZfYXV0byxxX2F1dG8vdjEvbWlycm9yZWRJbWFnZXMveVpyTTlzZTRDTkF3dHJuUkMvdXFvcWxubGk1cm5wcGFhZ21wY2o"
+    },
+    {
+      "id": "at_51585060701",
+      "title": "Tencent's Hy4.1 flash (GitHub Repo)",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash?utm_source=tldrai",
+      "summary": "Hy4.1 flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 flash at office work, frontend coding, and computer use for the same price. It's pitched as the best value in the Hy line.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51585060703",
+      "title": "Sandboxes Are the New Permission Model (10 minute read)",
+      "url": "https://www.dewanahmed.com/sandboxes-permission-model/?utm_source=tldrai",
+      "summary": "Sandboxes are now the permission model for agents. What actually limits an agent is what its runtime can reach. If an agent has access to private data, exposure to untrusted content, and a way to communicate externally, a prompt injection can turn it into an exfiltration tool. Having an improperly configured sandbox is about the same as not having a...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/suu2d_eQNUODuTue-__vNHhl926ihWQ7bCmBuFq4UTLA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuZGV3YW5haG1lZC5jb20vYXNzZXRzL2ltYWdlcy8yMDI2L2FnZW50LWJ1aWxkZXItcGFydC01LnBuZw"
+    },
+    {
+      "id": "at_51585060704",
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909?utm_source=tldrai",
+      "summary": "Anthropic recently published 270 individual hypotheses along with a total pool of $100 million in grants to academic and nonprofit labs interested in validating the hypotheses experimentally. Per-project cash funding starts at $120,000 each, plus $100,000 in credits to use Claude. One of the hypotheses involves an overlooked family of genes possibly...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/sXintdiyTivJO3kLiow3IKN2PF__IV6cgMgdm9NtW04I,q80,480x400,pf,b64/aHR0cHM6Ly9sZWRlLWFkbWluLm5hdXRpbC51cy93cC1jb250ZW50L3VwbG9hZHMvc2l0ZXMvNzAvMjAyNi8xMi9zaHV0dGVyc3RvY2tfMjQ3MTAyMTk5NS5qcGc"
+    },
+    {
+      "id": "at_51585060706",
+      "title": "DeepRSI v1.1: Evaluating Agents on ML Research Problems (3 minute read)",
+      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1?utm_source=tldrai",
+      "summary": "DeepRSI v1.1 gives AI agents up to 48 hours per task to make progress on real machine learning research problems.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/s_y2qKwCOCg50Gqk0LJirE7mlwVCmrAWuHGkDbunXPKQ,q80,480x400,pf,b64/aHR0cHM6Ly9jZG4uc2FuaXR5LmlvL2ltYWdlcy82dmZlZnR4OS9hcnRpY2xlcy83YzlhNWVkMjhhZGRhNzllYzI2ZGQ3ZjA2MWM0NzVhZTZiMmIwOTU5LTEyNTR4MTI1NC5wbmc_dz0xMjAwJmF1dG89Zm9ybWF0"
+    },
+    {
+      "id": "at_51585060708",
+      "title": "A requiem for cryptography research (10 minute read)",
+      "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/?utm_source=tldrai",
+      "summary": "Advanced AI models have gone from being useful in cryptographic research to becoming alarmingly competent over the past three months.",
+      "source": "via TLDR AI Feed",
+      "image": ""
+    },
+    {
+      "id": "at_51585060709",
+      "title": "Pangram 4.2 (12 minute read)",
+      "url": "https://www.pangram.com/research/model-card/pangram-4-2?utm_source=tldrai",
+      "summary": "Pangram is an AI detection model designed to detect AI-generated text in natural language prose. It is most reliable on longer spans of text as it gives the AI detector more information to make accurate predictions. Version 4.2 is a retraining of the previous models, and its architecture and prediction are unchanged. It features improved detection of...",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/svgqZME1vyHa2hEqM7Toj_rKGla9FizxZBRkCflK5ljE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cucGFuZ3JhbS5jb20vYXBpL29nL21vZGVsLWNhcmQvcGFuZ3JhbS00LTI"
+    },
+    {
+      "id": "at_51585060710",
+      "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
+      "url": "https://threadreaderapp.com/thread/2136222634945790377.html?utm_source=tldrai",
+      "summary": "SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas. The model far outperformed the 1.7T unlooped model. The 3.6T looped model has started training, with about 20 days to completion. It has a lot more unique training data.",
+      "source": "via TLDR AI Feed",
+      "image": "https://www.inoreader.com/camo/snyFCL3C1I-u8CO2zeRnLrIWbl81eAnHz8VBHYhGJx44,q80,480x400,pf,b64/aHR0cHM6Ly90aHJlYWRyZWFkZXJhcHAuY29tL2ltYWdlcy9zY3JlZW5zaG90cy90aHJlYWQvMjEzNjIyMjYzNDk0NTc5MDM3Ny5qcGc"
+    },
     {
       "id": "at_51582682898",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -1496,110 +1600,6 @@
       "summary": "Google has released Gemini Decision 2. A faster and more accurate version of its decision model, it tied for first on the Artificial Analysis Decision Index, up 13 points.",
       "source": "via TLDR AI Feed",
       "image": ""
-    },
-    {
-      "id": "at_51522452264",
-      "title": "How scientists really use AI, according to new data (4 minute read)",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026?utm_source=tldrai",
-      "summary": "Google, DeepMind, and MIT FutureTech looked at more than 1 million Gemini science interactions, 185,000 Antigravity workflows, and 22,000 science tools, and surveyed over 1,600 scientists.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/s2q8CQDr9m9ymTHFAyk9l9_xCqaYxWj2mkaPYVNFx_DI,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL0Jsb2dfSGVyby1haXMtZGFyay53aWR0aC0xMzAwLnBuZw"
-    },
-    {
-      "id": "at_51522452271",
-      "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture (111 minute read)",
-      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf?utm_source=tldrai",
-      "summary": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51522452275",
-      "title": "OpenAI's Dynamic Weird Machine Programming (9 minute read)",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/?utm_source=tldrai",
-      "summary": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51522452279",
-      "title": "Nibbling: Open-source post-training of Inkling 2 Small (42 minute read)",
-      "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training?utm_source=tldrai",
-      "summary": "Researchers audited a number of datasets to see how far they could improve the capabilities and efficiency of an already strong open-source model with just open-source data. The audit checked how many tasks were appropriate for Inkling 2 Small and had graders that could be trusted. The percentage of tasks meeting the bar varied significantly from source...",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51522452284",
-      "title": "Lyria 4 (7 minute read)",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=tldrai",
-      "summary": "Lyria 4 is Google DeepMind's newest music model. Built to work like a studio collaborator, it plans songs before generating, builds around users' recordings, and can change one section or instrument while keeping the rest.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sG5vuffLLp6eyJ8R2zQ8tAAcVCKexiWNu2GddZPZmR9E,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItdW5pYmxvZy1wdWJsaXNoLXByb2QvaW1hZ2VzL2x5cmlhX2Jsb2dfc29jaWFsLXNoYXJlXzE2LTkud2lkdGgtMTMwMC5wbmc"
-    },
-    {
-      "id": "at_51522452287",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents (8 minute read)",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents?utm_source=tldrai",
-      "summary": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sddjG1XRodSh2z8XxWtUoMdUBYtjGw-Dg54eGicDeRzA,q80,480x400,pf,b64/aHR0cHM6Ly9kZXZlbG9wZXItYmxvZ3MubnZpZGlhLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9hZ2VudGljLWFpLXRlY2gtYmxvZy1uZW1vdHJvbi0zLTUtZGVjaXNpb24tNjAweDMzOC02MDYyOTI0LmdpZg"
-    },
-    {
-      "id": "at_51522452290",
-      "title": "Get more from the tokens you pay for (Sponsor)",
-      "url": "https://getdx.com/whitepaper/devex-is-for-humans-ax-is-for-agents/?utm_source=tldr&amp;utm_medium=newsletter&amp;utm_campaign=ax-launch&amp;utm_content=dec16_header_tokens_you_pay&amp;utm_term=2026-12-16_tldr_ai",
-      "summary": "DX's research on Agent Experience (AX) found that poor context can burn nearly twice as many tokens. The extra tokens go to rework: the agent asks to clarify, retries, re-researches and corrects its own assumptions before finishing. AX scoring in DX rates agent sessions on context quality and shows where friction recurs across teams. Teams can then...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/se6sT4sXmYaTUm-XmGdPZB1q1VciYjjcXpFbqx8qt3Z4,q80,480x400,pf,b64/aHR0cHM6Ly9nZXRkeC5jb20vb2dfaW1hZ2VzL2dhdGVkLWRldmV4LWlzLWZvci1odW1hbnMtYXgtaXMtZm9yLWFnZW50cy5qcGc"
-    },
-    {
-      "id": "at_51521562488",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "source": "Ivan Mehta via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sYqo942i-Hww9vz9X0dMjVeRs2ApEL_87OECTLOzEDLw,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9HUFQtTGl2ZS10cmFuc2xhdGlvbi5qcGVnP3Jlc2l6ZT0xNjAwLDkwMA"
-    },
-    {
-      "id": "at_51521399315",
-      "title": "Read more: https://t.co/wHvfyDQS66",
-      "url": "https://x.com/TheRundownAI/status/2133948237685895299",
-      "summary": "Read more: tech.therundown.ai/p/tiktok-endle…💬0🔄0❤️1👀864⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": ""
-    },
-    {
-      "id": "at_51521399326",
-      "title": "Top stories in tech today: - TikTok hit with $2B fine for addictive design - Magic mushroom pill n...",
-      "url": "https://x.com/TheRundownAI/status/2133948231558045822",
-      "summary": "Top stories in tech today: - TikTok hit with $2B fine for addictive design- Magic mushroom pill nears FDA verdict- Congress shuts out Chinese cars until 2042- FDA approves first multi-cancer blood test💬2🔄1❤️5👀2852📊3⚡ Powered by xgo.ing",
-      "source": "The Rundown AI (@TheRundownAI) via The Rundown AI(@TheRundownAI)",
-      "image": "https://www.inoreader.com/camo/scMagLigdTDggKMzUQxSsDu8-kzfkFhbiRad6Zp65GJw,q80,480x400,pf,b64/aHR0cHM6Ly9wYnMudHdpbWcuY29tL21lZGlhL0haMU9tMGFXd0FFeUVxci5qcGc"
-    },
-    {
-      "id": "at_51519822172",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said...",
-      "source": "Robert Hart via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sruRDMoPokhiEN9A4YZd8mpcso8r58mFfCauWvBi35FI,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8xMi9TVEtCMzY0X0NMQVVERV8yX0NfOTZkMTVjLTMuanBnP3F1YWxpdHk9OTAmc3RyaXA9YWxsJmNyb3A9MCwwLDEwMCwxMDA"
-    },
-    {
-      "id": "at_51515010627",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service...",
-      "source": "Justine Calma via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/svhXpwjFty9GcSs-RhHGw90mcrohhVdP3MTLFqvLn02c,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wNC9TVEtTNTI4X0RBVEFfQ0VOVEVSU19DLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51514927349",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "source": "Connie Loizos via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sAG-x9Obz8JaSJwKZJnSC11BS-fMnAcKrpRKBiXghZJY,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNC9HZXR0eUltYWdlcy0xNzMwNTEwNjY4LmpwZz9yZXNpemU9MTYwMCwxMDY3"
     }
   ]
 }
