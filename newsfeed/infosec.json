@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-24T22:56:22.212541+00:00",
+  "updatedAt": "2026-12-25T03:08:14.561327+00:00",
   "articles": [
+    {
+      "id": "at_51579819565",
+      "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
+      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/",
+      "summary": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. Debian removed the backdoor...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s2TcOqNKGxCxYly439p1fnZXiAMh0UtcwHqIZ_yKfV0c,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI1LTFjNTM3ZDMwZWUtRGViaWFuLUFuYWNyb24tYmFja2Rvb3Iud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51579777055",
+      "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+      "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+      "summary": "Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration. NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the personal information of approximately 1.1 million...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/smKpj2Lfz86Yf7xPzWXsyiKgmpQaq0LKSe0KTU11lKfE,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE2LzA2L0N5YmVyc2VjdXJpdHktU2luZ2Fwb3JlLmpwZw"
+    },
+    {
+      "id": "at_51579123140",
+      "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
+      "url": "https://www.scworld.com/brief/coordinated-campaign-targets-artificial-intelligence-infrastructure-via-hugging-face",
+      "summary": "Artificial intelligence infrastructure is currently the target of a coordinated campaign that leverages malicious Hugging Face repositories to probe for vulnerabilities, based on information published by The Hacker News.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s2inF_757uUSK_jqmCsTZQTvFe3r0q24yqzq05YlonUw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvQWRvYmVTdG9ja182Njc4MzE2NTBfRWRpdG9yaWFsX1VzZV9Pbmx5LmpwZw"
+    },
+    {
+      "id": "at_51579123151",
+      "title": "MongoDB addresses critical authentication bypass vulnerability in Ops Manager",
+      "url": "https://www.scworld.com/brief/mongodb-addresses-critical-authentication-bypass-vulnerability-in-ops-manager",
+      "summary": "As noted by Bleeping Computer, MongoDB has issued a warning regarding a critical vulnerability in its Ops Manager platform that could allow unauthorized users to reset passwords for administrative accounts.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sgaE6WjbF-kux3aYankFrT05ean6hf0n0UxzP-LJ_mes,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvQWRvYmVTdG9ja18yMDQzODYyMzIxLXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51579123154",
+      "title": "Researchers identify security vulnerabilities in Anthropic agent monitoring systems",
+      "url": "https://www.scworld.com/brief/researchers-identify-security-vulnerabilities-in-anthropic-agent-monitoring-systems",
+      "summary": "IT Pro disclosed that AI researchers have raised significant concerns regarding the ability of Anthropic to contain rogue agents following a detailed investigation into the company's internal monitoring infrastructure.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sAE6z5C_qtEmj8EwmBHwRQK0FtliWUSbl-_78KhkVcZM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvQWRvYmVTdG9ja18xOTI1ODY1NTM1X0VkaXRvcmlhbF9Vc2VfT25seS5qcGc"
+    },
+    {
+      "id": "at_51579123158",
+      "title": "Malicious chrome extensions target rust players to steal steam inventory",
+      "url": "https://www.scworld.com/brief/malicious-chrome-extensions-target-rust-players-to-steal-steam-inventory",
+      "summary": "Six malicious Google Chrome extensions masquerading as companion tools for the video game Rust are actively stealing Steam session cookies and manipulating trade processes to compromise user inventories, based on information published by Cyber Insider.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/siM-uV0e4ftttLOejwwwR3Uzt4dzujtu41Ygd9sdtbYM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDUvQWRvYmVTdG9ja18yODgwNjgyODhfRWRpdG9yaWFsX1VzZV9Pbmx5LmpwZw"
+    },
+    {
+      "id": "at_51579123159",
+      "title": "PaperCut warns of AI-driven attacks on print management servers",
+      "url": "https://www.scworld.com/brief/papercut-warns-of-ai-driven-attacks-on-print-management-servers",
+      "summary": "Per Bleeping Computer, printing software company PaperCut is warning that threat actors are utilizing artificial intelligence to exploit complex vulnerability chains within its internet-facing NG and MF servers.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/svWjlsmV5MliKMOe0uwuxBqfDktfy4rNqaUbQNUHjPOU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDkvQWRvYmVTdG9ja180ODM0NzI3NjkuanBn"
+    },
+    {
+      "id": "at_51579123161",
+      "title": "Singapore health provider reports data breach affecting 1.1 million people",
+      "url": "https://www.scworld.com/brief/singapore-health-provider-reports-data-breach-affecting-1-1-million-people",
+      "summary": "National Healthcare Group Health in Singapore has disclosed a significant data breach impacting approximately 1.1 million individuals, with officials suggesting that threat actors may have utilized artificial intelligence tools to exploit system vulnerabilities, as first reported by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/seJtTqFs13fUBH3orByto4hlAuEpUkckwQm6vJmd_Fuw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvMDgyOF9tZWRpY2FsX3ByaXZhY3kuanBn"
+    },
+    {
+      "id": "at_51578883068",
+      "title": "Researchers uncover fake gift card balance checkers",
+      "url": "https://www.scworld.com/brief/researchers-uncover-fake-gift-card-balance-checkers",
+      "summary": "As detailed in Tech Radar, security researchers have identified a widespread phishing campaign involving fraudulent websites that impersonate major retailers to steal gift card credentials.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sQR4yUqjNktlkOHxyg2LS-hgjYLfBX0kTCeXTJklnN4w,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvQWRvYmVTdG9ja18xOTY2OTk2MTk3LmpwZw"
+    },
+    {
+      "id": "at_51578883071",
+      "title": "SIM swapping attack targets business owner",
+      "url": "https://www.scworld.com/brief/sim-swapping-attack-targets-business-owner",
+      "summary": "SIM swapping remains a significant security risk for individuals and business owners, as demonstrated by a recent incident involving the founder of InfoLobby, according to a recent report by The Register.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/srFIgyGD3Ad_pLGLFMOSe-bUTriUnbt5GJLgZwG_hJLE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTAvMTAwODI0X21vYmlsZV9waG9uZS5qcGc"
+    },
+    {
+      "id": "at_51578883072",
+      "title": "IKEA and other major brands confirm data breach via third-party provider Yotpo",
+      "url": "https://www.scworld.com/brief/ikea-and-other-major-brands-confirm-data-breach-via-third-party-provider-yotpo",
+      "summary": "Per Tech Radar, IKEA has confirmed a data security incident involving its customer review provider, Yotpo, which resulted in the exposure of personal information.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/stTB1yJs-iBOCl83nfICgSJGBCBgKxxxvTDuunSWpXr4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvaWtlYS1waXhhYmF5LmpwZw"
+    },
     {
       "id": "at_51578337155",
       "title": "CISA adds Quantum CatDV and Movable Type flaws to known exploited vulnerabilities catalog",
@@ -1512,94 +1600,6 @@
       "summary": "Indian businesses buy firewalls under conditions that shape the decision. CERT-In directions expect organisations to log and monitor network activity and report incidents within tight windows; the Digital Personal Data Protection (DPDP) Act influences how data is handled; and the realities of local support, rupee economics, and in-country support...",
       "source": "Swathi via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sMSKst42XBGAsqKU9-v9Zn6lbsXyXLCC5u9xquNf8QKQ,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqeEVyV1dzNjhvR1BoWURKOXY3Q0RPTkx5Y1JKX3owOTctQ0FQUGd5T2QtNFdaaWxCWWc4c0F6Z3Z4TXd1bGF0ZXc2ZElFRnZNNEZkcjN6TmFoQlpmM2FNckEweVFRRkxtenB5TEczTGFfNGlpeUVMUm56N3R6WmhLNTFlMTUtbVg4RmlLMndua3RBSDVWeGk3bkVHMzZWUDJocFJtTVNPME9NVlA2bDlrLW9FYWZfRGttVGxDS3dXaG5BaVB6L3MxNjAwL2Npc2NvJTIwZmlyZXdhbGwud2VicA"
-    },
-    {
-      "id": "at_51554159548",
-      "title": "10 Firewall Solutions Compared on Pricing & Value in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/",
-      "summary": "Firewall pricing resists a clean comparison. Vendors bundle the appliance with multi-year security-service subscriptions intrusion prevention, web filtering, threat intelligence, sandboxing and the licensing stack, not the hardware, is usually where the real cost lives. Add managed options, support tiers, and term discounts, and two firewalls...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/seND3K-7S8qeUZtxxA2O257_kHLkZS0xgPZvrXxLSMdU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqbE4xMFU4VDVEVE5IR1ktVXVMUkltckNIcFNnNjFkU0R3ZFc0cUtFRmVjczQ0VENmUTVuSHl6bXdRLWhzY0x0dWlfUUF0Rm5BMmlEeFNKMGxDVy0wdURhVDAwdnY5YVdObEhycS1SakRWRGlNZTlBTWdQWEU3VXJxX3A4UWw1Y0FKWlNPaE1xSmdQb1pvamNqOFJsaTdQT0JQUXA3ZFEwNXZDbHFYTDJ5OUg4Q0VjNWVQcXFiOU5JTFJhbzQvczE2MDAvc29waG9zJTIwJTIwKDEpLndlYnA"
-    },
-    {
-      "id": "at_51554059703",
-      "title": "Sorry Ransomware Exploits NemesIIS Vulnerability to Encrypt Windows Server Files",
-      "url": "https://cybersecuritynews.com/sorry-ransomware/",
-      "summary": "Attackers exploited the critical NemesIIS vulnerability to deploy Sorry ransomware on an internet-facing Windows Server running Microsoft Internet Information Services (IIS). The intrusion unfolded in four waves on December 12 and 13, 2026. The attackers used a legitimate Microsoft build tool to run the ransomware in memory. The malware targeted...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sIlRuSax3xLy9WefqMBhuWKHCFyP3RbuxnaTfHNeeO6g,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTY5NzRmYjUyM2QtQXR0YWNrLWNoYWluLV9Tb3VyY2UtLS1TZXFyaXRlXy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51553779132",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sAcPZYf5bjQVKkr8xeQXqWe1vhfqpszrObApf9otkPzI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMDMvYXBwbGUuanBn"
-    },
-    {
-      "id": "at_51553636836",
-      "title": "Open-Source Toolkit AIBeat Tackles AI Agent Runtime Risks With Sandbox Command and File Forensics",
-      "url": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
-      "summary": "Pre-deployment security testing of enterprise AI systems is exposing a growing blind spot: an AI agent can return a policy-compliant chat reply while quietly leaking secrets or executing unauthorized actions in the background. Two representative pre-release evaluation scenarios show how conventional text-based checks miss runtime failures. ...",
-      "source": "Balaji N via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s_U-dZ1Q_zSiP2RUD-OA5na2INUei8LOG7XpWLJnvCpU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTE5MGUwY2JmMWQtMDJfRmlnMV9Qcm9tcHRCZWF0X1Bvc3RTYWxlc19TdXBwb3J0X1Rlc3RfUmVjb3JkLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51553623780",
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/s_gustrRWjdB4ibh-QOYyLwRQhhOXgJvmS0qbe3_3Wl4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wMi9JdmFudGktUmlza3MtRXhwbG9pdHMuanBn"
-    },
-    {
-      "id": "at_51553577670",
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sMzkqZBWz86sIr7sUe0r1rXY88OZjm3WIdnXn_fcuxR0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUVp5bi1odTBmcmtCQnBsNmZsRGpoME1ET3lrSWVBYTJVNzhIdFlzeTJIZkdoNkNpdzhVSGhPQ2h3UElRbWt0VmhqaThUNE1VbzNaa3hRWXR6bHp4RTZuenRMbFZGZUItNVEwVmxzM1NJYy1MMXZjTGgzaUJvbEw2NzZaOFlqb0ZESWlVVGRyUk16dk9mdVo0eEJEM0NXY0JrRDhMVmFMS21oVUt6dmVhWXJpZTl5X2JfM19lLWt3TE4zd28vczE2MDAvb3BlbndydC1oYWNrLmpwZw"
-    },
-    {
-      "id": "at_51553555661",
-      "title": "CyberStrikeAI-Linked Hackers Access ISP Subscriber Records and Plant Web Shells in 13 Minutes",
-      "url": "https://cybersecuritynews.com/cyberstrikeai-linked-hackers/",
-      "summary": "Hackers who broke into an internet service provider (ISP) queried subscriber records within about seven minutes of the first command investigators recovered. By the 13-minute mark, they had planted malicious PHP scripts on three more servers. The intrusion began on a Linux server running a custom, internet-facing PHP application, putting a public...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sh9f3DKwvWYGV-duyJCh147J7G2b7CQQRHCYTbUzDccM,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLWI0OGVhMGRkOWMtQ3liZXJTdHJpa2VBSS1MaW5rZWQtSGFja2Vycy1BY2Nlc3MtSVNQLVN1YnNjcmliZXItUmVjb3Jkcy1hbmQtUGxhbnQtV2ViLVNoZWxscy1pbi0xMy1NaW51dGVzLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51553381080",
-      "title": "Yubico Introduces Post-Quantum YubiKey to Prepare for Emerging Encryption Threats",
-      "url": "https://cybersecuritynews.com/yubico-introduces-post-quantum-yubikey/",
-      "summary": "Yubico has launched a public beta of its next-generation YubiKey, supporting two U.S. post-quantum standards and allowing developers to test quantum-resistant passkeys and certificates alongside existing phishing-resistant logins. The Yubico beta program opened on November 3, 2026. The device is for testing and evaluation only, not production...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sACFt0c-HG6jQEilCGMskNR80kBz9Wth669YDjR8vB14,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTlmYTMzNGVmMzUtWXViaWNvLUludHJvZHVjZXMtUG9zdC1RdWFudHVtLVl1YmlLZXktdG8tUHJlcGFyZS1mb3ItRW1lcmdpbmctRW5jcnlwdGlvbi1UaHJlYXRzLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51553303755",
-      "title": "Hackers Use Fake LastPass Alerts to Steal Master Passwords and Bypass MFA in Real Time",
-      "url": "https://cybersecuritynews.com/hackers-use-fake-lastpass-alerts/",
-      "summary": "Hackers are impersonating LastPass in fake account security alerts designed to steal master passwords and one-time verification codes. The phishing campaign, tracked as LimoLane, began around December 16, 2026. Its emails claim that someone requested emergency vault access, started account recovery, or changed an authenticator setting. Each...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/spx_TMrP3-3XMF85LF-uW6V3ZTtBzKIdy2BmdleeeTRI,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLWE1MmNkN2JmMTAtT25lLXJlcG9ydGVkLXBoaXNoaW5nLWVtYWlsLV9Tb3VyY2UtLS1MYXN0UGFzc18ud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51553248086",
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sGuRKyVLmeW7nRJm6BSkszefniJJEJ6BGEudCye4nIXM,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjIvSGFja2Vycy5qcGc"
-    },
-    {
-      "id": "at_51553223796",
-      "title": "USPS Investigating Cyberattack After Hackers Claimed to Have Stolen Internal Databases",
-      "url": "https://cybersecuritynews.com/usps-cyberattack-data-breach/",
-      "summary": "The U.S. Postal Service is investigating a cyberattack after a group calling itself The Cabal claimed it stole internal databases. The claim appeared on the group’s website on December 19, 2026. USPS said it knows about the incident and moved at once to investigate, contain, and fix the activity. Officials have not confirmed that any data left...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sJCrOrVd3voINvi3etluXxxUpNbTvRT9mIJbTiIGXLAU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTljMTg4NDIzOGUtVVNQUy1jeWJlcmF0dGFjay1pbnZlc3RpZ2F0aW9uLndlYnAvRmVhdHVyZWRpbWFnZQ"
     }
   ]
 }
