@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-25T10:35:02.133642+00:00",
+  "updatedAt": "2026-12-25T17:47:02.915676+00:00",
   "articles": [
+    {
+      "id": "at_51584493760",
+      "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
+      "url": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
+      "summary": "Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When precious metal prices climb, every extra micron of plating on a part that does not need it turns directly into lost margin. That...",
+      "source": "Sweta Bose via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sCA-ZnlqoeTtC_lr8yfewaOHVlBnP9tC3H1zReu_HV4E,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI0LWVmMzhkZmJmZmQtU2VsZWN0aXZlLVJlZWwtdG8tUmVlbC1FbGVjdHJvcGxhdGluZy1DdXRzLU1ldGFsLUNvc3RzLndlYnAvRmVhdHVyZWRpbWFnZQ"
+    },
+    {
+      "id": "at_51584344157",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/soY91MNb7UyyZ2m9ombDLDWRjjvbrAWhWfOGQWgPtil8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnNF91TEZWYmpwNlAyOVhzTUFWdDBfUjRmeTFHR0l5Ukc5YTlBMmhGYnNLbVdCVDJObnhuc0s4el9ocEttSFZLRUhVcHkwOW95MDQtc0ViRWwxVHAxWmhaNEdCQ293LU1SVGlMc1pVTXV2NE5fX2dmeXVWN0xrRTFDemtIZ09odkpxQXRNNjRuNjVHR054Y3hiVklsTkpQaFQtYnYzT3JyVUdKOVUxeDA0WnFlaG53RmpIVVByaHY5QUpBUlkvczE2MDAvYWRtaW5lci5qcGc"
+    },
+    {
+      "id": "at_51583827044",
+      "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
+      "url": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+      "summary": "Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure. The agency’s incident notice said the records may also contain national identification numbers...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sBUpFI1vDpycffNYbblfOkhMhRDZSHbdtc24y3EvlqUY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI1LTkzMzBmMmU2NGMtTXluYXBvcnRhbC1CcmVhY2gtRXhwb3NlZC53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51583801596",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sMaJYn1Wz21PVjSNfZtVHrhGHS4Lkcru2yHRFOu3UnZE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjUvbWFsaWNpb3VzLWxpbnV4LmpwZw"
+    },
+    {
+      "id": "at_51583647644",
+      "title": "ServiceNow patches critical zero-day vulnerability in AI platform",
+      "url": "https://www.scworld.com/brief/servicenow-patches-critical-zero-day-vulnerability-in-ai-platform",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sWvYzZ2I-KpsdbYJwDR9ARvUgqxtWUmZn5XgUrw-QnFU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTgzMjAwMDE3LXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51583647648",
+      "title": "Researchers explore human-centric alignment to improve AI security",
+      "url": "https://www.scworld.com/brief/researchers-explore-human-centric-alignment-to-improve-ai-security",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/seFqc8woPeHcrWgqOlyZ-b2Y7AjVlT2mEqFs11VdiseI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTc1MTc5MjMxLTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51583647649",
+      "title": "AI advancements and cybersecurity risks dominate year-end tech landscape",
+      "url": "https://www.scworld.com/brief/artificial-intelligence-advancements-and-cybersecurity-risks-dominate-year-end-tech-landscape",
+      "summary": "",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sGdjbtTRNIdQ_V-ktYWMBAdC8s0kAK644tPJCIv9A6TE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjY0NDYwODMwLTEtc2NhbGVkLmpwZWc"
+    },
+    {
+      "id": "at_51583563508",
+      "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+      "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+      "summary": "PaperCut urges customers to disconnect internet-facing servers as it prepares security fixes for AI-assisted attacks due on December 29. PaperCut is telling customers to pull their servers off the internet before the holidays, five days before it will release the fix. The company announced that security updates for PaperCut NG/MF 26.0.8 and...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sbDLvlGBRJpRVRJyFt537lPjQLgiTmRL-3Rl-g-_obUE,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIzLzA4L1BhcGVyQ3V0LUxvZ290eXBlLnBuZw"
+    },
+    {
+      "id": "at_51582962447",
+      "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+      "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+      "summary": "Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 million KFC app members. That figure describes the scope of the investigation, not the number of people...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sYvHIISxy4r0VLYyuHUtFtAwVqEY-RRcs4lPQrs4CB_c,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI1LTgyOGUwMmQ1OWYtS0ZDLUphcGFuLURhdGEtQnJlYWNoLndlYnAvRmVhdHVyZWRpbWFnZQ"
+    },
+    {
+      "id": "at_51582909648",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek.",
+      "source": "SecurityWeek News via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51582234767",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s7zLrW9oVNUyt1NUC0i9a_qDyO7dsud4BzOFSr83aDdE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpR2N3RHhiNlFXc1AyLUhnV2VDOG9jZGEyMjRyMzhKSk5KRXk1NGU5cWhXT0VjeUZ5V1VRbHppWV9KbndiU0tGTWhELV9TWm11aEdmNHBaUmtfejFFR2JvZUZkR3B0VkxiNG1iYUgtTkEtVHNscF9qRFNyS3F5X0czVzJOMmt3cWtXWjZhdmpkdzVLUmpNR3lpNFpVRkVtWDJWTWZERTFzTWFpWGl6UUI4Z3ZRMG0zNXpnSEFGSFNudEh1Z0p3L3MxNjAwL2Nocm9tZS1wYXNzd29yZHMuanBn"
+    },
+    {
+      "id": "at_51582234779",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL,...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sgMKBiliPmG4_9AYrRRP_k3EUZFxJ2DVqFppkMTAveZY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnZmZRUGZTUUpUUkpGYVRZQzc2U0VqVW5BTzVVNXBTT29vREF6Y005bFZEcGM0TlIxZExuTEZ0MWpVVzF5R3ZDdW1QVDB3TjB0enloNDBFcjVYNEM4UHM5TmFhTGJPOE14TVpqODBKX1BYUHM1Ym5kcENhLUtxaU9Dc3VzbzdmSGtVQjkyZnNLZk84aVR3QXJ1WGl4UHJaTjlnOW1NWWJVdlFUTkRObkdPbTRSbmJWdDc0SGZuaVZEQUpVc28vczE2MDAvd29sZnNzbC5qcGc"
+    },
     {
       "id": "at_51580984797",
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -1504,102 +1600,6 @@
       "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
       "source": "Ionut Arghire via SecurityWeek",
       "image": "https://www.inoreader.com/camo/sm47ov8_y8SM01vYCJixQF5bFxUD-hGNhsqpw7T5v7Y8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9OZXN0bGUuanBlZw"
-    },
-    {
-      "id": "at_51555048348",
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/s8u1RinROOlE8_dkwNFsPVozcWn75LiGZUC31rZ1wcmY,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNS9oZWFsdGhjYXJlLW1lZGljYWwtZGF0YS1icmVhY2gtLmpwZWc"
-    },
-    {
-      "id": "at_51555041864",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s6x1MoaLsUNKhHY4y7TLsNZq887fxiSkzbSZfzjA9lfQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTEvMzAvUHJpc29uLW1hbi5qcGc"
-    },
-    {
-      "id": "at_51554982960",
-      "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
-      "url": "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html",
-      "summary": "Apple fixes an exploited iPhone zero-day, a serious TLS certificate validation flaw and a recurring Private Relay IP leak. Apple released new versions of iOS and iPadOS to address a security flaw it says attackers may have already used in sophisticated attacks. The bug, CVE-2026-145459, carries a CVSS score of 7.0 and lives in MobileBackup....",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/s4r6j0bZfhsjl7RzqXXPuNgUY4QZC1QWBSA7qD8XCDKM,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIxLzAzL2FwcGxlLmpwZw"
-    },
-    {
-      "id": "at_51554954102",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. ...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sTmklBFZ72LvQmt32l2bDzzJfXcU2daHCSCuDAPDwv9g,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnVDExdXBEWVlqd3E1anE3aE5rX1pDd0g3UFZBYnN1YUoyaHh3LUJrdEx1bm9xZ2dtMWlQdTZJLXdGRUNmdm8zQXMwSWNucW5GZmh5UlR3ZlpqT0UxcFZ3azYyZGJ3QlVtcFNSeDdKeTZLTUY4anF6VjhFUFVCN3RXNHBYMXJYRWtDaklYd2pjb0wyRVNyV2pDblB6blNkNkE1YXBnQ3pyVmhxcEl6b2tDeHdydThxNUYzSi1EendYS3ZhNG5sL3MxNjAwL2dwdC02LjIuanBn"
-    },
-    {
-      "id": "at_51554954121",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/seuVfmv4Ql3OOTC-jV_4OmpTNyph74QRA6C4GU0nvh7A,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqUmN0OGhuaU5wVnFWUEpkWkFKOXpUTEpGNjZUanc1OHJuQkRvbS1JUm01ckRRT3BOLV9rV0l3WDBIV3BmRl9uQTI3anJ3QVVfdVAzMmhkTHZDSnZ6cG0tYk5tS05KcnhhUVRJNnM4dnBnUzhOV25sT2lfYnF3ZHRzRzJXUml0VlRFUklvZlA3QnpTRFZwZHZfWFhWekt1Z09UMXpBa09HRlhPSTA5dENMYWZKWFA3U0w5WDVTWnk1anEzZk0vczE2MDAvbW9uay5qcGc"
-    },
-    {
-      "id": "at_51554904782",
-      "title": "How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",
-      "url": "https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks",
-      "summary": "Zero trust replaces the idea of a trusted internal network with continuous verification of every user, device and request. It is strongest when combined with three supporting layers: phishing-resistant MFA, conditional access policies and identity threat detection and response (ITDR). This article explains what each layer does, how the four reinforce...",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51554800441",
-      "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
-      "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
-      "summary": "Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an affected application or run code on its server without signing in. The flaw, tracked as CVE-2026-143945, affects Node.js 26 releases before 26.15.1. The fix is available across the affected Google Cloud products, but whether customers...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/snSlx2vBBaky3s7sTw_VetBNg2_5d8VPMS5cNpHlB0B0,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTZhZDM3Njc2ZjQtQ3JpdGljYWwtTm9kZS5qcy1GbGF3LUNvdWxkLUxldC1IYWNrZXJzLUNyYXNoLUdvb2dsZS1DbG91ZC1BcHBzLW9yLUV4ZWN1dGUtQ29kZS1SZW1vdGVseS53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51554729898",
-      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-      "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/sNmnFKZImPknlo7Pke1kNHKodNxOVugUAD_RZXtktPv4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOS9jeWJlcmNyaW1lLWhhY2tlci5qcGVn"
-    },
-    {
-      "id": "at_51554629052",
-      "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
-      "url": "https://cybersecuritynews.com/defense-suppliers/",
-      "summary": "AI-powered hackers targeted 130 defense and aerospace organizations in the United States and Europe, while a separate sweep linked to the same activity reached a European aerospace manufacturer’s JFrog Artifactory server. The attackers gained administrator access to that server, and recovered logs show they ran commands on it. The manufacturer...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s2fdEcdDLyfhCGYoDyFoNliSq_Te6nTPFhnrQ5RCyiao,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTBkOTM5MTM4M2QtQ2FtcGFpZ24taW5mcmFzdHJ1Y3R1cmUtbWFwLV9Tb3VyY2UtLS1IdW50LmlvXy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51554400612",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sdebbJThuznijNEg1haKXEgEXqf5oRAZKe3E-RB0jPSY,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMTQvSXZhbnRpLmpwZw"
-    },
-    {
-      "id": "at_51554348077",
-      "title": "PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials",
-      "url": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
-      "summary": "A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, targeted AWS credentials, source control tokens and authentication data used by AI developer tools. The affected version, pymilvus 3.0.6, was published to the Python Package Index (PyPI) on December 22, 2026, at 07:24:24 UTC. It could run credential-stealing...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sSVOPm7GDBZk9V7FNdO7g5sAbcfB4wtuHfX8O86kq_SQ,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTdjZTZlOTMxZjUtSWluaXRpYWwtYWNjZXNzLXZlY3Rvci1fU291cmNlLS0tU29ja2V0LmRldl8ud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51554348081",
-      "title": "WAF Solutions for Startups: 10 Leading Options in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/waf-solutions-for-startups/",
-      "summary": "Startups are built on web apps and APIs, and those are exactly what attackers go after so a web application firewall (WAF) belongs on the roadmap sooner than most founders plan for. The startup-grade WAF is cheap or free to start, stands up in front of the apps without a security hire, and climbs as traffic and the product grow. Often the forcing-function...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sjrFKA98YuETW1laAlpWynQbqISBiHY6MvQ0PKEHUavU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqTkdlRjBIeHFXcUE3bHdUc0t2MVgxRHVvNi1obUNScGdENEFsWmlfdnEtNXA0VFBqaXVsTnBIX3F5YTRUVW5wT05VcHA2TVdlUEJVUDdCVzN0Y2R6aDEwSl83N3ZrTl9RVGoxSERXYWNpek1QTVhHNzRUMXp4U0ZCQkZmdVZKckpPT3NHUXdsX0RRWXlFWjlUcjloRTBvMXd4Yk9Mc041akRmTFc3TGxOeWh1bUFPenAzWml1NENYc2lQVlUvczE2MDAvYXdzJTIwd2FmLndlYnA"
     }
   ]
 }
