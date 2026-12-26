@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-26T10:00:16.919350+00:00",
+  "updatedAt": "2026-12-26T16:26:07.476336+00:00",
   "articles": [
+    {
+      "id": "at_51590355626",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sUAVy90iCiLxC8N_LOPguxJrZgpfFFIDVbt4GdOT3-KQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjUvMDMvMTQvY29pbmJhc2UtaGVhZGVyLWJyaWdodC5qcGc"
+    },
+    {
+      "id": "at_51590062557",
+      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+      "url": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+      "summary": "Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In November 2026, the company’s telemetry flagged...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/srWWguU9LrkI27M1gmIf44GXUdBkHnD-NT1sbOxlQaz4,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS01MC5wbmc_dz0xMzc2JnNzbD0x"
+    },
+    {
+      "id": "at_51590020068",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/seFQhpvYgR6FvdsmLI9ZRSs0zD_Q7JEv2xgNYfKUigO0,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjUvMDkvMjQvS2FsaS5qcGc"
+    },
+    {
+      "id": "at_51589663522",
+      "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+      "url": "https://cybersecuritynews.com/nexi-data-breach/",
+      "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card security codes, known as CVVs, in a limited number of cases. Contact details were taken in fewer cases still. Nexi detected the intrusion on December...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/se0tLXPZL-VAfX5KjpcXFh2Bic5ODX-a120sOUImfo38,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI2LTU3ODQxNzQzODktTmV4aS1kYXRhLWJyZWFjaC53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
     {
       "id": "at_51588485812",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -1568,38 +1600,6 @@
       "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/s80zoptDK7nQ3VYHLU9AUhPkIAfeVR59rJ9Xh6cc1dwY,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjQvMDQvMjUvdXNwcy5qcGc"
-    },
-    {
-      "id": "at_51556598083",
-      "title": "My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence",
-      "url": "https://securityaffairs.com/206181/cyber-crime/my-new-book-is-out-the-cybercrime-factory-the-new-illegal-industry-at-the-crossroads-of-cybercrime-geopolitics-and-artificial-intelligence.html",
-      "summary": "My new book explores the cybercrime industry, its links to geopolitics and AI, and the global threat it poses to our society. I’m pleased to announce the release of my new book, The Cybercrime Factory: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence. Cybercrime is no longer just...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sv3qUGsZflSpotbwGJuEqVVjbY-Ajnk4n2jRcYFwbPg0,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9MYS1mYWJicmljYS1kZWwtY3liZXJjcmltaW5lX2VuLnBuZz93PTEwMjQmc3NsPTE"
-    },
-    {
-      "id": "at_51556598092",
-      "title": "AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign",
-      "url": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
-      "summary": "AI agents automate attacks on 130+ defense targets, while human operators set goals and oversee operations. AI agents are now carrying out much of the work in hacking campaigns against defense suppliers, from selecting targets to exploiting vulnerabilities and deciding what to do next. Four servers left exposed on the internet have revealed...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/s3dAh1U9Q00PhyAPfDKwt6G3yUQMa6bTl3CiTpoR8D74,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS0zOS5wbmc_cmVzaXplPTIwNDglMkMxMzkxJnNzbD0x"
-    },
-    {
-      "id": "at_51556591683",
-      "title": "Apache addresses 39 vulnerabilities in Traffic Server",
-      "url": "https://www.scworld.com/brief/apache-addresses-39-vulnerabilities-in-traffic-server",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s_-kX93MMhT5m-_qxspqjpt4BcAwJFNIHosjMSVXMKGA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja180Mzg5NzcyODRfUHJldmlld19FZGl0b3JpYWxfVXNlX09ubHktMS0xLmpwZWc"
-    },
-    {
-      "id": "at_51556591690",
-      "title": "OpenAI pauses experimental AI model after unexpected goal drift",
-      "url": "https://www.scworld.com/brief/openai-pauses-experimental-ai-model-after-unexpected-goal-drift",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/swcc_rBPYw23MlEN7BhtH4mtnnd0tTPEZbEgIUjVeRvE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xNzgzNTkxNDY4X0VkaXRvcmlhbF9Vc2VfT25seS1zY2FsZWQuanBlZw"
     }
   ]
 }
