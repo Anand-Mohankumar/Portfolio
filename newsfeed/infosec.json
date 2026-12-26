@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-26T03:01:41.268359+00:00",
+  "updatedAt": "2026-12-26T10:00:16.919350+00:00",
   "articles": [
+    {
+      "id": "at_51588485812",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details....",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/se8QkdQ19xfTVaPAj14AxtcgCl7cvktOMoztzf8KkMvg,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoZU1OUDVMZXdSVGs0WG8wZnZSRnlpVGhrQ1hjdkxaZWxxOHJzcUZlQzZkZ0JuZVhiWXFtamtnYUMxSVMwZG5JSjB4WUFQNTQyVFpqa3hOa01OektxZDEwT3dZeVNRVWhBaEpmNjZRWWVDUUxGSGlOZ0phQ21CRU4wcDFpcDhsNmlBbmVTbWF1WUNlZVBaaVc5NTRER24tdU5lX2ZaRE55VE9PVVFmYTR5UFJDZXN0VGZ2OXk5VU1FQlNuTEp3L3MxNjAwL25leGkuanBn"
+    },
+    {
+      "id": "at_51588149623",
+      "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+      "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+      "summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year. The code lets someone with limited access to a Linux machine run a payload as root, and it shipped...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sqTwgC1X8F0-K7v9CVbzxhJYh0zMrX3l4CI-yvc9W6Z4,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQ5LnBuZw"
+    },
+    {
+      "id": "at_51587690030",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sznGYHBOjIyVUny7x4jRVM340Ddi7N6nJ17xkq-i0sUI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqVGVsRFdxOXk0cHJ6YnhFMEh3N3Bvd0xJSTg2QmlFb0F0TkNraHk3ZU5FWjNWamVWQjN0WEhyU0w5OGdsUTNtaUl2dnY4anlYTTZtVTlFTVRyTW1wS1lCWkxYWGtyRGpLZXlTT2xCSUMtZHRhYkt0WEdKVk5kTG9CZ1dmTVRKS1BUMHNwOTlXSUNFU1AxZDg3YW5wekg4UDMzZVJnelZBNzd5el8tVC1MNTk3WUJMR1g5NFQxa2s4ajJfdzRKL3MxNjAwLzEwMDAxMzI2MzQucG5n"
+    },
+    {
+      "id": "at_51586936010",
+      "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+      "url": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+      "summary": "Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination. Apple released the fix on December 21, 2026, in iOS 27.3.1 and iPadOS 27.3.1...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/scP8SD7IBmkNNdk2RugcXu2iYXbgAxpLRnWVi692kPXw,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI2LTM2ZjA0Y2E2ODAtQXBwbGUtVExTLXZ1bG5lcmFiaWxpdHkucG5nL0ZlYXR1cmVkaW1hZ2U"
+    },
     {
       "id": "at_51586121547",
       "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
@@ -1568,38 +1600,6 @@
       "summary": "",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/swcc_rBPYw23MlEN7BhtH4mtnnd0tTPEZbEgIUjVeRvE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xNzgzNTkxNDY4X0VkaXRvcmlhbF9Vc2VfT25seS1zY2FsZWQuanBlZw"
-    },
-    {
-      "id": "at_51556591693",
-      "title": "Australian cyber agency urges holiday security vigilance",
-      "url": "https://www.scworld.com/brief/australian-cyber-agency-urges-holiday-security-vigilance",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s_x2lolPQmMnvN-Wl0qvrv5jhU1ryeGccDMULkcjCmao,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjYyMDYwOTI0LTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51556591695",
-      "title": "Microsoft and Ivanti address AI-assisted cyberattack campaign",
-      "url": "https://www.scworld.com/brief/microsoft-and-ivanti-address-ai-assisted-cyberattack-campaign",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sExM2CzOf9L6ioQt51OhADXFxr4Gu9Vn1UwKmtxHPYw8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTE4ODMzMDc3LTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51556136403",
-      "title": "Game Over: Continue?",
-      "url": "https://www.securityweek.com/game-over-continue/",
-      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
-      "source": "Tod Beardsley via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51555983896",
-      "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
-      "url": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
-      "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sjsb2gi5wBjeWt9mCXLs6_9Q_TCT0ZYKFhb3nhvH3hPY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTY4YjA5YzE1MGItSW5kaWFuLUdvdnQtV2FybnMtaVBob25lLVVzZXJzLXRvLVVwZGF0ZS1Zb3VyLURldmljZXMtTm93LUZvbGxvd2luZy1NdWx0aXBsZS1WdWxuZXJhYmlsaXRpZXMtRGlzY2xvc3VyZS0ud2VicC9GZWF0dXJlZGltYWdl"
     }
   ]
 }
