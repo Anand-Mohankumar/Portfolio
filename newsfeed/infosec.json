@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-26T16:26:07.476336+00:00",
+  "updatedAt": "2026-12-26T20:54:39.022077+00:00",
   "articles": [
+    {
+      "id": "at_51591386649",
+      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+      "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+      "summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sk_R6ZCIyR2_ugYvdAtGsM3PkWz2SaDUomalAFLMvR-0,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS01MS5wbmc_dz0xOTIwJnNzbD0x"
+    },
+    {
+      "id": "at_51590823700",
+      "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sfs7lbIcBC3vRghJnhFJXG80ssgawxEWWmPXF4IN3buc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjYvb3JsYW5kby1oZWFsdGguanBn"
+    },
     {
       "id": "at_51590355626",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -1584,22 +1600,6 @@
       "summary": "Sophos X-Ops presents several updates to our taxonomy, based on casework and developments in the threat landscape",
       "source": "via Naked Security",
       "image": "https://www.inoreader.com/camo/sKBjZ4wuC3mBI2YNqDwQbI15fAQiuF4AhHKhDuZkQpIc,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGEwODc2MTZhZWU1N2ZiNWIvNmIyYTkwMmQwZmE5ZWQxYjA5MjFjYWMwL3RheG9ub215LXVwZGF0ZS1HZXR0eUltYWdlcy0xMTMwOTY2ODM2LmpwZw"
-    },
-    {
-      "id": "at_51556882970",
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s25R68nSTpEL-jEpDWY3f4UiAO7jMCYre-usfKBqyF-s,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoeE5FRnhfUjBDNk5yWlZuRTVXZkc3eUplaWs0RWlldGJNaW1uVkY1VzVjSnBPc3FfZDhLaXpzeEdWWmVYeTRVLThtS3JvNTJhRWZWT0U1UkZ0bHNfcWg5dlJRNkdPOUNac3dZNDRWT2h5UXVwOFNvbTUwazNEblFUOXVnYUYxSDV0Q3Q5cF9ad2pDR2VWTUFYMEFRVWxhRnZtbVQ1WnAyWTV5ZjhUbFhGdXg0UHIyN3FqaGRmSVFIUWdFTmo1L3MxNjAwL3B5dGhvbi1jb2RlLmpwZw"
-    },
-    {
-      "id": "at_51556782944",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s80zoptDK7nQ3VYHLU9AUhPkIAfeVR59rJ9Xh6cc1dwY,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjQvMDQvMjUvdXNwcy5qcGc"
     }
   ]
 }
