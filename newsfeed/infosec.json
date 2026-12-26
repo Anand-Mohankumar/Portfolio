@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T22:56:35.099264+00:00",
+  "updatedAt": "2026-12-26T03:01:41.268359+00:00",
   "articles": [
+    {
+      "id": "at_51586121547",
+      "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+      "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+      "summary": "Coinbase fixed a deposit-processing bug exploited by attackers to steal company funds and is now trying to recover what it lost. Coinbase confirmed on Christmas morning that attackers had exploited a software bug to steal company money. The flaw affected the way the exchange processes deposits. The Crypto exchange says it has fixed the bug...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sZMUEZ4LEkKEeycR0ldAbnq5JMrJOqK8LD9cJq9qYNXs,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDIxLzEwL2NvaW5iYXNlLmpwZw"
+    },
+    {
+      "id": "at_51586017480",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/shfjBb1qWM9JSDW6XMvtiHjcceam6o2Ygreu61e-5g7o,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoYTcxRjZnRUlxM0tMSnpiazV3NFBNY2pEcFZONUR4NkxmX2R3UlNRWmZBZy03OHNXbUdiY1lKZGVmVGFaWEs3MG1XTUtuQVRkY0xyMFdJd25ldE9naFVWRkkzbEwxV1JkN2xyVG9taHk1OXVUNV9fb0FESkxXUFhFdjVtYlZvN3d5TXpIQklEWUdBQ0NLclpscDNXTEdaeXpfYUZKQ2REM3NndjAyWVNnWVB4SVMxbk9kc0phR3ZiVFBUcjVIL3MxNjAwLzEwMDAxMzI1NzQucG5n"
+    },
     {
       "id": "at_51585165797",
       "title": "From the Russian Business Network to Modern Cybercrime Empires",
@@ -1584,22 +1600,6 @@
       "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS...",
       "source": "Abinaya via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sjsb2gi5wBjeWt9mCXLs6_9Q_TCT0ZYKFhb3nhvH3hPY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTY4YjA5YzE1MGItSW5kaWFuLUdvdnQtV2FybnMtaVBob25lLVVzZXJzLXRvLVVwZGF0ZS1Zb3VyLURldmljZXMtTm93LUZvbGxvd2luZy1NdWx0aXBsZS1WdWxuZXJhYmlsaXRpZXMtRGlzY2xvc3VyZS0ud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51555892219",
-      "title": "Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27",
-      "url": "https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27",
-      "summary": "Independent evaluation recognizes Sophos for its detection and response capabilities, global security operations, and service delivery.",
-      "source": "via Naked Security",
-      "image": "https://www.inoreader.com/camo/s4WdIy9JEmwjFdUxM--XU-ZLI5Di5C6gT3Tp2yHxx_AI,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGNiNmRhMWQzNWZjNzc2NjMvNmIyOWZlNjkxNzVjYTQwNTI5MDZiZWRhL29tZGlhLnBuZw"
-    },
-    {
-      "id": "at_51555769852",
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/s_Pp6tMIcmyuOOdDFRN2VWHUb8aaY_aEn6Xt3uaUae2Q,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNi9PcGVuQUkuanBlZw"
     }
   ]
 }
