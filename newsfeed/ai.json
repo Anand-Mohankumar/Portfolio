@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-27T14:40:12.381889+00:00",
+  "updatedAt": "2026-12-27T19:48:34.230777+00:00",
   "articles": [
+    {
+      "id": "at_51597861575",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "Kate Park via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/slv9fsJG0vxJhkqNlvlrYH1kBTsfAzNWGBE87ZHJhQ6A,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMy8xMC9HZXR0eUltYWdlcy0xMzEwMTI5MjQ0LmpwZz9yZXNpemU9MTYwMCw4NjE"
+    },
     {
       "id": "at_51592371852",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -1592,14 +1600,6 @@
       "summary": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how...",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/s5wZ81zDlsPkvTuODjtgn_l_2ica40gkYiXAXPPVTswY,q80,480x400,pf,b64/aHR0cHM6Ly9tZXRyLm9yZy9hc3NldHMvaW1hZ2VzL21vbml0b3JhYmlsaXR5L21vbml0b3JhYmlsaXR5LXByZXZpZXcucG5n"
-    },
-    {
-      "id": "at_51522452250",
-      "title": "What Offensive AI Testing Found in the First 14 Hours (Sponsor)",
-      "url": "https://www.wiz.io/reports/ai-offensive-security-report?utm_source=tldr-ai&amp;utm_medium=paid-email&amp;utm_campaign=FY27Q4_INB_FORM_The-AI-Offensive-Security-Report&amp;sfcid=701Vh00000m452UIAQ&amp;utm_term=FY27Q4-tldr-ai-secondary-december&amp;utm_content=AI-Offensive-Report",
-      "summary": "The new AI Offensive Security Report looks at Wiz Red Agent telemetry, collected from autonomous testing across hundreds of cloud environments. Access control failures drove over 52% of confirmed findings, remote code execution just 4%. Teams saw a first Critical exploit path in a median 14 hours. Read the report",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/sWpsKlEvruFU_ql1gUbEKHJqc_WmuDEqpwzVbvTFRea8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuZGF0b2Ntcy1hc3NldHMuY29tLzc1MjMxLzE3OTY3NDAzMTQtMTYwMC14LTkwNS5wbmc"
     }
   ]
 }
