@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-27T00:50:19.129507+00:00",
+  "updatedAt": "2026-12-27T07:16:39.910011+00:00",
   "articles": [
+    {
+      "id": "at_51594006361",
+      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+      "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+      "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the likely target. JFrog did not confirm that fal.ai...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s6BpOJGHqBNu4tWONkkCcykKoNbEorOt_9DyF93crukU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI0LWIwMDIwMDA4NDEtSHVnZ2luZy1GYWNlLUFJLU1vZGVsLUF0dGFja3MtMS1fMV8ud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51593396382",
+      "title": "Orlando Health confirms cyberattack involving ARTEX AI framework",
+      "url": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
+      "summary": "Orlando Health, a Florida healthcare system, recently confirmed that its IT systems were disrupted by a cyberattack utilizing the ARTEX AI-powered framework, based on information published by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/svNdfMJjQ_Oy3cqGPy3UwxndzVBsfQJkeu5LExnPsvqA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDMvMDMwNTI0X2VtZXJnZW5jeV9lbnRyYW5jZV9ob3NwaXRhbC5qcGc"
+    },
+    {
+      "id": "at_51593396383",
+      "title": "Coinbase addresses deposit-processing bug following multimillion-dollar theft",
+      "url": "https://www.scworld.com/brief/coinbase-addresses-deposit-processing-bug-following-multimillion-dollar-theft",
+      "summary": "Coinbase recently confirmed that attackers exploited a software vulnerability to misappropriate corporate funds, though the exchange maintains that customer accounts remained secure throughout the incident, according to a recent report by Security Affairs.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sdcS7H70yaVbyozMNaWEGeqEsYmCve6_JeBFC8Pj6NWY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNjI2X2NvaW5iYXNlLmpwZw"
+    },
+    {
+      "id": "at_51593396384",
+      "title": "Security researchers identify zero-click vulnerabilities in Apple AirDrop",
+      "url": "https://www.scworld.com/brief/security-researchers-identify-zero-click-vulnerabilities-in-apple-airdrop",
+      "summary": "Zero-click attacks targeting Apple iPhones via AirDrop have been identified by security researchers, revealing significant flaws in the platform's trust mechanisms.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/shgKrylghlTrFKLNQA6a-ue4xtzxu6M1YAxxJ23WFllg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNjI2X2FwcGxlX2FpcmRyb3AuanBn"
+    },
+    {
+      "id": "at_51593396385",
+      "title": "North Korea-linked Lazarus Group updates BLINDINGCAN backdoor",
+      "url": "https://www.scworld.com/brief/north-korea-linked-lazarus-group-updates-blindingcan-backdoor",
+      "summary": "Reported by The Hacker News. Cybersecurity researchers have identified a new version of the BLINDINGCAN backdoor, a remote access trojan utilized by the North Korea-linked Lazarus Group, also known as Hidden Cobra.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sck0nAbObqqqdMQxBufC3UjocJQr72c6p89qccPJ-0bs,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvQWRvYmVTdG9ja18xMTk0Nzg4NzEuanBn"
+    },
+    {
+      "id": "at_51593396386",
+      "title": "The evolution of the Russian Business Network and modern cybercrime",
+      "url": "https://www.scworld.com/brief/the-evolution-of-the-russian-business-network-and-modern-cybercrime",
+      "summary": "In a report by Security Affairs, the Russian Business Network is highlighted as a foundational entity in the development of organized digital crime.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sm8H5r1o7lJPhe0Br8GaYHfBF9_mdbCkrD46WqNEdHDc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTIvMTIwOF9ydXNzaWEuanBn"
+    },
+    {
+      "id": "at_51593396387",
+      "title": "Nexi confirms data breach involving payment card details",
+      "url": "https://www.scworld.com/brief/nexi-confirms-data-breach-involving-payment-card-details",
+      "summary": "According to Security Affairs, the European digital payments company Nexi has confirmed a security breach involving unauthorized access to its systems.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/so9t2Cha8WQe65fBrUExG3Aja0NPbTWILy8xU0P02RPQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNzI2X2RhdGFfYnJlYWNoLmpwZw"
+    },
+    {
+      "id": "at_51593396388",
+      "title": "Debian Anacron backdoor discovered in recent security audit",
+      "url": "https://www.scworld.com/brief/debian-anacron-backdoor-discovered-in-recent-security-audit",
+      "summary": "Anacron, a Linux time-based job scheduler, contains a critical backdoor that allows for unauthorized root-level code execution, according to a recent report by The Hacker News.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s-SaHcHEfpdtvuoEp8Wm9YHhNY4lUkUC7fUQGj_l7j8s,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTEvMTEyMV9saW51eC5qcGc"
+    },
+    {
+      "id": "at_51593277233",
+      "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+      "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+      "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received a separate kernel update, while Kali NetHunter...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sltOPPigtDGNBttm1JyE6OwFDp8hZOkStC1_1m0mlYss,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI3LWE5OGRiMmI0NWMtS2FsaS1MaW51eC0yMDI2LjQtUmVsZWFzZWQud2VicC9GZWF0dXJlZGltYWdl"
+    },
     {
       "id": "at_51592881490",
       "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
@@ -1528,78 +1600,6 @@
       "summary": "Coverage from The Register indicates that two French nationals have been indicted by a U.S. grand jury for their alleged roles in the ShinyHunters cybercrime syndicate.",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/sAQxDb00SYaBSelZwKq3vEqxuPsM3LUTNRCTkNrAHPhI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvQWRvYmVTdG9ja18xMzYyMjQ0MjkwLXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51558202163",
-      "title": "Yazio data breach exposes information of 26 million users",
-      "url": "https://www.scworld.com/brief/yazio-data-breach-exposes-information-of-26-million-users",
-      "summary": "Yazio, a popular calorie-tracking application, recently confirmed a data breach within its internal analytics environment that exposed the personal information of more than 26 million users, as first reported by Bleeping Computer.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/so9t2Cha8WQe65fBrUExG3Aja0NPbTWILy8xU0P02RPQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNzI2X2RhdGFfYnJlYWNoLmpwZw"
-    },
-    {
-      "id": "at_51558202164",
-      "title": "New research examines vulnerabilities and threat modeling in cyber-physical systems",
-      "url": "https://www.scworld.com/brief/new-research-examines-vulnerabilities-and-threat-modeling-in-cyber-physical-systems",
-      "summary": "The University of Pegaso’s Cybersecurity Observatory has released a comprehensive study analyzing the security of internet of things and operational technology systems across Europe and Italy, based on information published by Security Affairs.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/snh9N9aVMDXKdjLmyvFFQaJoqxQl-Bf9xlvHf9gVIxUY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDUvMDUwMTI0X2ludGVybmV0X29mX3RoaW5ncy5qcGc"
-    },
-    {
-      "id": "at_51557794710",
-      "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
-      "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
-      "summary": "Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named LeaderboardCoup by JFrog Security Research, pushed fake add-ons straight to the top of the directory’s...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sMKU6cNH3zB7BDH0lsjxunzmf5cSpxiZ22sBmxgRbhyU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIzLWFjMGFmNzQ4MzYtVmVyY2VsLWF0dGFjay1jaGFpbi53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51557363051",
-      "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
-      "url": "https://cybersecuritynews.com/att-59-million-settlement/",
-      "summary": "AT&T has agreed to pay $59 million to settle claims from 43 state attorneys general that it failed to protect customer data in two separate breaches. The deal, announced on December 17, 2026, also forces the company to change how it secures data, handles vendors and tells customers about incidents. New York Attorney General Letitia James...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sHw_PGqKCAPBFZR2qdmUKTcAzxdRW3ZJzFE6NkQZP1I4,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLWVmYmFkN2Q5OWItQVRfVC1fNTktbWlsbGlvbi1zZXR0bGVtZW50LndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51557342797",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.",
-      "source": "Ionut Arghire via SecurityWeek",
-      "image": ""
-    },
-    {
-      "id": "at_51557272101",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sbGJ0878xiGnK_VhdzoarLGenJRk5r6PUz_MHnG_lNVg,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjIvY3JhdGVzLmpwZw"
-    },
-    {
-      "id": "at_51557146025",
-      "title": "AI-adaptive exploits challenge how we test cyber defenses",
-      "url": "https://www.scworld.com/perspective/ai-adaptive-exploits-challenge-how-we-test-cyber-defenses",
-      "summary": "Here’s how to move forward in an environment where teams may only have a few hours to respond.",
-      "source": "Umut Bayram via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/seC5Czh3CgRgbSuw1EqmCT0glV_MntGPJaZh7C3nXynM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMDk1MTIzMjM0LTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51557146026",
-      "title": "Generative AI complicates phishing defense strategies",
-      "url": "https://www.scworld.com/brief/generative-ai-complicates-phishing-defense-strategies",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sEkClBMUu4Q1fWzyG_g6V2T0xBb025ti2qOffrOktmIw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMDg2NjU4NjQzLTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51557015887",
-      "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
-      "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-      "summary": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card numbers and bank account numbers were not affected. The unauthorized access began on November...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sfTJ7hQtBZozGuaAOri8c8FRhhN6vx6Sp3aPmmuhqe34,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTkwZGI1ZGRmYmEtQ2Fsb3JpZS1jb3VudGluZy1hcHAtWWF6aW8taGFja2VkXy0yNi41LW1pbGxpb24tdXNlcnMtRGF0YS1FeHBvc2VkLndlYnAvRmVhdHVyZWRpbWFnZQ"
     }
   ]
 }
