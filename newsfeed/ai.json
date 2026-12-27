@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-27T19:48:34.230777+00:00",
+  "updatedAt": "2026-12-27T23:55:46.960889+00:00",
   "articles": [
+    {
+      "id": "at_51599013913",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sgpmWmZVmjA67v8TaBNNq_IS6ebjYGskDbA753Zp29ds,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9HZXR0eUltYWdlcy0yMzA5NDQ3MDE1LmpwZz93PTEwMjQ"
+    },
+    {
+      "id": "at_51598467884",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "Anthony Ha via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/sALggy5_LnErcM77rKHWG6PicTEH16IiUMhr-jllWfks,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOC9icm9rZW4tbG9jay5qcGc_cmVzaXplPTE2MDAsMTA5Nw"
+    },
     {
       "id": "at_51597861575",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -1584,22 +1600,6 @@
       "summary": "Diffusers.js is a new Hugging Face JavaScript library that runs image, video, and music generation models locally in the browser. It uses the user's own GPU, so no server or API key is needed, and prompts never leave the device.",
       "source": "via TLDR AI Feed",
       "image": ""
-    },
-    {
-      "id": "at_51522452245",
-      "title": "MCP events are now in beta in Claude Code (2 minute read)",
-      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code?utm_source=tldrai",
-      "summary": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51522452249",
-      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions (14 minute read)",
-      "url": "https://metr.org/blog/2026-12-15-monitorability/?utm_source=tldrai",
-      "summary": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how...",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/s5wZ81zDlsPkvTuODjtgn_l_2ica40gkYiXAXPPVTswY,q80,480x400,pf,b64/aHR0cHM6Ly9tZXRyLm9yZy9hc3NldHMvaW1hZ2VzL21vbml0b3JhYmlsaXR5L21vbml0b3JhYmlsaXR5LXByZXZpZXcucG5n"
     }
   ]
 }
