@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-26T20:54:39.022077+00:00",
+  "updatedAt": "2026-12-27T00:50:19.129507+00:00",
   "articles": [
+    {
+      "id": "at_51592881490",
+      "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "summary": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing several industry sources....",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sr3XUCBB1H2BlZ9yqFVdENeaWaE3tyY-bru6BU6SFwuA,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTMxLnBuZw"
+    },
     {
       "id": "at_51591386649",
       "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
@@ -15,7 +23,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sfs7lbIcBC3vRghJnhFJXG80ssgawxEWWmPXF4IN3buc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjYvb3JsYW5kby1oZWFsdGguanBn"
+      "image": ""
     },
     {
       "id": "at_51590355626",
@@ -1592,14 +1600,6 @@
       "summary": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card numbers and bank account numbers were not affected. The unauthorized access began on November...",
       "source": "Abinaya via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sfTJ7hQtBZozGuaAOri8c8FRhhN6vx6Sp3aPmmuhqe34,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTkwZGI1ZGRmYmEtQ2Fsb3JpZS1jb3VudGluZy1hcHAtWWF6aW8taGFja2VkXy0yNi41LW1pbGxpb24tdXNlcnMtRGF0YS1FeHBvc2VkLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51556911457",
-      "title": "Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy",
-      "url": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy",
-      "summary": "Sophos X-Ops presents several updates to our taxonomy, based on casework and developments in the threat landscape",
-      "source": "via Naked Security",
-      "image": "https://www.inoreader.com/camo/sKBjZ4wuC3mBI2YNqDwQbI15fAQiuF4AhHKhDuZkQpIc,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY29udGVudHN0YWNrLmlvL3YzL2Fzc2V0cy9ibHQzOGYxZjQwMWI2NjEwMGFkL2JsdGEwODc2MTZhZWU1N2ZiNWIvNmIyYTkwMmQwZmE5ZWQxYjA5MjFjYWMwL3RheG9ub215LXVwZGF0ZS1HZXR0eUltYWdlcy0xMTMwOTY2ODM2LmpwZw"
     }
   ]
 }
