@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-29T18:02:52.728418+00:00",
+  "updatedAt": "2026-12-29T23:39:47.240613+00:00",
   "articles": [
+    {
+      "id": "at_51617914311",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "Image: Shutterstock.com. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you...",
+      "source": "BrianKrebs via Krebs on Security",
+      "image": "https://www.inoreader.com/camo/s3p4QdQ4hK_pr1hQRbPeJj9K0VyGOvBnfdld24IQYfUU,q80,480x400,pf,b64/aHR0cHM6Ly9rcmVic29uc2VjdXJpdHkuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL3NzLTE3LnBuZw"
+    },
+    {
+      "id": "at_51617421925",
+      "title": "AI agents will reshape security operations and threat hunting in 2027",
+      "url": "https://www.scworld.com/feature/ai-agents-will-reshape-security-operations-and-threat-hunting-in-2027",
+      "summary": "AI-driven security operations will demand faster threat detection and stronger human oversight.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sh7cmkrGcV7uJ0A4mV-a9VonK7JJPydaYEMD4E81F07Q,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyOTI2X2FpX3NvY19nbG9iZS5qcGc"
+    },
+    {
+      "id": "at_51617359369",
+      "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+      "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+      "summary": "Hackers breached Google’s cloud testing environment and stole code from two Gemini models, raising concerns about AI industry security. Google has confirmed that hackers breached a cloud testing environment and stole code from five Gemini AI models. The intrusion happened over a single weekend, raising concerns about the growing risk of attacks...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sDXuOMI341G6WpD9R5ES97vXo2UDmTv9wQuxRX7ohiR0,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTYwLnBuZw"
+    },
+    {
+      "id": "at_51617031513",
+      "title": "CISA adds critical SonicWall flaw to list of exploited vulnerabilities",
+      "url": "https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities",
+      "summary": "CISA urges rapid patching of exploited SonicWall SMA1000 vulnerability.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sUiv0UZV5Sh0eghFDX2-z-CU4cO63ss80mFfU6ftNA9s,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDEvc29uaWN3YWxsLXNpZ24tY29ycDIuanBn"
+    },
+    {
+      "id": "at_51616976787",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/snSMzAqjDSwl7InTXATYKBTDBi_FrQK9kg5M9MGrPw5s,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjkvcGFwZXJjdXQuanBn"
+    },
+    {
+      "id": "at_51616634132",
+      "title": "Why critical infrastructure must prepare for AI guardrail failures",
+      "url": "https://www.scworld.com/perspective/why-critical-infrastructure-must-prepare-for-ai-guardrail-failures",
+      "summary": "Guardrails will inevitably fail. What’s our battle plan when they do?",
+      "source": "Joe Weber via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s4UAtpeYWKkRu-0kBSAVMtlkJ7A27E1xHjfq5VCvpnKo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyOTI2X2FpX2NvbnRhaW5tZW50X2d1YXJkcmFpbHMuanBn"
+    },
+    {
+      "id": "at_51616475306",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "source": "Bill Toulas via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/snIr4zQ2iHzF-ByEXni7mhbKB7CYljPMO9dGdyJ_WpZA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMDkvaGFja2VyLWJveC5qcGc"
+    },
+    {
+      "id": "at_51616263596",
+      "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access",
+      "url": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html",
+      "summary": "Three Dutch banks restrict online services amid cyber threats, raising concerns over financial resilience and growing attacks on lenders. Three Dutch banks, NIBC, Ayvens Bank and BNG, restricted some of their online services on Tuesday because of increased cyber activity. Together, they serve hundreds of thousands of customers, many of whom...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/s0er8qyy88ntO4PjEbIAAv7DUW5gG9g1XJ9Vj7aNy0vY,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTU5LnBuZw"
+    },
+    {
+      "id": "at_51616261063",
+      "title": "Japan digital agency reports unauthorized access to national portal",
+      "url": "https://www.scworld.com/brief/japan-digital-agency-reports-unauthorized-access-to-national-portal",
+      "summary": "As detailed in Bleeping Computer, Japan's Digital Agency recently disclosed unauthorized access to application systems connected to the My Number Portal, potentially compromising the personal data of approximately 300,000 individuals.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sBDKM9-S55dDL2JDLQOt6zl2Tuoo_GVMMZbhwKQhum4w,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvMTAxMjI2X2phcGFuX2ZsYWdfY3liZXIuanBn"
+    },
+    {
+      "id": "at_51616261064",
+      "title": "Researchers demonstrate remote exploit for Starlink user terminals",
+      "url": "https://www.scworld.com/brief/researchers-demonstrate-remote-exploit-for-starlink-user-terminals",
+      "summary": "According to The Register, researchers have identified and disclosed a remote full-chain exploit that previously allowed unauthorized access to Starlink user terminals.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sYb7GtKex_S1H7duo_sFoXKE7ggtMJPXb3TnJ7vGrKyg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyOTI2X3N0YXJsaW5rLmpwZw"
+    },
+    {
+      "id": "at_51615903564",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+      "source": "Eduard Kovacs via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sUdyI3_zmZo5ZHG-ltVe9zlWsFbkrtOjldL2oXuzLpLA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wNC9HZW1pbmkuanBlZw"
+    },
     {
       "id": "at_51615292296",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -1512,94 +1600,6 @@
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/srzoPnoZFV0Q8uj22BUFglzNTLlwqZDw21QZKgNwjZqo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjIvMDgvMjIvaGVhbHRoY2FyZS1jeWJlci5qcGc"
-    },
-    {
-      "id": "at_51577657086",
-      "title": "How to limit the blast radius of compromised AI agents",
-      "url": "https://www.scworld.com/perspective/how-to-limit-the-blast-radius-of-compromised-ai-agents",
-      "summary": "Here's 6 tips for handling compromised AI agents.",
-      "source": "David Balaban via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sEdHBCcOSqwfBhQOnlcGwGrdUNkjwOZK7hC0MuNu3bis,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvMTAxMjI2X2FpX2FnZW50c19kZXZvcHMuanBn"
-    },
-    {
-      "id": "at_51577657088",
-      "title": "As NemesIIS strains a stretched DFIR market, holiday incident plans need a second path to responders",
-      "url": "https://www.scworld.com/perspective/as-nemesiis-strains-a-stretched-dfir-market-holiday-incident-plans-need-a-second-path-to-responders",
-      "summary": "NemesIIS arrived while incident response firms were already turning away clients, and the holiday calendar widens the gap. Teams can settle the key questions before the break.",
-      "source": "Peter Ortiz via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/spH2_9y8YKUc-S8oR6WllTzw_SCfNkmXV56tDENj2xwY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNDI2X2N5YmVyc2VjdXJpdHlfZXhwbG9pdGF0aW9uLmpwZw"
-    },
-    {
-      "id": "at_51577534284",
-      "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
-      "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
-      "summary": "KFC Japan warns that a data breach at a cloud provider may have exposed personal information of up to 17.45 million app members. KFC Japan has disclosed a data breach involving a cloud-based analytics service run by an external provider. The incident may have exposed personal information belonging to as many as 17.45 million members of the...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sM0bLOU6JF47MIEdiXkf5bMJuL1R_ZQajoojAdZBXL9c,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQ2LXNjYWxlZC5wbmc"
-    },
-    {
-      "id": "at_51577189572",
-      "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-      "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-      "summary": "CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender temporarily suspended some digital banking services after detecting the activity. It said those services were back online when it notified the Bombay...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sj671B6B5w7PkpNUjXPxQZRxQisgjNQLkVqSozM4bBRY,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI0LTcyZDMzNDE3ZjYtQ1NCLUJhbmstSW5jaWRlbnQxLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51576843089",
-      "title": "ScyllaDB reports unauthorized access to cloud database service",
-      "url": "https://www.scworld.com/brief/scylladb-reports-unauthorized-access-to-cloud-database-service",
-      "summary": "The Hacker News reports that ScyllaDB faced a significant security breach involving unauthorized access to its cloud database service, with attackers returning to the system after initial containment efforts.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/srdymNsoG12LqNVFt3fmnL0hm6-euk9ywGWkeAa7G9Qc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNzI2X2Nsb3VkX291dGFnZS5qcGc"
-    },
-    {
-      "id": "at_51576727099",
-      "title": "Meta Ray-Ban Glasses Face Sales Ban in the Netherlands",
-      "url": "https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html",
-      "summary": "A Dutch court bans Meta Ray-Ban glasses over privacy risks, citing the danger of people being recorded without their knowledge. A Dutch court has banned sales of Meta’s smart glasses in the Netherlands, and the judges didn’t pick an easy argument to make. The Amsterdam court ruled, in a case brought by Dutch privacy and consumer groups, that...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sEDl-nQZ0a9CCK9UvIHXFCPsaBAb2A62uchlqTUmovho,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQ1LnBuZw"
-    },
-    {
-      "id": "at_51576653966",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sHhmbBGleRhbqSonw2ME8No_Yy08VwMBCcTIk_E5k66w,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0Vqel93cDZZQktNbVBGQWxjNWVZLUFSQkU4V3FoUVpmRlpiTFBENzlGLUlDd3BsZDN5b0t2ZFFMTlJpUVZpVk5uYWNjLXNweUY5ZGdIdzVTMmlUdU9OQXlEaWZIZmY1U3ZxNktZcmNHcGRvdi1kWDMtSGhhZmRIaGc0NkxwVmh3RVJON2VNUFhIWHFGVkVCdkMybUx1Q1VWMEl3c0FBeUM4QnZhb0IwT1lCSzFBYkU0NjZuQTAzMlg0dGxrYjVPL3MxNjAwL3BhcGVyY3V0LWhhY2tzLmpwZw"
-    },
-    {
-      "id": "at_51576535131",
-      "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-      "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-      "summary": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new version of CorpMDM, was disguised as a freight-exchange app. The same campaign used a fake fleet-tracking download to target Windows computers and...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sI1f9NtbUgQzI5o4Yz2Yn4LqAPe-0K0G3WdSdIkzVYns,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI0LTg4YTgzMmVjODUtRmFrZS1Hb29nbGUtUGxheS1wYWdlLWltcGVyc29uYXRpbmctSUMtVHJhbnNwb3J0LW9uLWNhcmdvLXBvcnRhbC1ldXJvcGVfLl9jb20tX1NvdXJjZS0tLUN5YmxlXy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51576372159",
-      "title": "SyncPress campaign targets WordPress sites with multi-pronged attack strategy",
-      "url": "https://www.scworld.com/brief/syncpress-campaign-targets-wordpress-sites-with-multi-pronged-attack-strategy",
-      "summary": "Based on information from Dark Reading, the SyncPress cyberattack campaign is actively targeting WordPress sites through a sophisticated, multi-layered approach designed to monetize compromised infrastructure.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sYmM1unnPq6X4lwrHQQuSM3Aa-n6LLZz4O5E00pFWZUA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDUvQWRvYmVTdG9ja182Nzc4MjMwOTJfRWRpdG9yaWFsX1VzZV9Pbmx5LmpwZw"
-    },
-    {
-      "id": "at_51576372164",
-      "title": "World Wide Web Consortium discloses security breach following remote code execution attack",
-      "url": "https://www.scworld.com/brief/world-wide-web-consortium-discloses-security-breach-following-remote-code-execution-attack",
-      "summary": "As detailed in Bleeping Computer, the World Wide Web Consortium recently disclosed a significant security breach that exposed sensitive internal data, including account credentials, emails and confidential source code.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s_q_8_PwTiz5cXFSkpOG8vmDqtmuCvFUO-xR1BtgCq2A,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDgvQWRvYmVTdG9ja183MzA0MDAxMzUuanBn"
-    },
-    {
-      "id": "at_51576372165",
-      "title": "Akamai mitigates massive DDoS attacks during Grand Theft Auto VI launch",
-      "url": "https://www.scworld.com/brief/akamai-mitigates-massive-ddos-attacks-during-grand-theft-auto-vi-launch",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sStDboW2KH2mwQK6Sc83SHnAGcPX9MLbJnkTHdxRQ2u4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yNjY0ODY1NjItMS1zY2FsZWQuanBlZw"
     }
   ]
 }
