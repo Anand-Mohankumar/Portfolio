@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-30T15:12:22.330222+00:00",
+  "updatedAt": "2026-12-30T21:25:26.245758+00:00",
   "articles": [
+    {
+      "id": "at_51626403682",
+      "title": "Researchers identify 26-year-old vulnerability in GNU C Library",
+      "url": "https://www.scworld.com/brief/researchers-identify-26-year-old-vulnerability-in-gnu-c-library",
+      "summary": "According to Silicon Angle, researchers at the startup Wakefield have disclosed a 26-year-old security flaw in the GNU C Library that allows local users to gain root access on most major Linux distributions.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sS3b3fHTon5CiIPC74syxmtDetnzAgqCbcul4zKBKQiw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTEvMTEwM19saW51eC5qcGc"
+    },
+    {
+      "id": "at_51626403684",
+      "title": "Linux kernel vulnerability allows IPv6 firewall bypass",
+      "url": "https://www.scworld.com/brief/linux-kernel-vulnerability-allows-ipv6-firewall-bypass",
+      "summary": "Following insights from Bleeping Computer, a 12-year-old security flaw in the Linux kernel has been identified that allows remote attackers to bypass host-based IPv6 firewall rules.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sz3nPDi4AFUcVqAnPzbSmtHOawHSCAafVbadv5V1W9pg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvMDIwNjI1X2xpbnV4LmpwZw"
+    },
+    {
+      "id": "at_51626403685",
+      "title": "P7 data stealer campaign uses steganography to infect iPhones",
+      "url": "https://www.scworld.com/brief/p7-data-stealer-campaign-uses-steganography-to-infect-iphones",
+      "summary": "As outlined in The Hacker News, a sophisticated campaign has compromised thousands of iPhones across more than 90 countries by utilizing stolen brand logos to conceal command-and-control infrastructure.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sRl20pQBGMdYjSBZOu6gNkJIRlN4IbTCVgwrJs5CPyfY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDEvMDEyODI1X2lwaG9uZS5qcGc"
+    },
+    {
+      "id": "at_51626403686",
+      "title": "Fronius addresses limited ransomware attack",
+      "url": "https://www.scworld.com/brief/fronius-addresses-limited-ransomware-attack",
+      "summary": "Fronius, an Austrian inverter manufacturer, has successfully contained a limited ransomware attack and an associated extortion attempt, according to a recent report by PV Magazine.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s9hrR-pj731IniOsccnZofm4E-rhNJNkTZApwIx15iC8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDgvQWRvYmVTdG9ja18zNDk0MDU4MDUuanBn"
+    },
+    {
+      "id": "at_51626403687",
+      "title": "Security vulnerabilities in national digital identity systems",
+      "url": "https://www.scworld.com/brief/security-vulnerabilities-in-national-digital-identity-systems",
+      "summary": "National digital identity systems face significant security challenges as governments increasingly integrate these platforms into the daily lives of citizens, according to a recent report by Biometric Update.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sLV-xVKGlJxgvjkWMrcZqF02OH64vCOtvql62k9u4GRc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDUvQWRvYmVTdG9ja18xOTIyODA1NTc1LXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51626069037",
+      "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+      "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
+      "summary": "Wyoming declares a cyber emergency after repeated attacks on state systems, with AI-assisted intrusions and data theft suspected. Wyoming just became the fourth state this month to declare a cyber emergency, and the governor isn’t pretending this one is routine. Mark Gordon signed the order Monday after a string of attacks that started hitting...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/s2r4P4f8bVkHJPzXBb0hpKjhX6k8WrZ0nBbrhevxbFGY,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTY3LnBuZw"
+    },
+    {
+      "id": "at_51625919568",
+      "title": "Idemia uses AI agents to modernize state identity systems",
+      "url": "https://www.scworld.com/brief/idemia-uses-ai-agents-to-modernize-state-identity-systems",
+      "summary": "AI agents are increasingly utilized to modernize legacy software within government identity systems, offering significant improvements in development speed and data validation as first reported by Biometric Update.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/snwJaTC6eLj4ve6tXy2YBYlhnOGxUUtZXNHe3bOrCFxo,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvMTEwNTI2X2FpX2FnZW50X3dvcmtmbG93LmpwZw"
+    },
+    {
+      "id": "at_51625919569",
+      "title": "Microsoft warns of iOS 27 feature bypassing web protection",
+      "url": "https://www.scworld.com/brief/microsoft-warns-of-ios-27-feature-bypassing-web-protection",
+      "summary": "Microsoft Defender for Endpoint Web Protection is failing to block malicious websites on devices running iOS 27 due to a conflict with a new Apple feature, as first reported by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sMwm2SyilscEC5EXuFYKa0M5X2nxV1uuk2rfoiX-JoAg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDkvQWRvYmVTdG9ja182NTMyNjM1NjVfRWRpdG9yaWFsX1VzZV9Pbmx5LXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51625919570",
+      "title": "Samsung electronics systems breached via compromised vendor certificate",
+      "url": "https://www.scworld.com/brief/samsung-electronics-systems-breached-via-compromised-vendor-certificate",
+      "summary": "Samsung Electronics recently suffered a security breach after hackers utilized a stolen vendor certificate to infiltrate the company's cloud systems, according to a recent report by Security Affairs.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s2Pi6CImsJYPHQBkIeBAR2PlLLYaHhzm4hw0tyy39IQE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIzMDI2X3NhbXN1bmcuanBn"
+    },
+    {
+      "id": "at_51625219337",
+      "title": "Legal challenges persist for Sri Lanka digital identity project",
+      "url": "https://www.scworld.com/brief/legal-challenges-persist-for-sri-lanka-digital-identity-project",
+      "summary": "The Sri Lanka Unique Digital Identity project faces ongoing legal scrutiny following the government's decision to partner with an international technology firm, based on information published by Biometric Update.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s7BgE82NgpUAL_Pt5Y5WaB4XGogCBoezF2EoN4Jvgy8U,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvQWRvYmVTdG9ja18xOTg5MTcxOTcwLXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51625219343",
+      "title": "Netcup and other providers address critical QEMU virtualization vulnerability",
+      "url": "https://www.scworld.com/brief/netcup-and-other-providers-address-critical-qemu-virtualization-vulnerability",
+      "summary": "Based on information from The Hacker News, German hosting provider netcup is requiring customers to power-cycle their virtual servers to mitigate a high-severity vulnerability in the QEMU virtualization software.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sh4vOuFS7CJuQysnaO8wSHIsuL5i9uuYZZu3RSc_msck,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDkvMDkyNjI1X2J1Zy5qcGc"
+    },
+    {
+      "id": "at_51625219351",
+      "title": "Lantern VPN rotates software signing keys following security breach",
+      "url": "https://www.scworld.com/brief/lantern-vpn-rotates-software-signing-keys-following-security-breach",
+      "summary": "Lantern VPN is rotating software signing keys after a December security breach exposed secrets used to authenticate its Android application and Linux software packages, as first reported by Cyber Insider.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sB0WuvMs8UQsK9J1VNQvYuswQz-rmOlUWVbNCuurHrD0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDQvMDQzMF9kaWdpdGFsX2tleXMuanBn"
+    },
+    {
+      "id": "at_51625219354",
+      "title": "Critical vulnerability in ByteDance AI tool UI-TARS exploited in the wild",
+      "url": "https://www.scworld.com/brief/critical-vulnerability-in-bytedance-ai-tool-ui-tars-exploited-in-the-wild",
+      "summary": "A critical security vulnerability in the UI-TARS open-source AI agent project developed by ByteDance is currently being exploited to execute unauthorized commands, according to a recent report by Bleeping Computer.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/s23kRhKj-umABYqLErvwc2QkWsX93DSdaqqQzgev4ehs,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDkvQWRvYmVTdG9ja18xNDY4MzQ5NTgxLXNjYWxlZC5qcGVn"
+    },
+    {
+      "id": "at_51625208089",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51624711224",
+      "title": "Security concerns emerge ahead of Germany's digital identity wallet launch",
+      "url": "https://www.scworld.com/brief/security-concerns-emerge-ahead-of-germanys-digital-identity-wallet-launch",
+      "summary": "Germany is set to launch its national digital identity wallet, d-you, on Jan. 2 amid significant security concerns regarding how the system verifies and protects user identities, according to a recent report by Biometric Update.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sr_v2QkBrpW19ETt659v9xD5eehhwoSrPQqGFRTtwWrw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvMTIyMjI1X2lkZW50aXR5X2ZpbmdlcnByaW50LmpwZw"
+    },
+    {
+      "id": "at_51624711229",
+      "title": "Three Dutch banks restrict online services amid cyber threats",
+      "url": "https://www.scworld.com/brief/three-dutch-banks-restrict-online-services-amid-cyber-threats",
+      "summary": "Cybersecurity threats have forced three Dutch banks to restrict online services, impacting hundreds of thousands of customers as financial institutions face a surge in digital attacks, as first reported by Security Affairs.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/srdymNsoG12LqNVFt3fmnL0hm6-euk9ywGWkeAa7G9Qc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNzI2X2Nsb3VkX291dGFnZS5qcGc"
+    },
+    {
+      "id": "at_51624711232",
+      "title": "Google confirms theft of code from two Gemini AI models",
+      "url": "https://www.scworld.com/news/google-confirms-theft-of-code-from-two-gemini-ai-models",
+      "summary": "Attackers used employee credentials to steal code from two Google Gemini AI models.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sTvB6L4KN__sXEEuHEScWhFrlYjp_nvoDnnJhCVtntJA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDIvQWRvYmVTdG9ja18xMDk0OTc3ODI4X0VkaXRvcmlhbF9Vc2VfT25seS1zY2FsZWQuanBlZw"
+    },
+    {
+      "id": "at_51624695577",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sFAr4eY8LI0s0g9BjXVMnEOWYWSW_RVMCNMR4phtaeJE,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMzAvcHJpbmNlc3MtY3J1aXNlLXN1bi1wcmluY2Vzcy5qcGc"
+    },
+    {
+      "id": "at_51624171029",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s_Ynqlm4KefE-ocCCExLiKeuLEcdaRCPUoz1pdZPWOy4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoWVhFZHl3VzBhY0tseUNHeWlWN2Z1dkxtM3RQT0JlUTVRYnM2aU16Q1JIRTNIZmEwMDhsc3BuRElYZHpJdllzS1YxakhTYWJMM0ZkbzVEbi1DTkdUR3ZNTlgyMmVhMEduOFJYZ0tnUHA3S3JvdEgxMjFyLW9ibENISGJKT2RVOUg0cE9XeEhNUHpHQUVKNXBDVldYT2JKVFpGQzJ0ODd1aEhtcWlCSTF2N0s2NFdwRFAwZXBaaXBIUXQtS2Q5L3MxNjAwL2NpdHJpeC1icmVhY2guanBn"
+    },
+    {
+      "id": "at_51624171032",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sF1xRBKtbTxuN3YO54jFuK4Ji1qA0ofC0nTllSTPUSKI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpeGNhd2cyeVdlc3QtanJnWUNVbjNtTGxWT2ZlWExGTkgzeGd3S2dtekliakJaa3pjanJHS2ktTWJqY080WGdmdkRMQl9ZMVV0M213NFBLaV9MbHRReUJLXzNDUzlOdWh0OU1nYjBwZUtZUkhHWHJLOHI1Q0MwOWpILXVGWVg3TmpfNHFtNDhFV2k1ZzdpT2QtTWJiMlYtZEFDSGxnbUVjTzZxYVFkMmZiT25nOG1OZTljM1BkXzFaUEFhd0lzL3MxNjAwL3VuaWZpLmpwZw"
+    },
+    {
+      "id": "at_51624118143",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "source": "Ionut Ilascu via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/slxUaj-NyBb1Xz1R5q5SE7czOL0ZXOyUFV32teR_W9P4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMzAvUmVtb3RlX1N1cHBvcnRfV29ya3NwYWNlLmpwZw"
+    },
     {
       "id": "at_51623758594",
       "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
@@ -1432,174 +1600,6 @@
       "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
       "source": "Lawrence Abrams via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/s9PyTFJL8l_4cEH7zO-2cj74eykx1_jYHOHnJPzZqRfc,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjcvcm9nZXJzLWhlYWRlci5qcGc"
-    },
-    {
-      "id": "at_51594706036",
-      "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
-      "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
-      "summary": "Orlando Health confirms an Artex AI attack forced hospitals to use paper records as it works to restore systems and contain the breach. Orlando Health has confirmed what it had only hinted at for a week: the IT outage that sent its hospitals back to paper charts was caused by Artex, the AI-driven hacking tool that’s been chewing through organizations...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sffyv_JxQCpSrRbxt-aNmZcmy9c7N4NzdoPPVsaD4ycc,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTUyLnBuZw"
-    },
-    {
-      "id": "at_51594390983",
-      "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
-      "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
-      "summary": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 24. Police Chief Information Officer Matt Winter told RNZ that the shutdown contained the attack...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s42ZRai6nPjimAITD4xT1EAY08i1rx_uSs3Tem38cHsc,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI3LTk0YzJmNTdlZWYtTmV3LVplYWxhbmQtUG9saWNlLUN5YmVyYXR0YWNrLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51594006361",
-      "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
-      "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
-      "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the likely target. JFrog did not confirm that fal.ai...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s6BpOJGHqBNu4tWONkkCcykKoNbEorOt_9DyF93crukU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI0LWIwMDIwMDA4NDEtSHVnZ2luZy1GYWNlLUFJLU1vZGVsLUF0dGFja3MtMS1fMV8ud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51593396382",
-      "title": "Orlando Health confirms cyberattack involving ARTEX AI framework",
-      "url": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
-      "summary": "Orlando Health, a Florida healthcare system, recently confirmed that its IT systems were disrupted by a cyberattack utilizing the ARTEX AI-powered framework, based on information published by Bleeping Computer.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/svNdfMJjQ_Oy3cqGPy3UwxndzVBsfQJkeu5LExnPsvqA,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDMvMDMwNTI0X2VtZXJnZW5jeV9lbnRyYW5jZV9ob3NwaXRhbC5qcGc"
-    },
-    {
-      "id": "at_51593396383",
-      "title": "Coinbase addresses deposit-processing bug following multimillion-dollar theft",
-      "url": "https://www.scworld.com/brief/coinbase-addresses-deposit-processing-bug-following-multimillion-dollar-theft",
-      "summary": "Coinbase recently confirmed that attackers exploited a software vulnerability to misappropriate corporate funds, though the exchange maintains that customer accounts remained secure throughout the incident, according to a recent report by Security Affairs.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sdcS7H70yaVbyozMNaWEGeqEsYmCve6_JeBFC8Pj6NWY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNjI2X2NvaW5iYXNlLmpwZw"
-    },
-    {
-      "id": "at_51593396384",
-      "title": "Security researchers identify zero-click vulnerabilities in Apple AirDrop",
-      "url": "https://www.scworld.com/brief/security-researchers-identify-zero-click-vulnerabilities-in-apple-airdrop",
-      "summary": "Zero-click attacks targeting Apple iPhones via AirDrop have been identified by security researchers, revealing significant flaws in the platform's trust mechanisms.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/shgKrylghlTrFKLNQA6a-ue4xtzxu6M1YAxxJ23WFllg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNjI2X2FwcGxlX2FpcmRyb3AuanBn"
-    },
-    {
-      "id": "at_51593396385",
-      "title": "North Korea-linked Lazarus Group updates BLINDINGCAN backdoor",
-      "url": "https://www.scworld.com/brief/north-korea-linked-lazarus-group-updates-blindingcan-backdoor",
-      "summary": "Reported by The Hacker News. Cybersecurity researchers have identified a new version of the BLINDINGCAN backdoor, a remote access trojan utilized by the North Korea-linked Lazarus Group, also known as Hidden Cobra.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sck0nAbObqqqdMQxBufC3UjocJQr72c6p89qccPJ-0bs,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDgvQWRvYmVTdG9ja18xMTk0Nzg4NzEuanBn"
-    },
-    {
-      "id": "at_51593396386",
-      "title": "The evolution of the Russian Business Network and modern cybercrime",
-      "url": "https://www.scworld.com/brief/the-evolution-of-the-russian-business-network-and-modern-cybercrime",
-      "summary": "In a report by Security Affairs, the Russian Business Network is highlighted as a foundational entity in the development of organized digital crime.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sm8H5r1o7lJPhe0Br8GaYHfBF9_mdbCkrD46WqNEdHDc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTIvMTIwOF9ydXNzaWEuanBn"
-    },
-    {
-      "id": "at_51593396387",
-      "title": "Nexi confirms data breach involving payment card details",
-      "url": "https://www.scworld.com/brief/nexi-confirms-data-breach-involving-payment-card-details",
-      "summary": "According to Security Affairs, the European digital payments company Nexi has confirmed a security breach involving unauthorized access to its systems.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/so9t2Cha8WQe65fBrUExG3Aja0NPbTWILy8xU0P02RPQ,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIxNzI2X2RhdGFfYnJlYWNoLmpwZw"
-    },
-    {
-      "id": "at_51593396388",
-      "title": "Debian Anacron backdoor discovered in recent security audit",
-      "url": "https://www.scworld.com/brief/debian-anacron-backdoor-discovered-in-recent-security-audit",
-      "summary": "Anacron, a Linux time-based job scheduler, contains a critical backdoor that allows for unauthorized root-level code execution, according to a recent report by The Hacker News.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s-SaHcHEfpdtvuoEp8Wm9YHhNY4lUkUC7fUQGj_l7j8s,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTEvMTEyMV9saW51eC5qcGc"
-    },
-    {
-      "id": "at_51593277233",
-      "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
-      "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
-      "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received a separate kernel update, while Kali NetHunter...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sltOPPigtDGNBttm1JyE6OwFDp8hZOkStC1_1m0mlYss,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI3LWE5OGRiMmI0NWMtS2FsaS1MaW51eC0yMDI2LjQtUmVsZWFzZWQud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51592881490",
-      "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
-      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
-      "summary": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing several industry sources....",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sr3XUCBB1H2BlZ9yqFVdENeaWaE3tyY-bru6BU6SFwuA,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTMxLnBuZw"
-    },
-    {
-      "id": "at_51591386649",
-      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
-      "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
-      "summary": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sk_R6ZCIyR2_ugYvdAtGsM3PkWz2SaDUomalAFLMvR-0,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS01MS5wbmc_dz0xOTIwJnNzbD0x"
-    },
-    {
-      "id": "at_51590823700",
-      "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": ""
-    },
-    {
-      "id": "at_51590355626",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sUAVy90iCiLxC8N_LOPguxJrZgpfFFIDVbt4GdOT3-KQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjUvMDMvMTQvY29pbmJhc2UtaGVhZGVyLWJyaWdodC5qcGc"
-    },
-    {
-      "id": "at_51590062557",
-      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
-      "url": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
-      "summary": "Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In November 2026, the company’s telemetry flagged...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/srWWguU9LrkI27M1gmIf44GXUdBkHnD-NT1sbOxlQaz4,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9pbWFnZS01MC5wbmc_dz0xMzc2JnNzbD0x"
-    },
-    {
-      "id": "at_51590020068",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/seFQhpvYgR6FvdsmLI9ZRSs0zD_Q7JEv2xgNYfKUigO0,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjUvMDkvMjQvS2FsaS5qcGc"
-    },
-    {
-      "id": "at_51589663522",
-      "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
-      "url": "https://cybersecuritynews.com/nexi-data-breach/",
-      "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card security codes, known as CVVs, in a limited number of cases. Contact details were taken in fewer cases still. Nexi detected the intrusion on December...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/se0tLXPZL-VAfX5KjpcXFh2Bic5ODX-a120sOUImfo38,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI2LTU3ODQxNzQzODktTmV4aS1kYXRhLWJyZWFjaC53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51588485812",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details....",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/se8QkdQ19xfTVaPAj14AxtcgCl7cvktOMoztzf8KkMvg,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoZU1OUDVMZXdSVGs0WG8wZnZSRnlpVGhrQ1hjdkxaZWxxOHJzcUZlQzZkZ0JuZVhiWXFtamtnYUMxSVMwZG5JSjB4WUFQNTQyVFpqa3hOa01OektxZDEwT3dZeVNRVWhBaEpmNjZRWWVDUUxGSGlOZ0phQ21CRU4wcDFpcDhsNmlBbmVTbWF1WUNlZVBaaVc5NTRER24tdU5lX2ZaRE55VE9PVVFmYTR5UFJDZXN0VGZ2OXk5VU1FQlNuTEp3L3MxNjAwL25leGkuanBn"
-    },
-    {
-      "id": "at_51588149623",
-      "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
-      "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
-      "summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year. The code lets someone with limited access to a Linux machine run a payload as root, and it shipped...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sqTwgC1X8F0-K7v9CVbzxhJYh0zMrX3l4CI-yvc9W6Z4,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTQ5LnBuZw"
-    },
-    {
-      "id": "at_51587690030",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sznGYHBOjIyVUny7x4jRVM340Ddi7N6nJ17xkq-i0sUI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqVGVsRFdxOXk0cHJ6YnhFMEh3N3Bvd0xJSTg2QmlFb0F0TkNraHk3ZU5FWjNWamVWQjN0WEhyU0w5OGdsUTNtaUl2dnY4anlYTTZtVTlFTVRyTW1wS1lCWkxYWGtyRGpLZXlTT2xCSUMtZHRhYkt0WEdKVk5kTG9CZ1dmTVRKS1BUMHNwOTlXSUNFU1AxZDg3YW5wekg4UDMzZVJnelZBNzd5el8tVC1MNTk3WUJMR1g5NFQxa2s4ajJfdzRKL3MxNjAwLzEwMDAxMzI2MzQucG5n"
     }
   ]
 }
