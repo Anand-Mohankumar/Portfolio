@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-29T23:39:47.240613+00:00",
+  "updatedAt": "2026-12-30T06:30:17.284805+00:00",
   "articles": [
+    {
+      "id": "at_51620026575",
+      "title": "OpenSSH 10.7 Released With Remote Client Vulnerability Fix and Post-Quantum Cryptography",
+      "url": "https://cybersecuritynews.com/openssh-10-7-released/",
+      "summary": "The OpenSSH project released OpenSSH 10.7 and its portable counterpart, 10.7p1, on December 28, 2026. The update fixes a remotely exploitable flaw in the SSH client and expands support for post-quantum signatures. The main security fix is not an attack against an internet-facing SSH server. It affects the machine making the connection, and only...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sZnmZOBx65qO_9Cypts1WPfgBXeBloUhZd6Dsk_uxhOw,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI5LTg2OTRlZjE3ODctT3BlblNTSC0xMC43LVJlbGVhc2VkLVdpdGgtUmVtb3RlLUNsaWVudC1WdWxuZXJhYmlsaXR5LUZpeC1hbmQtUG9zdC1RdWFudHVtLUNyeXB0b2dyYXBoeS53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51619790551",
+      "title": "CISA Warns of SonicWall Authentication Bypass Flaw Exploited in Attacks",
+      "url": "https://cybersecuritynews.com/sonicwall-authentication-bypass-flaw/",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned that attackers are exploiting a critical authentication bypass vulnerability (CVE-2026-152654) in SonicWall Secure Mobile Access (SMA) 1000 Series appliances. The agency added to its Known Exploited Vulnerabilities (KEV) catalog on December 28, 2026, and set a December...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sqqMRV84YCrxkDqJ81ETa_bA6mphxzOugLHOz6XbMZVU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI5LThlMjZiOGM2YmItQ0lTQS1XYXJucy1vZi1Tb25pY1dhbGwtQXV0aGVudGljYXRpb24tQnlwYXNzLVZ1bG5lcmFiaWxpdHktRXhwbG9pdGVkLWluLUF0dGFja3Mud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51619759713",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4)...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s28eeHWa-FFXCKjIwlB-ziTymB-XTxB5vr1GwoNYgVAI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqQ1paYm9DRnZZT0Z1Nm5lWml0YjB6YmtWc1I4Zzc0alhzVVdEYkJ5cFVNSTFxOVFXZVlndHJINnRxZlVtcDIzeEc4cVN1QzFqQjl5Qnp3N01EWGlEUUl4RFQ0TDljdkg4TVI2OU9rYm13MGQ4dl8tTU1INkdheWUxcnpjd2daNXVpTUsxNE15WHpjQWlsN3FnM2JaN0xXOGlVUHo2Ym9abkE1MEZuel9ZaGxNLUNPc1B4T0ZKS1VXVjdWSEtqL3MxNjAwL2Npc2Etd3d3LmpwZw"
+    },
+    {
+      "id": "at_51619172281",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sYYrI5WDbMjIfNzXuTl4bFcvPZsyqOGkLdkbb3ItDLsI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnYmM0Tm9zY1Z0RjY3bHZuZFhFSnAzWm43bXNLTy0xZDNLdzRLWlB4Y0xhNWlWYlBqdDFpNGxGa1o4OUhLZWFpbDhQa0tJRU1Zb25xeUgtc2x1QXhUZmZoczFpQ2c3c2FVUXI0dXBlYmRGLTZsaUpLalhZX01sSmIxdUNTYnZnTVVwaDBGUzZvcDZzWGVOcEtDVU1YUUMxRUt4Tkl5SnZTaUxiM3RzbWlFSUdDUUJtYzlQeW9zRTdPQVpDUDQvczE2MDAvYXBhY2hlLWhhY2tlZC5qcGc"
+    },
+    {
+      "id": "at_51618921233",
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+      "summary": "A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the su utility displayed a password prompt. The glibc project disclosed CVE-2026-136270...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/srguR8_lZnaQa2-tFL-o7dv4zPQRdfha53-crfzH4PTc,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMwLTQyNTNlZDMwNmEtMjYtWWVhci1PbGQtTGludXgtZ2xpYmMtRmxhdy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
     {
       "id": "at_51617914311",
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -1560,46 +1600,6 @@
       "summary": "As detailed in Tech Radar, security researchers have identified a widespread phishing campaign involving fraudulent websites that impersonate major retailers to steal gift card credentials.",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/sQR4yUqjNktlkOHxyg2LS-hgjYLfBX0kTCeXTJklnN4w,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvQWRvYmVTdG9ja18xOTY2OTk2MTk3LmpwZw"
-    },
-    {
-      "id": "at_51578883071",
-      "title": "SIM swapping attack targets business owner",
-      "url": "https://www.scworld.com/brief/sim-swapping-attack-targets-business-owner",
-      "summary": "SIM swapping remains a significant security risk for individuals and business owners, as demonstrated by a recent incident involving the founder of InfoLobby, according to a recent report by The Register.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/srFIgyGD3Ad_pLGLFMOSe-bUTriUnbt5GJLgZwG_hJLE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMTAvMTAwODI0X21vYmlsZV9waG9uZS5qcGc"
-    },
-    {
-      "id": "at_51578883072",
-      "title": "IKEA and other major brands confirm data breach via third-party provider Yotpo",
-      "url": "https://www.scworld.com/brief/ikea-and-other-major-brands-confirm-data-breach-via-third-party-provider-yotpo",
-      "summary": "Per Tech Radar, IKEA has confirmed a data security incident involving its customer review provider, Yotpo, which resulted in the exposure of personal information.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/stTB1yJs-iBOCl83nfICgSJGBCBgKxxxvTDuunSWpXr4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMDgvaWtlYS1waXhhYmF5LmpwZw"
-    },
-    {
-      "id": "at_51578337155",
-      "title": "CISA adds Quantum CatDV and Movable Type flaws to known exploited vulnerabilities catalog",
-      "url": "https://www.scworld.com/brief/cisa-adds-quantum-catdv-and-movable-type-flaws-to-known-exploited-vulnerabilities-catalog",
-      "summary": "As outlined in Security Affairs, the Cybersecurity and Infrastructure Security Agency has added four critical vulnerabilities to its Known Exploited Vulnerabilities catalog.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sZwWK2fT4cme64zZ5A6heSesRAEFCshgWrmWmMbFLO60,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTEvQWRvYmVTdG9ja180NDYxODAxNzFfRWRpdG9yaWFsX1VzZV9Pbmx5LTEuanBlZw"
-    },
-    {
-      "id": "at_51578337161",
-      "title": "When it comes to investing in cyber, it pays to know the industry",
-      "url": "https://www.scworld.com/news/when-it-comes-to-investing-in-cyber-it-pays-to-know-the-industry",
-      "summary": "Longtime cybersecurity investor Bob Ackerman welcomes all the new investment in cyber, and cautions that we need to focus more on OT security.",
-      "source": "Steve Zurier via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sqSHW0GBuFjtH4J00Q3MBXFoP_M8haTbdD22K74N52OE,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyNDI2X2N5YmVyc2VjdXJpdHlfb3BlcmF0aW9ucy5qcGc"
-    },
-    {
-      "id": "at_51578219926",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "source": "Lawrence Abrams via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/srzoPnoZFV0Q8uj22BUFglzNTLlwqZDw21QZKgNwjZqo,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjIvMDgvMjIvaGVhbHRoY2FyZS1jeWJlci5qcGc"
     }
   ]
 }
