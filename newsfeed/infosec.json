@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-31T02:43:28.791959+00:00",
+  "updatedAt": "2026-12-31T10:57:12.986220+00:00",
   "articles": [
+    {
+      "id": "at_51631198127",
+      "title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration",
+      "url": "https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html",
+      "summary": "US agencies warn that AI advances could weaken existing encryption and urge organizations to accelerate the shift to post-quantum cryptography. The US government is stepping up its push for post-quantum cryptography (PQC), warning that recent advances in artificial intelligence could put some widely used encryption algorithms at risk sooner...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51631192965",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek.",
+      "source": "SecurityWeek News via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51631079198",
+      "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+      "url": "https://cybersecuritynews.com/xchanging-cyberattack/",
+      "summary": "A cyberattack on Xchanging Italy exposed customer data from around 30 financial firms, including banks, brokers, and asset managers, Reuters reported on December 30, citing a person familiar with the incident. The attack took place in late September and early October 2026, but affected firms only recently told customers that their data had been...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sTYMAoCzW54qlLBFCVUQ7tbL1IIRglRYaMffNt4zdz7Q,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLWYxMjcwYTkwN2ItSGFja2Vycy1TdGVhbC1DdXN0b21lci1EYXRhLWluLUN5YmVyYXR0YWNrLW9uLVhjaGFuZ2luZy1JdGFseS1BZmZlY3RpbmctMzAtSXRhbGlhbi1GaW5hbmNpYWwtRmlybXMud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51631057158",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/sZZ_4uQxWaZHPkQilT4GhY4MPZ2ePG9p-hmztEI5YxyA,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyMi8wOC9WTVdhcmUuanBn"
+    },
+    {
+      "id": "at_51630921522",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek.",
+      "source": "Ionut Arghire via SecurityWeek",
+      "image": ""
+    },
+    {
+      "id": "at_51630886893",
+      "title": "WhatsApp Can Track 198 Chat Data Fields to Build Profiles of Your Relationships Without Reading Messages",
+      "url": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+      "summary": "WhatsApp for Mac can record when you add someone to your contacts, how often you open their profile, and how many of their messages disappear unread. Researchers at Symbolic Software found 198 fields in a single conversation activity record in WhatsApp for Mac version 27.1.19. Their December 30 analysis found no break in end-to-end encryption....",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sldDDQaLzMtxlHejPgqnyFfxDL1moML3FPd40sUL90Ao,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLWFmZDcwYTk5MWYtV2hhdHNBcHAtY2hhdC1tZXRhZGF0YS53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51630466188",
+      "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+      "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+      "summary": "Anthropic says hackers tried to break into its systems around the same time Google suffered a breach that exposed software code from two Gemini 4 models. Anthropic CEO Dario Amodei said the attempts did not compromise his company. The incidents occurred close together, but it remains unclear whether the same people were behind them. “We...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sh0f4ndheqd8y_E4OGXf3xGyh1uDdBoFZP74SJENnDbg,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLTI1ODA2NjJjYmItQW50aHJvcGljLWhhY2tpbmctYXR0ZW1wdHMud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51630388072",
+      "title": "NSA Confirms New Security Risks in ECC, DSA, and Diffie-Hellman Cryptography",
+      "url": "https://cybersecuritynews.com/nsa-cryptography-security-risks/",
+      "summary": "The National Security Agency and four other U.S. agencies are urging organizations to replace several widely used public-key cryptography standards sooner than planned. The joint statement calls for immediate action on the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups, and elliptic-curve pairing-based cryptography. It also...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sU3wzIIqyo5P7yQYPYkuUVG78z-z5Gg44dNXd3Tfyy0U,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLTE0NjhjZDBjZjAtTlNBLUNvbmZpcm1zLU5ldy1TZWN1cml0eS1SaXNrcy1pbi1FQ0NfLURTQV8tYW5kLURpZmZpZS1IZWxsbWFuLUNyeXB0b2dyYXBoeS53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51630371648",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sGXk1ZfOR9NLfnN3FSpmtvp4HExL4jq--k1zxVw0Wlhc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqenMzWEhxMEloWXdjVDBINl9qSC1CQjhWaGppQlFrODRsV01nYUNManNOMTdMRXcySEpxX25zWjdPWk8yeWpMZWhWNUl2bjNiN2xFWWI4TmVuUDgwcDVVOEl6R1lsMVZBZndSVTFNaXVWZ1B3QUVXNElLWVNYd2FuNWNKTWFET3lEYXUyRklaOWZ1eThlR0UxUUp6OFFBSVNXdmJLMUZDQ21OMDJHQzlzOXI0eW1TUjVRclh5Rm12YlRXRDFsL3MxNjAwL2NsYXVkZS1haS1hdHRhY2suanBn"
+    },
+    {
+      "id": "at_51630371653",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/s8kmNflq-j1tT6BiowBmel4Z6AWXN6Y2AUO7MclvPc24,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnVHEtb25mQnphNE1BT1ZBZzA1TUx0Y1pVNVBrSXh3UllsYUl1bDhfVFc0ODdSSjVVcVJfOGFqOGJRS29KLXFLUkF0TVl0Y3hKQkVvaGZsTHBJOWEzVWNVY0ZaRHhiTm1zNUgtYS1vYWxjc1F6eFpXRW0zMFNSaGxEUzdoM1ZORDFMcDdFam14WTFXUFdtYW5id2tNYzluSE9nUE51RW1IQnlGZmV3cWp4NnRCRVhELWY1cGQ4NUlwSGdxN2U0L3MxNjAwL3ZtLXRyZS1wYXBlci5qcGc"
+    },
+    {
+      "id": "at_51630371674",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sc_A1tJgNPFHoy1HakpVaXk_vPkA-pMWyoYNvDiWcuuM,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqNGtCRGMxTDB1VldRY2NrUlU1a0JndXdra2lZY1pIR2FTQ1JwRWxta21ka1I5d2d6RDZxbFVDRlF5d1ZEUUVkbFNiVnFaQ3RyTnJVXzU2S21pemp2YVBORGRjWU1FeWo4bXJQV0RjR1g4RkZpM1VnbFVkdy1LVjY3bDMzVTZwblp6M0ZfWWFpUUdDb0ZOeWZ3X3ltVTRsQTBzQUU2X1NHR1hPb2ZvcTY0YVZIY1psR01VS3JzMTFyRGh6Y0dKL3MxNjAwL2FuZHJvaWQtZ29vZ2xlLmpwZw"
+    },
+    {
+      "id": "at_51630240260",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.",
+      "source": "Eduard Kovacs via SecurityWeek",
+      "image": "https://www.inoreader.com/camo/s-kGpar75kGNf5YpKdqiAWefraqLOP9SjAXZLYnd85Q4,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9lbmNyeXB0aW9uLWNyeXB0b2dyYXBoeS5qcGVn"
+    },
+    {
+      "id": "at_51630122404",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "source": "Ionut Ilascu via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/shOrPH1nOI0XE8IdFsmXzr_LAoA5BO1dvctM1si-dCDU,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMzAvRG9jdW1lbnRfdHJpZ2dlcnNfdGVybWluYWwuanBn"
+    },
+    {
+      "id": "at_51630015836",
+      "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions",
+      "url": "https://cybersecuritynews.com/new-tarantula-stealer-malware/",
+      "summary": "Tarantula Stealer is a Windows information stealer that targets roughly 30 Chromium-based browsers as well as Firefox profiles. It looks for saved passwords and session cookies, the small pieces of data that keep users signed in to websites. It also collects browsing history, autofill entries, download records, and bookmarks, giving whoever...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sg8IYTRWow_M5IYwSlsAaYeXwMPjuAI9bAPUoWtBZh-A,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLTAzNGE4NzFiNjgtVGFyYW50dWxhLVN0ZWFsZXJfX19zLXR3by1zdGFnZS1leGVjdXRpb24tY2hhaW4tX1NvdXJjZS0tLVRocmVhdE1vbl8ud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51629773499",
+      "title": "AI DevOps Tools Power Rankings: 10 Leaders for 2027",
+      "url": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",
+      "summary": "Every change to production carries risk, and modern organisations make thousands of changes a day. The discipline of DevOps exists to make that pace survivable through automation: pipelines that build and test, infrastructure defined as code, monitoring that tells you when something breaks. The weak link has always been the human judgement in...",
+      "source": "Kavichselvan via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/siNSQYmZDokeB3Gl8O4HYrYLMKQDpCBwB_vSfkmmhc2U,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMwLTE3ZTQyOTkzOTAtZGF0YS1kb2ctLndlYnAvRmVhdHVyZWRpbWFnZQ"
+    },
+    {
+      "id": "at_51629535341",
+      "title": "ClearFake Amatera Stealer Deploys Hidden Chrome Browser After Stealing Data",
+      "url": "https://cybersecuritynews.com/clearfake-amatera-stealer/",
+      "summary": "A ClearFake-delivered Amatera Stealer sample uploaded about 2.45 MB of data from a Windows 10 workstation in 57 seconds, then left behind four more payloads. About 90 minutes later, one of those implants launched a hidden Chrome browser. The browser did not open during the initial theft. It started only after a remote server stopped dropping...",
+      "source": "Tushar Subhra Dutta via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sweb0YfYAXMYn3XgCtMBo39FsI34E8PTRqz0SrQjk55o,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLTk4YmI3ZWY5OTgtVGVsZWdyYV8uX3BoLWFydGljbGUtdXNlZC1hcy1BbWF0ZXJhLUMyLURlYWQtRHJvcC1fU291cmNlLS0tRGVjZXB0aW9uLlByb18ud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51628876519",
+      "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls",
+      "url": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/",
+      "summary": "A Linux kernel flaw dubbed BunkerBuster (CVE-2026-157642) could allow remote attackers to access SSH and other services that a server’s firewall is configured to block. Ikotas Labs disclosed the vulnerability on December 28 after researching the Linux IPv6 stack with support from OpenAI. The researchers demonstrated the firewall bypass on Ubuntu...",
+      "source": "Abinaya via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s66YwEjk5Jy_efSSz3CbdYAgnHX5aW6PZtdsqIQgVXXw,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMwLTBhODQ5MDY2NTYtTGludXgtQnVua2VyQnVzdGVyLUZsYXctTGV0cy1IYWNrZXJzLUFjY2Vzcy1TU0gtUG9ydHMtQmxvY2tlZC1ieS1GaXJld2FsbHMud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51628373335",
+      "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
+      "url": "https://cybersecuritynews.com/zoho-data-breach/",
+      "summary": "Zoho confirmed a data breach on December 30, 2026, after hackers took over two employee accounts and used one to copy information from an internal customer records system. The company said customer passwords, sign-in tokens and business data stored in Zoho applications were not compromised. It is notifying affected customers directly and warning...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sjLEf2M0gdb35xeopbmlop4lQ9ovpjanAl8wR-S2V32E,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLWNmZmRhNWI0ZDktWm9oby1EYXRhLUJyZWFjaC53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
     {
       "id": "at_51628297772",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -1456,150 +1600,6 @@
       "summary": "Healthcare’s workforce has gone remote in ways that would have been unthinkable a decade ago. Clinicians review records from home, telehealth staff connect from anywhere, billing and administrative teams work hybrid, and contractors and partners need scoped access to specific systems all of it touching protected health information that HIPAA guards....",
       "source": "Swathi via Cyber Security News",
       "image": "https://www.inoreader.com/camo/sUfQaqUb_SfTudI91fci3nNJW4vlksUbZ01W3xJthOzI,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI2LWE4NmIyM2YxNmYtbmV0c2NvcGUud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51601505991",
-      "title": "10 Business VPNs Startups Should Rank in 2027",
-      "url": "https://cybersecuritynews.com/best-business-vpn-for-startups/",
-      "summary": "A startup’s secure-access needs are shaped by how startups actually work: cloud-native from day one, remote or hybrid by default, engineering-heavy, and allergic to anything that slows the team or demands a dedicated network hire. The old idea of a VPN concentrator in an office nobody visits makes no sense here. What a startup wants...",
-      "source": "Kavichselvan via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sOzhkhT0On7DysO7cc45PboKm3k0VG84MsmD9Syf0qvA,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjIyLTI0YTJkNTUyNmEtdGFpbHNjYWxlLXZwbi1fMV8ud2VicC9GZWF0dXJlZGltYWdl"
-    },
-    {
-      "id": "at_51601506014",
-      "title": "Vim Flaw Lets Hackers Execute Commands Just by Opening a Malicious Text File",
-      "url": "https://cybersecuritynews.com/vim-command-execution-flaw/",
-      "summary": "The Vim project has patched a high-severity flaw that lets attackers run operating system commands when someone opens a malicious text file in the editor’s terminal version. The vulnerability, tracked as CVE-2026-160591, affects Vim versions before 9.2.1608. In the affected setup, opening the file is enough. The user does not have to press another...",
-      "source": "Abinaya via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sO2IKaA6BktoP7KA9hmYLjz-0gqVs8Dni55eDqBczisg,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI4LWNlZDkyNmIzYWMtVmltLUZsYXctTGV0cy1IYWNrZXJzLUV4ZWN1dGUtQ29tbWFuZHMtSnVzdC1ieS1PcGVuaW5nLWEtTWFsaWNpb3VzLVRleHQtRmlsZS53ZWJwL0ZlYXR1cmVkaW1hZ2U"
-    },
-    {
-      "id": "at_51601168460",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s8m9_XrFjM3rEUH5w9bOZiJWvytJqkmnXGEwktBErWAU,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUnUxelpQODZ6aGxHMmRIZVhLMjJfd1dQYUhTWUpvZGVwbTlyTVVzVjNocHZqY2c3eUhLVGhWMXpQanVBRjJaNm9JYXZ4clFMSnBBZ0duR19YdjlVRFZWZHQ4WThMSUM1NVhIS3JTaTJpOWw1MTJKQ2NUY0M0d2FGaVU2SDdQOGt6Y0xreHJZR3FCSW5xMFBvYVNrZlZXdjU3Uy1NenlGNEJYZ3VmcXdNMXBBSWh1bEJVaGVmSnliX2hZbmtwL3MxNjAwLzEwMDAxMzMyNzIuanBn"
-    },
-    {
-      "id": "at_51601042672",
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
-      "source": "Eduard Kovacs via SecurityWeek",
-      "image": "https://www.inoreader.com/camo/s4sVxYhgonBsWazzNZqlEHtVqiIH0VNA5P2QInbdmahk,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuc2VjdXJpdHl3ZWVrLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9Sb2dlcnMuanBlZw"
-    },
-    {
-      "id": "at_51600863055",
-      "title": "Deepfake Voice Cloning: How the Sophos Red Team Built a Tool to Perform Whaling",
-      "url": "https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling",
-      "summary": "Attackers are using cloned voices and fake video calls to authorize multimillion-dollar transfers and get valid logins without exploiting anything. Ben Jacob, Technical Lead on the Sophos Red Team, describes how he built VoiceSwap, a real-time voice cloning platform with low enough latency to hold a phone call, for whaling engagements. The post covers...",
-      "source": "via Naked Security",
-      "image": ""
-    },
-    {
-      "id": "at_51600835888",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sz8eA_M4z5Ru_nekAxQkxrrnmsx0y9zLgWFEB3FIrZS8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqdFc4TzNIZ210V2VZMW5kcDdkNU9ZaWpmQjlwV0drZ2hiZl9BYWtsZkJBUmJPem0xTlgyRnRlcmhjRU9NNGFPcUtfNGo3N1VBNXRFc3QzNmpwQXNRSDJ1WE9NNFFyc1h5T01UQmFfN0o4NzVvczNpZXVLLXNYNkluZGR5SllQel9Zc3lUX01PaWJnQU42WXotMkJQcU9meVlwcHdpQkduaU84TE1OdFNBRzQ2X1B3bll2Qm10djNJajBXTFEvczE2MDAvbWlzdHJhbC5qcGc"
-    },
-    {
-      "id": "at_51600835892",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sC8mJ3KPqud4V1a84PJ1MN0dDfZ9urOzg3a1xMfEykfE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoOG1lci0wSGUtaUFSbkVwMll0UkhaTjlFU21DeFR5ZWFWdGUtcDByOE5LRWxuREMwRnFUSm1IQWd4S0NhZHZ0TU9JZktNS01lUl9RM1NUOFlRb0dIUEdoaVcwNlFNeFN5VjZ0alZkbS1RazV0ZWgwYUJpMVRWZ1g3NGJwMEZYRDBfUW9wMXFsQ25LXy1QbU9aa0V3VlNaNjJOTHUyMTV2MmotTUtlc2lhNUItek1KV2t4d0NHYWVUQURUQjAvczE2MDAvYWN0aXZlbXEuanBn"
-    },
-    {
-      "id": "at_51600835893",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets,...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sCHl3QQFJbPpHH-TPFZRvD-YN5AdLmYqHpvc8rKUqegc,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoYTA2dkE2QkJhc1pEQ2lFUnZBOW9zMV9ua2x1Sm9JQ3pqc0VzQjdFUU1USlpmLWpURWhDMmg3SUEtZm96UXhvbjIxSnBuNXRuNHZXcEo2UDdUdm03a1JxcVpORUZpSlR0V190SERERTZXMm5nVGFxS0tteUtQaFZTVUFxdWRzaUdTQlgyanU1eUdtRzFhcExkdExMWFF3NGdaT3Noa040V2dLUkNjZ3daWHByS0hINU9YanZxaldhN0I1Y2MvczE2MDAvaGFsby5qcGc"
-    },
-    {
-      "id": "at_51600315757",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s7UxnH-JPD7D2XHtzWyga3paloVAQzmBlix1MdTPjZSE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnQmY0eWw3dEVEVnVKNmtpWHJYRTlGSjZPeGZGMmcwMUhwYWN1aVFTVWUwTkpBZ01CMkliOFl4TzVlME5KbjJjdmUzbm1ZQkU4dDJDb3VJVGNvUllYNllUUlQwS2stTHA0dnNicFJtMVNuQW0yamthVHhOTjhjaUV5QjM0cjVCZXdYZUwtX2JKYWxVUEdmSDN6SmV6NkJxTWQxakxBR3ZIcmczekhKXzkyQzR1VnRUcGh5cGhlbmh5cGhlbmlqVlhkZm5iQ2wwL3MxNjAwL3ZpbS1saW51eC5qcGc"
-    },
-    {
-      "id": "at_51600172974",
-      "title": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk",
-      "url": "https://cybersecuritynews.com/vodafone-uk-data-breach/",
-      "summary": "Vodafone UK has confirmed a data breach affecting fewer than 25,000 customers after someone gained unauthorised access to parts of its systems on 22 December 2026. Bank account numbers, sort codes and partial payment card details may have been exposed for some customers. Vodafone said the information involved varied from person to person, so...",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sRbrQtcVgaVikz1imFnLMab1ZICfidCe4Oi_2l7FHI8k,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI4LWYzOTY5ZWFiN2EtVm9kYWZvbmUtVUstRGF0YS1CcmVhY2gxLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51600029478",
-      "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected",
-      "url": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
-      "summary": "Axis Bank has confirmed that it detected a cybersecurity incident, but says digital banking and payment services continued without interruption. In its December 27 stock exchange filing, the lender said its initial assessment found no impact on operations. A detailed review is underway, and the bank has not said whether customer information was accessed....",
-      "source": "Guru Baran via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/scPYtwoLMtNdznDm591mbU0LALKd3-ZjrbsZqy6bWxds,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI4LTZiYjhmMjViMjItQXhpcy1CYW5rLWN5YmVyc2VjdXJpdHktaW5jaWRlbnQxLndlYnAvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51599668691",
-      "title": "Rogers Communications reports data breach affecting customer information",
-      "url": "https://www.scworld.com/brief/rogers-communications-reports-data-breach-affecting-customer-information",
-      "summary": "Rogers Communications has alerted customers to a data breach involving unauthorized access to an internal system used for managing residential and business accounts, based on information published by Bleeping Computer.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sgUTv4J7FnSjiClb4jes3YAU4K2qAsVNwL3rxL31rU40,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDMvMDMxMzI2X3N5c3RlbV9jb21wcm9taXNlZC5qcGc"
-    },
-    {
-      "id": "at_51599668692",
-      "title": "Google implements new safeguards for Gemini models to protect cryptographic security",
-      "url": "https://www.scworld.com/brief/google-implements-new-safeguards-for-gemini-models-to-protect-cryptographic-security",
-      "summary": "Google is implementing new guardrails for its Gemini artificial intelligence models to prevent them from being utilized to compromise widely used cryptographic schemes, according to a recent report by TechCrunch.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sP0ytYoArT8iZ-EIof1qMs8cxi_5tE9PyiVNe6b5Q8ag,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjQvMDMvQWRvYmVTdG9ja182ODk5MjM0OTNfRWRpdG9yaWFsX1VzZV9Pbmx5LmpwZw"
-    },
-    {
-      "id": "at_51599668693",
-      "title": "Russian GPS spoofing impacts thousands of British airline flights",
-      "url": "https://www.scworld.com/brief/russian-gps-spoofing-impacts-thousands-of-british-airline-flights",
-      "summary": "Following insights from Security Affairs, recent reports indicate that over 2,300 British commercial airline flights have experienced GPS spoofing incidents within the past year.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/szFbVDNQIb65HWZ2v0pFU2jCzhlFNP2GAK6CAiYtvad0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjMvMTIvMTIxNF9ydXNzaWFfZmxhZy5qcGc"
-    },
-    {
-      "id": "at_51599668694",
-      "title": "Vodafone confirms data breach affecting thousands of UK customers",
-      "url": "https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers",
-      "summary": "Following insights from Bleeping Computer, Vodafone has confirmed a security incident involving unauthorized access to its systems that impacted fewer than 25,000 customers in the United Kingdom.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/siFc-CJm7cMZswbeFcYcmf2J4VrVncoFVohSmxs2gVds,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvQWRvYmVTdG9ja18xOTMxOTg1ODMzLXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51599668695",
-      "title": "AI-driven attacks target over 50 Chinese payment firms",
-      "url": "https://www.scworld.com/brief/ai-driven-attacks-target-over-50-chinese-payment-firms",
-      "summary": "Artificial intelligence-driven cyberattacks have compromised more than 50 payment companies in China, resulting in the theft of millions of yuan, as first reported by Security Affairs.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sHKWSZ6epeAyrkc-krKeETc5ubPKxovKUPwXLNtdv78E,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDYvMDMwOTI1X2NoaW5hLmpwZw"
-    },
-    {
-      "id": "at_51599668696",
-      "title": "Prioritizing foundational security practices over emerging threats",
-      "url": "https://www.scworld.com/brief/prioritizing-foundational-security-practices-over-emerging-threats",
-      "summary": "Foundational security practices remain the most effective defense against cyberattacks despite the industry's focus on high-profile threats, according to a recent report by Dark Reading.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sV19uUJMuMVZE8Yywt-L53fWSBPxpQ7-NF0lPGmbLkFI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvQWRvYmVTdG9ja18xODI4MDgxODYzLXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51599081717",
-      "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
-      "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
-      "summary": "Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained information about some of its UK...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sWo1ToXoTJQMZeP0fMjDh7NLb5mdxshywQPJwFEEToV8,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE0LzA2L1ZPREFGT05FLmpwZw"
     }
   ]
 }

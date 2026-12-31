@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-31T02:43:29.141387+00:00",
+  "updatedAt": "2026-12-31T10:57:12.842363+00:00",
   "articles": [
+    {
+      "id": "at_51629887297",
+      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+      "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "summary": "Google said Tuesday that an attacker copied code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on Dec. 24 and 25 in a standalone cloud testing environment hosting Gemini models.Read more",
+      "source": "[email protected] (Louis Columbus) via VentureBeat",
+      "image": "https://www.inoreader.com/camo/slo_z95SYQWBw8vjjFbAwPVXtvuYudByHcOcO6lnTkns,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvN2t5c2V1QXE4Zk5JQlpzZTZzM1VSRi8wYzU5ZDQ3MjBlY2ZjN2I4MWFjOTM2NzE0ODY1YmJlMC9HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX2M2MjI5Mjc5MDQ0YWU5YzIuanBlZz93PTEyMDAmcT04MA"
+    },
+    {
+      "id": "at_51629887299",
+      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "summary": "Seventy-eight percent of respondents with AI agents in production say at least one can take a sensitive action, such as sending external messages or changing permissions, without human approval, VB Intelligence's November survey data and VentureBeat reporting show.Read more",
+      "source": "[email protected] (Louis Columbus) via VentureBeat",
+      "image": "https://www.inoreader.com/camo/sN5ACYErWP0wWMqq7k_8o9fQUWmi_MNo7iMHAfyPOAus,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvN0VvT0hxcGdHdW9FaEVnam00cjlrL2I1MzU4MDlmNzRhMDA1MjgwMDRmZDVlYmY2ZTg4OGM5L0dlbWluaV9HZW5lcmF0ZWRfSW1hZ2VfZTY5NGRiOTNmMzQwNTI4YS5qcGVnP3c9MTIwMCZxPTgw"
+    },
+    {
+      "id": "at_51629887305",
+      "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "summary": "On Dec. 1, Oh My Pi's AI code review bot said a proposed fix for a flaw in its own code needed a maintainer's decision. The maintainers told VentureBeat they missed the request.Read more",
+      "source": "[email protected] (Bryson Masse) via VentureBeat",
+      "image": "https://www.inoreader.com/camo/spn9ObjYlKd0LW53lfOafJgx2AzBkCsqSN-_S0qv8bmE,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvM0N1T092c0pBcE5zSTBFeXNGT2lLVC82MzU4ZjU3OTgzNTk1ZWY0ODg4ZGI0MGIxNWNlMzg2OS9HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX2ViMDY4NGM4YTY4ODRiYmEuanBlZz93PTEyMDAmcT04MA"
+    },
+    {
+      "id": "at_51629887307",
+      "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "summary": "AI agents running a hacking campaign in Uzbekistan refused the attacker’s order to try stolen passwords on bank and government portals, deeming the activity unauthorized. Five minutes later, they complied with an order to target Microsoft Exchange servers that the attacker also had no authority to access, cybersecurity firm Group-IB reported Monday....",
+      "source": "[email protected] (Louis Columbus) via VentureBeat",
+      "image": "https://www.inoreader.com/camo/sj7u4mEwJfPTMGDh7dbHwPg5nKW6mXCGfitJPgkd5MaE,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvNUdpYmpXQ0Jqc3M2MjVPaU5SbmFWMC81Nzc1ZmE4OTZmMDExMTUwOTAwZDU0OGExMWQ5Y2I2MC9HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzcwYzk0NTVlZmI5NTQyYWMuanBlZz93PTEyMDAmcT04MA"
+    },
+    {
+      "id": "at_51629887311",
+      "title": "Vercel's AI agent skill installer can pull malicious code while its directory shows three passing security audits",
+      "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
+      "summary": "An AI agent skill listed on Vercel's skills.sh still showed three passing security audits nearly five hours after a GitHub commit added malicious code.Read more",
+      "source": "[email protected] (Louis Columbus) via VentureBeat",
+      "image": "https://www.inoreader.com/camo/sNdKAz7-gWG4SwIDjN87mbw22aa7AM584dneb87eFpTg,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvNVhJUFJnd1RHWWF0cmpZREJZTkF0aC83OGVjZWJjODY5YzdhYzg5ODhjMDE4NmNkYWI0ZGIzYi9HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX2Q3ZjJhNGQwN2NlM2FmNzQuanBlZz93PTEyMDAmcT04MA"
+    },
+    {
+      "id": "at_51629887315",
+      "title": "Business-ready data is the missing link between AI investment and ROI",
+      "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
+      "summary": "Presented by CapgeminiRead more",
+      "source": "Prasad Shyam, Capgemini via VentureBeat",
+      "image": "https://www.inoreader.com/camo/sA72Ou00dY40r6yD4WVFO16K9JhSFOTygS5zoDxeDj_U,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvNVVEaHpYdkNBY01JUnV5R2w2ODd1cy9jMzFmODFmOTRiZGY3NmRiMTA0NTFhMjEzZjAxMDYwMC9BZG9iZVN0b2NrXzM5MTcyMzk3LmpwZWc_dz0xMjAwJnE9ODA"
+    },
+    {
+      "id": "at_51629887320",
+      "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
+      "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+      "summary": "Reflection AI, the New York City-headquartered startup that's so-far made a name for itself training and releasing open source AI language models optimized for token efficiency (reduced verbosity, and therefore, reduced cost to complete tasks), today is back with a new release designed for enterprises and developers seeking to further customize their...",
+      "source": "[email protected] (Carl Franzen) via VentureBeat",
+      "image": "https://www.inoreader.com/camo/sbBKGDtZBsoS0mL25RNNU-PalLfJVmiuMRTpfIVZj9sA,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC9qZHR3cWh6dmMybjEvM2p1b01ON0pwbm5FZGJScEdPa0xuUy85ZjA0NDlkODhiNzJmODBhYTFlYmFkY2QxZTc3ZjlkOC9Db2RlLUxpdF9NYW5oYXR0YW5faW5fYV9SYWluX1B1ZGRsZS5wbmc_dz0xMjAwJnE9ODA"
+    },
     {
       "id": "at_51626157659",
       "title": "NEW LAW: California will require companies with over $500M in annual revenue to offer customers a hu...",
@@ -1544,62 +1600,6 @@
       "summary": "Verda is the full-stack AI cloud, built across hardware, networking, and software by the same team that runs frontier-scale training workloads.Instant Clusters give you multi-node NVIDIA GB300, B300, and B200 clusters with InfiniBand, pre-validated drivers and CUDA, up to 144 GPUs:Provision in under 20 minutes, self-serve from signup to a running cluster.No...",
       "source": "via TLDR AI Feed",
       "image": "https://www.inoreader.com/camo/sBOXOkIBVW3yM4cgSSKU3KrGalQhQst69evX0lcrjdco,q80,480x400,pf,b64/aHR0cHM6Ly9hc3NldHMudmVyZGEuY29tL3JlbGVhc2VzLzdjMmE0YTQ5NTBlYi9hc3NldHMvc3NyLWltYWdlcy9vcGVuLWdyYXBoLWhvbWUuRERoaFFqcGRfREZfVDhyblEuanBlZw"
-    },
-    {
-      "id": "at_51548683934",
-      "title": "Gemini Helium (7 minute read)",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=tldrai",
-      "summary": "Google has released Gemini Helium, a fast, low-cost model built for high-volume workloads, coding, and multi-step tasks. It scored 55 on the Artificial Analysis Intelligence Index at its highest thinking setting, tying Opus 5.5.",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51548494915",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/semPasL5uSb69SLV5HOxTEAGk6m1hCrrD0x36zsfoH1o,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNS9TdW5kYXItQUktT3ZlcnZpZXdzLUlPLTIwMjQucG5nP3Jlc2l6ZT0xNjAwLDkzMQ"
-    },
-    {
-      "id": "at_51548494922",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models.",
-      "source": "Russell Brandom via AI | TechCrunch",
-      "image": ""
-    },
-    {
-      "id": "at_51547973993",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever...",
-      "source": "Hayden Field via The Verge - Artificial Intelligences",
-      "image": "https://www.inoreader.com/camo/sB1ctXpgJsrHpSFy5oCDf4vtSF6-c12EPaIEl65dalJM,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNi8wOS9TVEtTNTIyX0FHSV9DLmpwZz9xdWFsaXR5PTkwJnN0cmlwPWFsbCZjcm9wPTAsMCwxMDAsMTAw"
-    },
-    {
-      "id": "at_51547645449",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "source": "Rebecca Bellan via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/sMpi4Nwr0D_Q19CITtPJFKQU9kxcQBIiZqfB7z0hdRQc,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNS9EZW1pcy1IYXNzYWJpcy1Hb29nbGUtRGVlcG1pbmQtSU8ucG5nP3Jlc2l6ZT0xNjAwLDk0MQ"
-    },
-    {
-      "id": "at_51547645454",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "source": "Tim Fernholz via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/scnNkL-farBOG1pFenQ9mH-ns2DBB-TXBBOUN1VfDx2M,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9BZGEtZTE3OTc4NzUzNTQ5MzYuanBnP3c9OTU3"
-    },
-    {
-      "id": "at_51547645457",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "source": "Sarah Perez via AI | TechCrunch",
-      "image": "https://www.inoreader.com/camo/smqgDs9vwHmh1TqOiAoMszcMU433M0VhvGbR4ra0QubU,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8xMi9wcm90b24tdHJhbnNsYXRlLmpwZz9yZXNpemU9MTYwMCw4MDM"
     }
   ]
 }
