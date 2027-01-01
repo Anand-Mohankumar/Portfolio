@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-31T18:46:45.730559+00:00",
+  "updatedAt": "2027-01-01T00:37:26.859204+00:00",
   "articles": [
+    {
+      "id": "at_51636202219",
+      "title": "AI will redefine vulnerability management and remediation in 2027",
+      "url": "https://www.scworld.com/feature/ai-will-redefine-vulnerability-management-and-remediation-in-2027",
+      "summary": "AI-driven vulnerability discovery will force security teams to rethink patching and containment.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sCss0AJ_0cL4usinTvAzWt1qo1-MyUVA-QZP2lFvGNIw,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIzMTI2X2FpX3ZpYmVfY29kaW5nLmpwZw"
+    },
+    {
+      "id": "at_51636202220",
+      "title": "The SOC's biggest vulnerability is turning out to be its operating model",
+      "url": "https://www.scworld.com/perspective/the-socs-biggest-vulnerability-is-turning-out-to-be-its-operating-model",
+      "summary": "AI-driven attacks demand faster SOC decisions, broader threat coverage and stronger human expertise.",
+      "source": "Tom Findling via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/sp_Hj-BG6jxrdUJq1BIh0G3azpBhjTfQQnYralbNa9SY,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIzMTI2X2N5YmVyc2VjdXJpdHlfdGhyZWF0X2FsZXJ0LmpwZw"
+    },
+    {
+      "id": "at_51635303918",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/sGeFh0cNsaaEmkVt2PqT-vD8mtc8JoockXEXj7Kv87j8,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMzEvdmlyZ2luaWEtZmxhZy5qcGc"
+    },
+    {
+      "id": "at_51634939805",
+      "title": "AI-assisted cyberattacks force banks worldwide to bolster defenses",
+      "url": "https://www.scworld.com/news/ai-assisted-cyberattacks-force-banks-worldwide-to-bolster-defenses",
+      "summary": "A global wave of AI-assisted cyberattacks forces banks to prioritize security and resilience.",
+      "source": "Steve Zurier via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/spkMQuq4Rej-7JLOg8KlsJuaxXdOKXWsV9dxuUgKf3Nc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIzMTI2X2JhbmtpbmcuanBn"
+    },
+    {
+      "id": "at_51634622457",
+      "title": "Entrust acquires PlainID to secure enterprise AI agents",
+      "url": "https://www.scworld.com/brief/entrust-acquires-plainid-to-secure-enterprise-ai-agents",
+      "summary": "According to Silicon Angle, Entrust Corp. has acquired PlainID Ltd. to address the security challenges posed by the rapid proliferation of autonomous artificial intelligence agents in enterprise environments.",
+      "source": "SC Staff via Latest articles from SC Magazine",
+      "image": "https://www.inoreader.com/camo/srIT3zGC71SuRX5Gy-qfehPN5CpYh-uFrGMzwxsn-XSM,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvQWRvYmVTdG9ja18yMDM3MTQ5OTQ4X01vZGVybkZpbGVzLTE2eDktY3JvcC1zY2FsZWQuanBlZw"
+    },
+    {
+      "id": "at_51634582380",
+      "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+      "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+      "summary": "Hackers targeted Google and Anthropic in attempts to steal valuable AI technology, but only Google’s breach resulted in data theft. Anthropic has confirmed that attackers tried to break into its systems around the same time as the Google Gemini breach. The attempt failed, preventing another major security incident. The company revealed...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
     {
       "id": "at_51634284020",
       "title": "SynkLoader malware used in fake IT support campaigns to exfiltrate data",
@@ -1479,7 +1527,7 @@
       "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
       "summary": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now removed the feature from its...",
       "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/seuEbfG0fio6rryyUFFT8yGZOmy5j8A4lTIyN7IKdq4I,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzAyL0FudGhyb3BpYy1DbGF1ZGUtQ29kZS1TZWN1cml0eS5wbmc"
+      "image": ""
     },
     {
       "id": "at_51606473498",
@@ -1552,54 +1600,6 @@
       "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
       "source": "Bill Toulas via Bleeping Computer",
       "image": "https://www.inoreader.com/camo/s6IGTnbZGoZOcR6qre0tMXq-jvK6vIW42-6cudCB6Itw,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMTIvYW50aHJvcGljLmpwZw"
-    },
-    {
-      "id": "at_51605014999",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s3zSBcybcrH1b-skvAfkrr8bs9gxw0s-zAz0B-5kS9FI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjgvRXhjaGFuZ2UtT25saW5lLmpwZw"
-    },
-    {
-      "id": "at_51604868645",
-      "title": "ZeroTier discloses security breach involving potential exposure of controller keys",
-      "url": "https://www.scworld.com/brief/zerotier-discloses-security-breach-involving-potential-exposure-of-controller-keys",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sSEEG22NK4OBp240pp9AybVHSn8wbRuZ0b7q2AJbgim8,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTg2OTA2NjQxLTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51604868646",
-      "title": "Kali Linux 2026.4 release adds new tools and GNOME 51 support",
-      "url": "https://www.scworld.com/brief/kali-linux-2026-4-release-adds-new-tools-and-gnome-51-support",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/she6byAmv3cFMIFLXcDkqlLSL48-WPDA0gYOtkc0Bch0,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18xNzM0MDQ1OTA2LTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51604868647",
-      "title": "Critical vulnerability discovered in HaloPSA platform",
-      "url": "https://www.scworld.com/brief/critical-vulnerability-discovered-in-halopsa-platform",
-      "summary": "",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s8ldtkUU0sBhlyUNiyzxZq7Tw9FfBDajrCBwEZB5XSBI,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjAzNDA2NzY3LTEtc2NhbGVkLmpwZWc"
-    },
-    {
-      "id": "at_51604593809",
-      "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
-      "url": "https://cybersecuritynews.com/fake-teams-meetings/",
-      "summary": "North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cloverworm and also known as BlueNoroff, stole nearly two terabytes of data, including crypto wallet files, recovery phrases, and corporate credentials....",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/sCa75Ow3csji5iKsnVsJ9xWqG9WrNn_yXwrO6jbwU0rg,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI4LTM1MGEyYjZkOGQtVGhlLWZha2UtTWljcm9zb2Z0LVRlYW1zLWludGVyZmFjZS1kaXNwbGF5ZWQtdG8tdmljdGltcy1fU291cmNlLS0tU3ltYW50ZWNfLmpwZWcvRmVhdHVyZWRpbWFnZQ"
-    },
-    {
-      "id": "at_51604593811",
-      "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
-      "url": "https://cybersecuritynews.com/ai-hacking-agents/",
-      "summary": "A single operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure in just over 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other businesses. One of those systems was later identified as a honeypot, a decoy designed to attract...",
-      "source": "Tushar Subhra Dutta via Cyber Security News",
-      "image": "https://www.inoreader.com/camo/s7sz3bIllIZuolYTc7AQDkUQrLl68r0tEEu2H9mTurco,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjI4LTgxMTYwMTE4NzgtRGlyZWN0b3J5LWxpc3RpbmctX1NvdXJjZS0tLUdyb3VwLUlCXy53ZWJwL0ZlYXR1cmVkaW1hZ2U"
     }
   ]
 }
