@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2027-01-01T00:37:26.859204+00:00",
+  "updatedAt": "2027-01-01T08:21:22.109916+00:00",
   "articles": [
+    {
+      "id": "at_51637936528",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sDNlQXcjO5Wf-Hld4Zd9CpluG28Jw03QIZYVE7oztudQ,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VodWFicGdXV19QOFZ5Rl91VllleWd5STVsTktCNndramdfeU9qdHdNcnBkYzZUWjZlaG5wUFhmZ09QZ2tSN1J3WXdPUk90Tjk2QmJJRi1VaHhrbElzT21qYlJyNXRCVHBvQnlIYjJfZDV5dk9DRjdmeUtVU1V0aDlCZ2FIMUd6MGJvdzJwRjJURVF1MGNwMW1vOGZ4QVRfMkFKeUx5MFFXcW1aV1NXMV9UcDliSHA2T1huVTc3NXcwMGVfeEJJL3MxNjAwLzEwMDAxMzY0OTQucG5n"
+    },
+    {
+      "id": "at_51637936535",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/smSR-7vlB84_mJMpjW_vA8Z9mxCBsrelPeGuD3dj9enM,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqalZqb1FXaThGbFJCa2tqZU44TktJc3dzSklONHhVaU9peVg5VjZtVzhPZ216QjBaa3Mzc3prQzU5OE1BVTZhbDhoazZvRHlUd1BpMmlRZEROVWZFeThZNldINk8xSlpyM1QwaEZIOEtJTzRUaW92SU1tdE5WODdSWXByU2J2ZWJYUnBxNS1MZlpfaGJxVnpKVG15cGtEbFNHVV9JNlZrbnpHQnZZb1hhRkk2a1NNOVIycGhsS1Nob25LQTQ2L3MxNjAwLzEwMDAxMzY0OTIuanBn"
+    },
+    {
+      "id": "at_51637709425",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sNF9P5LIru7mr1Zq7zGLcr8ypac0lqSf24EGH_U-rjtI,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpN08xYUdLM2x1Ui1jOWx5MmpzY0s3NWdzcUR0LUo4UXk4MmtVd19kS19oSWRLdnJtSE52cXY0clhhRTNGcXg3cTdoSUZTdFNhWEU2ZFVsLUxKTkY2OGRmbHBjbE1YRDhmeEhoeFZJRjI3eVVMWHZyVHcwRGVGWThlY3N5NXE4QmpETGVIVjJVcmtUMzlHWjUxLVNEZmlDMHI2eGQtYlEzMjF6MGNjWFZPY2xYWmp4MmRKTVRjVkpMSjlHd29oL3MxNjAwLzEwMDAxMzY0NDYuanBn"
+    },
+    {
+      "id": "at_51637603747",
+      "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
+      "url": "https://cybersecuritynews.com/gemini-4-neon-2/",
+      "summary": "Google’s unreleased Gemini 4 Neon 2 AI identified a deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The issue surfaced in a commit selected as a control because it had no known follow-up fix. The Sashiko design document says the team checked the finding against the mainline Linux v7.4-rc1 source...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sw_CN8LFeSjj8dtbaCKgHqZUrgDLmDXVHAo_5vb1TZS4,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjYxMjMxLTI0M2QwMWZlNjktR2VtaW5pLTQtTmVvbi0yLUxpbnV4LWtlcm5lbC1kZWFkbG9jay53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51637466078",
+      "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+      "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+      "summary": "Hackers who breached Foxit’s Admin Console obtained credentials tied to customer integrations and used stolen application secrets to sign in to Microsoft Entra ID. In its December 31 incident notice, Foxit said attackers accessed some client secrets used for directory synchronization, along with credentials for SAML single sign-on. The company...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sq-jtWSJpjux7BW1YJBlD7UnErIZnoYWMpD1WNAXgoe8,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjcwMTAxLTZkYTllZDg3NDEtRm94aXQtTWljcm9zb2Z0LUVudHJhLUlELUJyZWFjaC53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
+    {
+      "id": "at_51637119054",
+      "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+      "url": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
+      "summary": "Hackers deployed the d0wnp0ur exploit kit on live websites about 14 hours after a researcher published code targeting an iOS 27 Safari vulnerability. The kit tries to steal iPhone login cookies, but researchers have not confirmed that the attackers succeeded. Opening a website that carries the code can start an attack on a vulnerable iPhone without...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/s5f-w9bFO1JNXrH1z4bzz2nd-oaQOTS60_aZmfvxJidk,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjcwMTAxLTcyZDU5YzBmM2UtZDB3bnAwdXItaXMtYnVpbHQud2VicC9GZWF0dXJlZGltYWdl"
+    },
+    {
+      "id": "at_51637050648",
+      "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+      "url": "https://cybersecuritynews.com/zapier-data-breach/",
+      "summary": "Zapier has confirmed a data breach involving customer records and automated workflow settings. In a December 31 security bulletin, the company said an unauthorized third party used a staff account to access Looker, its internal analytics tool. From March 30 through July 27, 2026, the third party used the account’s existing permissions to query...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/spv65QEEo-W5zIfXfgdqy3V6mQ_1jy1Eu3aQU8MoXBuA,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjcwMTAxLTJmOWQ1NDdhODgtWmFwaWVyLWRhdGEtYnJlYWNoLndlYnAvRmVhdHVyZWRpbWFnZQ"
+    },
+    {
+      "id": "at_51636728595",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sYTqePuaQIn10cgKbtf97GosiWDB4BJUvszZeBvGV_Hw,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VnUG5iYXpLQjRWdVk2NVZwM1B6UkRiWl9OLUNiNDFZam5RSGxINzFxOFBwdjUzekZxajZHVl9SX19vQXBFMGJxbHhYS1ZzQ3NLMWVZcHU1VTlZX0VmTU92bGJZekhaMkd1NFdXalpYbGNOZUdtWGtiOTNWdGRaUXhfZE1Dc2FaeWNUMnBBc0xvQ1dvMlFkVkQtNHdERzRENEhxc2NtSGlzUzRDWFlRb2c3LTR1U0VrZm5wT2otQjZZMFNhTHNSL3MxNjAwL3R0LWRheS5qcGc"
+    },
     {
       "id": "at_51636202219",
       "title": "AI will redefine vulnerability management and remediation in 2027",
@@ -1536,70 +1600,6 @@
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software...",
       "source": "[email protected] (The Hacker News) via The Hacker News",
       "image": "https://www.inoreader.com/camo/szqJbbWyjcRyqNW41zOEqgwu4tYLjmOzwBtMJGKUwOb8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqNFNyc05qUDRyQ3Jabk1wa2lFS1NVODl6Y09xYUdVS1VDajZ6ZDF2WnhWSG1xaVVreUtuZnlNckxnZE9oLXM2Q1F1c3E2VFh2cGZ3bUl2QVU0bmFIUkx6bXlyRElieGVVVkRtRVBwMFNFNkFiREpWQVNETFQ1cWhGOW1NaTdid0VnNW9jRVgwVUFjSHcyN1l3dFJHQVIySjZiNDNoZXNDZUVPOVBZUW4xTXZJeWZhdkhnTFh2dFhQaVdqSUpPL3MxNjAwL2MtcmVjYXAucG5n"
-    },
-    {
-      "id": "at_51605846242",
-      "title": "What 2026 taught us about trusting our own defenses",
-      "url": "https://www.scworld.com/perspective/what-2026-taught-us-about-trusting-our-own-defenses",
-      "summary": "For security teams, “we assume it works” does not cut it in the AI era.",
-      "source": "Matthew Andriani via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/swomZtNboP3kwlV1aqri69yw2uqOBamnKw2TXJVjxxjs,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMTg1MDMxNDAxLWNvcHktSkIuanBn"
-    },
-    {
-      "id": "at_51605837853",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sRgOh9bivU3D8KKW7aSpVFcoFvG2UNFVTlpfvoaf3sBE,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoZXQ5VTRYRjl5LTduZUxoQWtYTm1IeV9KYy1zSHpaWlRIOTVydVZzUS14ZUxCNmdaeWc1TXExdE9XQVZrTXVKbEVCbjRXV2xqeGVCVHpid2tuX0xxdVdqcXF5ckFyUkthcEpKRlpiNXZjUFJneWpnX0N0MnJQVXhmd1NWUUxJeWxVWTVYS1FUdGtnZ19kUHo5ZkJKYzBJSFZ0OGZPcUhIWVlleHZYTFB5cl9FMElUQkpUZXFJZlN4YWpwUklfL3MxNjAwL2xsbS1rZXlzLmpwZw"
-    },
-    {
-      "id": "at_51605837884",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/s3-zQq6iYzMXSrxzVPBkYJjrtAvd-YaxKA3HFhXFYgmY,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqUGZLaDNQRXluTVdOS3RxV1N3Y2pXTnUxWUZyYmIwa1piUXhsNXRBUjlDUm9jQlJUUGJtTUJvZjZYcWZSQUxCdFAwZ001RGRyU3NMUGtPQzVjSHR6WnhHMlZDdUhvQk1MX2Q4eFR2bjg4VE9xQ215UDdXVEx5Y3F2QjZUbkk1WTN1U0dQRjFIRjVYTEx6RnBCQ29VeEZMYVpSeE1SSTZ1SHpZWUxESnpickF2b0NuU2tOXzhDNUNIdE5yVkFwL3MxNjAwL2FkYWxmbG93LmpwZw"
-    },
-    {
-      "id": "at_51605837898",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question,...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sStsxCbS2jThg4O1XwhjMz0m01jQLEtSP6DkbfYZtHiA,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqQzk1S1k5d0k2THJXcWZ6QVBMRDNGNU5ScjVhN3UydkxKRUFrS2M2RHY4b0Z3eXBISHpTSGpOZ1NYWjdSOHRVWS1Ia1FMLXBSazVweU5sS0JkR1BmT1pkU1JVbEF4UVVQMTE1UHBlX3pBV2NseWhadXZzVFVHdEVMa0wzbG9XMld6RG9GbjYwWlpnTlMtbGFORHRCTkk4MWlXbWRMcDAzZTZvSFM4bUtTY28zVHVHbW1fZUJvVllib3VuN1BsL3MxNjAwL25wbS1zdmcuanBn"
-    },
-    {
-      "id": "at_51605837941",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/sk5bcfThPKMSn0c6FkDbCwC5DCI5LN3TtQOfdr-Xxjf0,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqclpWMGtYT0M2SU4xUUhCdDgzeWZhX1E2aGFtMFJHdk5qUHk3b3lJQjg2cXF6NkxVcUtnRkpsQWRGSldXVm1paGVhbVdVX1BCTkMwWXJwc0RvdTVCc2JCcmNPNUFKVDU2MHZyUmpiSlBEcHktNTJqSDN2WEtwVGpiTzdTWUEwYWVxelR5RTNTN1RoWExEakdDU0dmQXNXX2FWMVdfZUlHblZjcFFtTmNEOXNnd0VQSHJiT1c1eHBUaHIya3N2L3MxNjAwL2dlbWluaS1haS5qcGc"
-    },
-    {
-      "id": "at_51605492613",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "source": "Sergiu Gatlan via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/ssSSVcawKC397H8WWfOqK3PGSUXxEffGlC3Xd8aagfeI,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjgvTWlzdHJhbC1BSS5qcGc"
-    },
-    {
-      "id": "at_51605409638",
-      "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry",
-      "url": "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html",
-      "summary": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security, an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry. Todesco was just 22 when he founded the company,...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": "https://www.inoreader.com/camo/sH_QbbuElQAdw0wnKSPDkhh7RYxWEapJsU-N7y8KgWJo,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI2LzEyL2ltYWdlLTU3LnBuZw"
-    },
-    {
-      "id": "at_51605314499",
-      "title": "Anthropic removes Claude app system scanner after backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/s6IGTnbZGoZOcR6qre0tMXq-jvK6vIW42-6cudCB6Itw,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMTIvYW50aHJvcGljLmpwZw"
     }
   ]
 }
