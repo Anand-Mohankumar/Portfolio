@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2027-01-01T17:26:03.809889+00:00",
+  "updatedAt": "2027-01-01T23:39:30.518640+00:00",
   "articles": [
+    {
+      "id": "at_51642409732",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and...",
+      "source": "Sean Hollister via The Verge - Artificial Intelligences",
+      "image": "https://www.inoreader.com/camo/sAn-znZ3zEuqQL9_8l29LUo7GhJLzx9omWNUVOg2ytgg,q80,480x400,pf,b64/aHR0cHM6Ly9wbGF0Zm9ybS50aGV2ZXJnZS5jb20vd3AtY29udGVudC91cGxvYWRzL3NpdGVzLzIvMjAyNS8wOC9wbGF1ZC1ub3RlLXByby5wbmc_cXVhbGl0eT05MCZzdHJpcD1hbGwmY3JvcD0wLDAsMTAwLDEwMA"
+    },
+    {
+      "id": "at_51641509997",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "source": "Aisha Malik via AI | TechCrunch",
+      "image": "https://www.inoreader.com/camo/s8PDHjqzf8cDax08yNV-lcf367iyWtLhEAVNx1Dsy9Lo,q80,480x400,pf,b64/aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNC8wNi9zb2NpYWwtbWVkaWEtaWNvbnMuanBnP3Jlc2l6ZT0xNjAwLDEwNjQ"
+    },
     {
       "id": "at_51641114049",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -1582,22 +1598,6 @@
       "title": "The bitter lesson is still upon us (42 minute read)",
       "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/?utm_source=tldrai",
       "summary": "The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology...",
-      "source": "via TLDR AI Feed",
-      "image": ""
-    },
-    {
-      "id": "at_51548683910",
-      "title": "🆕 What's new in Gemini: Universal agent rollout with open model choice & Gemini Helium (Sponsor)",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent?e=48754805&amp;utm_source=tldr&amp;utm_medium=email&amp;utm_campaign=FY26-Q4-northam-NOR10000012-email-oi-na-named-tldr-newsletter-ai-21dec2026&amp;utm_content=tldr-ai-21dec2026&amp;utm_term=-",
-      "summary": "Now rolling out globally, Google Cloud's Gemini agent adds Gemini Neon, along with third-party models (including OpenAI), specialized coworker agents, and 300+ MCP connectors. Plus, the new Gemini Helium model is available in Gemini for business via API and Google Antigravity. Read the Gemini agent launch blog or explore Gemini Helium.",
-      "source": "via TLDR AI Feed",
-      "image": "https://www.inoreader.com/camo/skP7zC7VxRoxFHUAnfaGkEdADrOGItF4ij4tDKGnEBGQ,q80,480x400,pf,b64/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2d3ZWItY2xvdWRibG9nLXB1Ymxpc2gvaW1hZ2VzLzEyXzlfaGVyb19zbGlkZXNfMi5tYXgtMjUwMHgyNTAwLnBuZw"
-    },
-    {
-      "id": "at_51548683914",
-      "title": "How OpenAI built streamed Intelligent UI inside ChatGPT (18 minute read)",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui/?utm_source=tldrai",
-      "summary": "OpenAI built Intelligent UI so ChatGPT can answer with an interface designed for that answer, after Markdown proved limited to text and inline HTML proved too slow to generate and awkward inside mobile apps. The model composes each interface from low-level components in JSX, with interactivity through JavaScript, and a new server-side compiler, client...",
       "source": "via TLDR AI Feed",
       "image": ""
     }

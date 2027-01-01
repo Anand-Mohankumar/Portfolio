@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2027-01-01T17:26:03.707253+00:00",
+  "updatedAt": "2027-01-01T23:39:30.215450+00:00",
   "articles": [
+    {
+      "id": "at_51642653017",
+      "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+      "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
+      "summary": "Zoho says two employees were tricked into sharing credentials, exposing customer contact and business records but not application data or passwords. Zoho has confirmed an incident that should concern every company: two employees in customer-facing roles were tricked into giving an attacker their login details. “We are publishing this...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51641836465",
+      "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+      "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html",
+      "summary": "Linux/VC2 is a stealthy IoT botnet combining DDoS attacks, proxy abuse and remote control to compromise Linux devices. A new Linux botnet called Linux/VC2 is targeting internet-connected devices, including routers, IP cameras, DVRs and small Linux servers. The malware combines DDoS capabilities, proxy services and remote system control, turning...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sbjiZn18RD8nIk-EHhvktOGlue4T4jnbEf0BMtvOdBa4,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI3LzAxL2ltYWdlLTIucG5n"
+    },
+    {
+      "id": "at_51641836468",
+      "title": "U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. CISA adds Halo Service Solutions HaloPSA vulnerability CVE-2026-160777 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Halo Service Solutions HaloPSA flaw, tracked as CVE-2026-160777 (CVSS score 4.0 of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog. ...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51641513675",
+      "title": "North Korea, Where Cybercrime Pays the State’s Bills",
+      "url": "https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html",
+      "summary": "North Korea uses crypto theft, cyberattacks and fake IT workers to generate billions in revenue and help fund its state programs. North Korea uses crypto theft, cyberattacks and fake IT workers to generate billions in revenue and help fund its state programs. On October 29, 2026, about $6.4 billion left Binance‘s wallets, most of it...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/shCgh-tbfyKB1XjTaV9ERo7yDoO_qR16WEOqrZIvmPiU,q80,480x400,pf,b64/aHR0cHM6Ly9pMC53cC5jb20vc2VjdXJpdHlhZmZhaXJzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAyNy8wMS9pbWFnZS0xLnBuZz93PTEyMDAmc3NsPTE"
+    },
     {
       "id": "at_51640009465",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -1568,38 +1600,6 @@
       "summary": "Based on information from Statescoop, California is implementing a streamlined risk assessment process for generative artificial intelligence tools used by state agencies.",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/sqJn4ypXYSeiE_V3DEvBjraK3fxtntN--fhcTriNOp6E,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDkvMDkxMTI1X2xsbS5qcGc"
-    },
-    {
-      "id": "at_51608832560",
-      "title": "Microsoft to disable SMTP basic authentication in Exchange Online",
-      "url": "https://www.scworld.com/brief/microsoft-to-disable-smtp-basic-authentication-in-exchange-online",
-      "summary": "Microsoft will begin disabling SMTP basic authentication by default for Exchange Online tenants in late January 2027 to improve security across its cloud email platform, according to a recent report by Bleeping Computer.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/shH4QQCZ2DzwlGja3IildGbtMnRfVVKNrNxlnOGIgGAg,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDQvMDQyMTI1X21pY3Jvc29mdF9sb2dvLmpwZw"
-    },
-    {
-      "id": "at_51608832561",
-      "title": "AI-powered cyberattacks threaten global banking security",
-      "url": "https://www.scworld.com/brief/ai-powered-cyberattacks-threaten-global-banking-security",
-      "summary": "Per Security Affairs, the financial sector is facing an escalating wave of cyberattacks that exploit digital vulnerabilities, disrupt payment services and compromise sensitive customer data.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sEIbjejV4fUs5CzJHUEsnaJj9AYFF0-UbqroYLWMln8Y,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjE3NjMxNDc2LXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51608832562",
-      "title": "Dataflow Security faces scrutiny over ties to Israeli intelligence",
-      "url": "https://www.scworld.com/brief/dataflow-security-faces-scrutiny-over-ties-to-israeli-intelligence",
-      "summary": "Dataflow Security, an Italian cyberweapons firm, has developed deep operational links to the Israeli intelligence community, sparking concerns regarding the oversight of its offensive exploit sales, as first reported by Security Affairs.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/s4OUUoHx57AbyFKxGppkibLMm1fArpIB4-rcjGtOd0rU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvQWRvYmVTdG9ja18yMjAxOTA3NTMwLXNjYWxlZC5qcGVn"
-    },
-    {
-      "id": "at_51608552169",
-      "title": "Springer Nature investigates cyberattack on digital platforms",
-      "url": "https://www.scworld.com/brief/springer-nature-investigates-cyberattack-on-digital-platforms",
-      "summary": "Following insights from Bleeping Computer, academic publisher Springer Nature has taken several digital platforms and systems offline after detecting a cyberattack on Dec. 24.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sUGb-FZ4roXukSCtYW19-EeqT1D0xSEVKA3cTAUCpDVc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwODI2X3NlcnZpY2VfZG93bi5qcGc"
     }
   ]
 }
