@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2027-01-01T08:21:22.109916+00:00",
+  "updatedAt": "2027-01-01T17:26:03.707253+00:00",
   "articles": [
+    {
+      "id": "at_51640009465",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "source": "Lawrence Abrams via Bleeping Computer",
+      "image": "https://www.inoreader.com/camo/s-uDSjPuzt65kh7Oza38TDkEURJqQLUAC5269qIS-lno,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMzEvYXBwbGUtcmFpbmluZy5qcGc"
+    },
+    {
+      "id": "at_51639744871",
+      "title": "Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor",
+      "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
+      "summary": "Anthropic accidentally shared Claude chat titles and some location data with fraud vendor Sift, raising privacy concerns among users. Anthropic has told its users that it shared more personal information than intended with a company that helps detect fraud. The data included chat titles, project names and, in some cases, phone location data....",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": ""
+    },
+    {
+      "id": "at_51639426478",
+      "title": "Cyberattacks Disrupt Services of European Banks",
+      "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+      "summary": "European Banks restrict online services as AI-powered cyberattacks disrupt operations across six countries and raise fears of a wider crisis. European Banks are facing a new wave of AI-powered cyberattacks. Tens of banks across multiple countries have restricted their online services over the past two weeks. Some took action after confirming...",
+      "source": "Pierluigi Paganini via Security Affairs",
+      "image": "https://www.inoreader.com/camo/sQi-uRBS8QMoMDmKB5oQpb6uRG2FsdfcF_KLhbe5sukc,q80,480x400,pf,b64/aHR0cHM6Ly9zZWN1cml0eWFmZmFpcnMuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDI3LzAxL2ltYWdlLnBuZw"
+    },
+    {
+      "id": "at_51639337462",
+      "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years",
+      "url": "https://cybersecuritynews.com/claude-shared-private-chat-titles/",
+      "summary": "Anthropic says it mistakenly sent private Claude chat titles to Sift, an outside company it uses to detect fraud and fake accounts. The sharing affected Claude on the web and Claude Desktop across all plans from June 2024 through December 2026. In its incident notice, Anthropic said Sift also received project and artifact titles, some page addresses...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/skkYP_EoLeVg6PmIbKKrAK699PLewXckWQLoU_QrvcjA,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjcwMTAxLThhYzk2ODA1ZGUtQ2xhdWRlLXNoYXJlZC1wcml2YXRlLWNoYXQtdGl0bGVzLndlYnAvRmVhdHVyZWRpbWFnZQ"
+    },
+    {
+      "id": "at_51639294266",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sQ39Q3T8_WFcl4wBSBCR8l5tPPXiGC3NvwEZJaevF3Z4,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpSXc5Yi1MOFFrb2NNVGdzSXJVWWtjejF0QlRadTRqaE5JZVQzNFUzUWlwamRobTd0S0ZUQXh6eU01RDRkeExTZHdvanZRcUFXNGJuQTFlNVNoY3lEd2FBc2picFdLa2lFeWlKbUc2bkh1WmRVaHJSZ19ZaVhjVWtMRmU2UHVxQ0psaEJMNHJELWFvbm1qUTBvTEItQ2t4eXZjUXcwUEV5RlpxMkxneWctR05SU0QyYzVNLXh6emNMTUR3U28vczE2MDAvYnJlYWNobG9ja3MuanBn"
+    },
+    {
+      "id": "at_51639294270",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sMcio1dJN6p-F9KNxu7teGJSi3nJw-FgB-Kv86UdKz8c,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VoMVVlRU5IMnFnMVg4XzlIdzE4dFRNRU1kUGgyTzNhVGd4ZjVzNXYxOGg2ZDZrdU1ZMnp2R3czSmpoTE9zbGQ4RGlVcmZPVWRFeGNEc3JtanJITThuM1pmY1QycERIdFVEZ0ZTN280QVplVjZnY1RfWGVWUmg0X002RkljME9DcldnbWNrVWlMNlFLMFpNOHk1VjlZbG5pM1BWOWozcTZkTDNQM2FndjB5dmxmX00zRllUNFp5TjhnRmV2czJSL3MxNjAwLzEwMDAxMzY1MjIucG5n"
+    },
+    {
+      "id": "at_51638962571",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect...",
+      "source": "[email protected] (The Hacker News) via The Hacker News",
+      "image": "https://www.inoreader.com/camo/sRdrJW62nTSurh7seNpsdt3OHuuBO6ZwnkoqSlxQLkOg,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VpUXhLbnBYNmR4dW5xeXN5LXJ0bXpKVWc2SU9NcTBZUE9sVEhSVzNUQzBlNHgwZENLODdvWFVjb3otRkhOdE9tNHFVeWZEVml2dTNGZHhKMS1WNE5PZWZSb1dTaDF6aEd4OFpPVUF1UEpTUkFJMjc1blBETlBPbDlSMDNGa3otSFNZcU53aDBwODV3MmxOQWFrTUVFaXFOOEhZTHRsTEo5T1d1MmtTczlzLVBpaGp3OG9GSEU4VEVQMGxwUk03L3MxNjAwLzEwMDAxMzY1MTkuanBn"
+    },
+    {
+      "id": "at_51638714273",
+      "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes",
+      "url": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
+      "summary": "ProjectDiscovery’s internal security test spilled into public GitHub repositories on January 1, 2027, exposing build credentials and briefly distributing signed test templates to Nuclei users. StepSecurity reported that a leaked personal access token was used to change two sets of GitHub Actions and push templates into an official release. ...",
+      "source": "Guru Baran via Cyber Security News",
+      "image": "https://www.inoreader.com/camo/sBt19Kr8ulvUpM3X6ngKW3Gtg9OFLl015RLpJVfxZrVU,q80,480x400,pf,b64/aHR0cHM6Ly9pbWFnZWRlbGl2ZXJ5Lm5ldC9VVFV1dGN0YThHeTIyNkJURGpXSE5RLzIwMjcwMTAxLTE4NGJhY2QxZDUtUHJvamVjdERpc2NvdmVyeS1OdWNsZWktc3VwcGx5LWNoYWluLWJyZWFjaC53ZWJwL0ZlYXR1cmVkaW1hZ2U"
+    },
     {
       "id": "at_51637936528",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -1536,70 +1600,6 @@
       "summary": "Following insights from Bleeping Computer, academic publisher Springer Nature has taken several digital platforms and systems offline after detecting a cyberattack on Dec. 24.",
       "source": "SC Staff via Latest articles from SC Magazine",
       "image": "https://www.inoreader.com/camo/sUGb-FZ4roXukSCtYW19-EeqT1D0xSEVKA3cTAUCpDVc,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIwODI2X3NlcnZpY2VfZG93bi5qcGc"
-    },
-    {
-      "id": "at_51608361378",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/ssG5Sa7vHe14Z9p8IGxvpwcXDKwgcfQ0m6RJWFK9WfQs,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjgvamFwYW4uanBn"
-    },
-    {
-      "id": "at_51607938964",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sq_GRopHDfw6N7RFfZtwqDaBN21bVdP3zMzu29nDQ6SQ,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTIvMjgvYmxhY2tib2FyZC5qcGc"
-    },
-    {
-      "id": "at_51607908861",
-      "title": "AI agent security and governance face a reckoning in 2027",
-      "url": "https://www.scworld.com/feature/security-will-be-all-about-agents-in-2027-as-attacks-defense-adopt-ai",
-      "summary": "Experts predict emerging AI agent threats will reshape enterprise security and governance in 2027.",
-      "source": "SC Staff via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sNeeZWckJ-vC96HF9AwOqKiK_g15C1nqYBPXyH2S1_I4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyODI2X2N5YmVyc2VjdXJpdHlfZGF0YV9wcm90ZWN0aW9uX2FpLmpwZw"
-    },
-    {
-      "id": "at_51607908862",
-      "title": "AI agents will get in. The hard part is proving what they changed",
-      "url": "https://www.scworld.com/perspective/ai-agents-will-get-in-the-hard-part-is-proving-what-they-changed",
-      "summary": "AI-driven data tampering makes proving data integrity as important as restoring systems.",
-      "source": "Gonçalo Gil via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sb_dHCyeq87Lblxpin4o-upSraNyfbPgxnlPWCqTYhqU,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyODI2X2RhdGFfb3ZlcmxvYWQuanBn"
-    },
-    {
-      "id": "at_51607545764",
-      "title": "Mistral AI’s vibe coding and productivity tools hacked",
-      "url": "https://www.scworld.com/news/mistral-ais-vibe-coding-and-productivity-tools-hacked",
-      "summary": "Mistral AI breach may have exposed customer source code, files and AI session histories.",
-      "source": "Steve Zurier via Latest articles from SC Magazine",
-      "image": "https://www.inoreader.com/camo/sQo0OWK2eb4WzcRQDiRptCRowZOec6WquaaZUl4ieNA4,q80,480x400,pf,b64/aHR0cHM6Ly9maWxlcy5jeWJlcnJpc2thbGxpYW5jZS5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvMTIyODI2X21pc3RyYWxfYWkuanBn"
-    },
-    {
-      "id": "at_51607370629",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "source": "Bill Toulas via Bleeping Computer",
-      "image": "https://www.inoreader.com/camo/sN0t6KTMVmRMWIhgsFgLL-9valKkeCnJTJvtdMEZUJ4U,q80,480x400,pf,b64/aHR0cHM6Ly93d3cuYmxlZXBzdGF0aWMuY29tL2NvbnRlbnQvaGwtaW1hZ2VzLzIwMjYvMTAvMjEvY2xvdWQtc2VydmVycy5qcGc"
-    },
-    {
-      "id": "at_51607233739",
-      "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
-      "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
-      "summary": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now removed the feature from its...",
-      "source": "Pierluigi Paganini via Security Affairs",
-      "image": ""
-    },
-    {
-      "id": "at_51606473498",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software...",
-      "source": "[email protected] (The Hacker News) via The Hacker News",
-      "image": "https://www.inoreader.com/camo/szqJbbWyjcRyqNW41zOEqgwu4tYLjmOzwBtMJGKUwOb8,q80,480x400,pf,b64/aHR0cHM6Ly9ibG9nZ2VyLmdvb2dsZXVzZXJjb250ZW50LmNvbS9pbWcvYi9SMjl2WjJ4bC9BVnZYc0VqNFNyc05qUDRyQ3Jabk1wa2lFS1NVODl6Y09xYUdVS1VDajZ6ZDF2WnhWSG1xaVVreUtuZnlNckxnZE9oLXM2Q1F1c3E2VFh2cGZ3bUl2QVU0bmFIUkx6bXlyRElieGVVVkRtRVBwMFNFNkFiREpWQVNETFQ1cWhGOW1NaTdid0VnNW9jRVgwVUFjSHcyN1l3dFJHQVIySjZiNDNoZXNDZUVPOVBZUW4xTXZJeWZhdkhnTFh2dFhQaVdqSUpPL3MxNjAwL2MtcmVjYXAucG5n"
     }
   ]
 }
